@@ -1,0 +1,1057 @@
+[
+ {
+  "club": "abricosovo",
+  "query": "новогоднее меню пп",
+  "local": {
+   "region": "35",
+   "status": "measured",
+   "chastota": null,
+   "prichina": null,
+   "hvosty": [
+    [
+     "новогоднее пп меню",
+     1
+    ]
+   ]
+  },
+  "rf": {
+   "region": "225",
+   "status": "measured",
+   "chastota": null,
+   "prichina": null,
+   "hvosty": [
+    [
+     "новогоднее пп меню",
+     119
+    ],
+    [
+     "пп меню на новогодний стол",
+     14
+    ],
+    [
+     "новогоднее пп меню 2027",
+     11
+    ]
+   ]
+  }
+ },
+ {
+  "club": "abricosovo",
+  "query": "как не набрать вес на новогодних праздниках",
+  "local": {
+   "region": "35",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  },
+  "rf": {
+   "region": "225",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  }
+ },
+ {
+  "club": "abricosovo",
+  "query": "тренировка после застолья",
+  "local": {
+   "region": "35",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  },
+  "rf": {
+   "region": "225",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  }
+ },
+ {
+  "club": "abricosovo",
+  "query": "реформер пилатес для начинающих",
+  "local": {
+   "region": "35",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  },
+  "rf": {
+   "region": "225",
+   "status": "measured",
+   "chastota": null,
+   "prichina": null,
+   "hvosty": [
+    [
+     "пилатес на реформере для начинающих",
+     7
+    ]
+   ]
+  }
+ },
+ {
+  "club": "abricosovo",
+  "query": "аквааэробика для начинающих",
+  "local": {
+   "region": "35",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  },
+  "rf": {
+   "region": "225",
+   "status": "measured",
+   "chastota": 183,
+   "prichina": null,
+   "hvosty": [
+    [
+     "аквааэробика для начинающих",
+     183
+    ],
+    [
+     "аквааэробика для начинающих видео",
+     59
+    ],
+    [
+     "урок аквааэробики для начинающих",
+     48
+    ],
+    [
+     "аквааэробика для начинающих видео уроки",
+     46
+    ],
+    [
+     "аквааэробика видео уроки смотреть для начинающих",
+     41
+    ]
+   ]
+  }
+ },
+ {
+  "club": "abricosovo",
+  "query": "суставная гимнастика для начинающих",
+  "local": {
+   "region": "35",
+   "status": "measured",
+   "chastota": null,
+   "prichina": null,
+   "hvosty": [
+    [
+     "гимнастика для начинающих суставная",
+     20
+    ],
+    [
+     "суставная гимнастика бубновского для начинающих",
+     6
+    ],
+    [
+     "павел барсуков суставная гимнастика для начинающих",
+     6
+    ],
+    [
+     "суставная гимнастика для начинающих и пожилых",
+     3
+    ],
+    [
+     "агудар гимнастика суставная с палкой для начинающих",
+     3
+    ],
+    [
+     "агудар суставная гимнастика для начинающих",
+     3
+    ],
+    [
+     "суставная гимнастика видео для начинающих",
+     3
+    ],
+    [
+     "суставная гимнастика видео тренировки для начинающих",
+     2
+    ]
+   ]
+  },
+  "rf": {
+   "region": "225",
+   "status": "measured",
+   "chastota": null,
+   "prichina": null,
+   "hvosty": [
+    [
+     "гимнастика для начинающих суставная",
+     682
+    ],
+    [
+     "суставная гимнастика видео для начинающих",
+     208
+    ],
+    [
+     "суставная гимнастика бубновского для начинающих",
+     195
+    ],
+    [
+     "суставная гимнастика для начинающих и пожилых",
+     171
+    ],
+    [
+     "суставная гимнастика норбекова для начинающих",
+     61
+    ],
+    [
+     "суставная гимнастика бубновского видео для начинающих",
+     58
+    ],
+    [
+     "суставная гимнастика по норбекову для начинающих",
+     56
+    ],
+    [
+     "агудар суставная гимнастика для начинающих",
+     51
+    ]
+   ]
+  }
+ },
+ {
+  "club": "abricosovo",
+  "query": "массаж после тренировки",
+  "local": {
+   "region": "35",
+   "status": "measured",
+   "chastota": 34,
+   "prichina": null,
+   "hvosty": [
+    [
+     "массаж после тренировки",
+     34
+    ],
+    [
+     "массаж мышц после тренировки",
+     6
+    ],
+    [
+     "болят мышцы после тренировки массаж",
+     5
+    ],
+    [
+     "тренировки после массажа можно",
+     5
+    ],
+    [
+     "массаж лучше до тренировки или после",
+     5
+    ],
+    [
+     "массаж делают до тренировки или после",
+     4
+    ],
+    [
+     "можно ли после массажа на тренировку",
+     3
+    ],
+    [
+     "массаж лучше делать до или после тренировки",
+     3
+    ]
+   ]
+  },
+  "rf": {
+   "region": "225",
+   "status": "measured",
+   "chastota": 2542,
+   "prichina": null,
+   "hvosty": [
+    [
+     "массаж после тренировки",
+     2542
+    ],
+    [
+     "можно ли после массажа на тренировку",
+     344
+    ],
+    [
+     "массаж мышц после тренировки",
+     262
+    ],
+    [
+     "после массажа можно идти на тренировку",
+     237
+    ],
+    [
+     "можно делать массаж после тренировки",
+     214
+    ],
+    [
+     "можно ли после массажа идти на тренировку",
+     212
+    ],
+    [
+     "порно массаж после тренировки",
+     182
+    ],
+    [
+     "массаж после силовой тренировки",
+     180
+    ]
+   ]
+  }
+ },
+ {
+  "club": "abricosovo",
+  "query": "фитнес после 50",
+  "local": {
+   "region": "35",
+   "status": "measured",
+   "chastota": 17,
+   "prichina": null,
+   "hvosty": [
+    [
+     "фитнес после 50",
+     17
+    ],
+    [
+     "фитнес для женщин после 50",
+     16
+    ],
+    [
+     "фитнес дома для женщин после 50",
+     5
+    ],
+    [
+     "фитнес для похудения после 50",
+     4
+    ],
+    [
+     "фитнес после 50 лет",
+     3
+    ],
+    [
+     "фитнес для женщины после 50 лет",
+     2
+    ],
+    [
+     "фитнес программа для женщин после 50",
+     1
+    ],
+    [
+     "фитнес тренировка после 50",
+     1
+    ]
+   ]
+  },
+  "rf": {
+   "region": "225",
+   "status": "measured",
+   "chastota": 691,
+   "prichina": null,
+   "hvosty": [
+    [
+     "фитнес после 50",
+     691
+    ],
+    [
+     "фитнес для женщин после 50",
+     435
+    ],
+    [
+     "фитнес после 50 лет",
+     133
+    ],
+    [
+     "фитнес для женщины после 50 лет",
+     51
+    ],
+    [
+     "фитнес дома для женщин после 50",
+     41
+    ],
+    [
+     "фитнес тренировка после 50",
+     37
+    ],
+    [
+     "фитнес после 50 для мужчин",
+     30
+    ],
+    [
+     "фитнес после 50 видео",
+     28
+    ]
+   ]
+  }
+ },
+ {
+  "club": "abricosovo",
+  "query": "детский фитнес зимой",
+  "local": {
+   "region": "35",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  },
+  "rf": {
+   "region": "225",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  }
+ },
+ {
+  "club": "abricosovo",
+  "query": "фитнес с ребенком",
+  "local": {
+   "region": "35",
+   "status": "measured",
+   "chastota": null,
+   "prichina": null,
+   "hvosty": [
+    [
+     "фитнес с детьми",
+     17
+    ],
+    [
+     "фитнес для мам с детьми",
+     1
+    ],
+    [
+     "фитнес для детей с мячом",
+     1
+    ],
+    [
+     "фитнес дома с детьми",
+     1
+    ],
+    [
+     "фитнес занятия с детьми",
+     1
+    ],
+    [
+     "фитнес клуб с детьми",
+     1
+    ],
+    [
+     "фитнес упражнения с ребенком",
+     1
+    ],
+    [
+     "фитнес центр с детьми",
+     0
+    ]
+   ]
+  },
+  "rf": {
+   "region": "225",
+   "status": "measured",
+   "chastota": null,
+   "prichina": null,
+   "hvosty": [
+    [
+     "фитнес с детьми",
+     2760
+    ],
+    [
+     "фитнес клуб с детьми",
+     554
+    ],
+    [
+     "фитнес занятия с детьми",
+     271
+    ],
+    [
+     "фитнес с бассейном с ребенком",
+     198
+    ],
+    [
+     "фитнес упражнения с ребенком",
+     176
+    ],
+    [
+     "фитнес для мам с детьми",
+     168
+    ],
+    [
+     "дети с фитнес резинкой",
+     133
+    ],
+    [
+     "фитнес зал с детьми",
+     116
+    ]
+   ]
+  }
+ },
+ {
+  "club": "imperial",
+  "query": "подарочный сертификат на маникюр",
+  "local": {
+   "region": "35",
+   "status": "measured",
+   "chastota": null,
+   "prichina": null,
+   "hvosty": [
+    [
+     "сертификат на маникюр подарочный",
+     5
+    ],
+    [
+     "подарочный сертификат на маникюр и педикюр",
+     1
+    ],
+    [
+     "подарочный сертификат на маникюр и педикюр шаблон",
+     1
+    ],
+    [
+     "сертификат на маникюр подарочный шаблон",
+     1
+    ]
+   ]
+  },
+  "rf": {
+   "region": "225",
+   "status": "measured",
+   "chastota": null,
+   "prichina": null,
+   "hvosty": [
+    [
+     "сертификат на маникюр подарочный",
+     608
+    ],
+    [
+     "подарочный сертификат на маникюр и педикюр",
+     92
+    ],
+    [
+     "сертификат на маникюр подарочный шаблон",
+     82
+    ],
+    [
+     "купить подарочный сертификат на маникюр",
+     39
+    ],
+    [
+     "подарочный сертификат на маникюр шаблон для распечатки",
+     23
+    ],
+    [
+     "подарочный сертификат на услуги маникюра",
+     16
+    ],
+    [
+     "подарочный сертификат на маникюр и педикюр шаблон",
+     15
+    ],
+    [
+     "сертификат на маникюр подарочный спб",
+     14
+    ]
+   ]
+  }
+ },
+ {
+  "club": "imperial",
+  "query": "уход за ногтями зимой",
+  "local": {
+   "region": "35",
+   "status": "measured",
+   "chastota": null,
+   "prichina": null,
+   "hvosty": [
+    [
+     "средства для ухода за ногтями зимой",
+     0
+    ]
+   ]
+  },
+  "rf": {
+   "region": "225",
+   "status": "measured",
+   "chastota": null,
+   "prichina": null,
+   "hvosty": [
+    [
+     "средства для ухода за ногтями зимой",
+     22
+    ]
+   ]
+  }
+ },
+ {
+  "club": "imperial",
+  "query": "лазерная эпиляция зимой",
+  "local": {
+   "region": "35",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  },
+  "rf": {
+   "region": "225",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  }
+ },
+ {
+  "club": "imperial",
+  "query": "чистка лица зимой",
+  "local": {
+   "region": "35",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  },
+  "rf": {
+   "region": "225",
+   "status": "measured",
+   "chastota": null,
+   "prichina": null,
+   "hvosty": [
+    [
+     "чистка лица зима",
+     33
+    ]
+   ]
+  }
+ },
+ {
+  "club": "imperial",
+  "query": "спа для двоих",
+  "local": {
+   "region": "35",
+   "status": "measured",
+   "chastota": 333,
+   "prichina": null,
+   "hvosty": [
+    [
+     "спа для двоих",
+     333
+    ],
+    [
+     "спа для двоих краснодар",
+     188
+    ],
+    [
+     "спа программы для двоих",
+     36
+    ],
+    [
+     "спа массаж для двоих",
+     27
+    ],
+    [
+     "спа салон для двоих",
+     24
+    ],
+    [
+     "спа программа для двоих краснодар",
+     24
+    ],
+    [
+     "спа краснодар сертификат для двоих",
+     19
+    ],
+    [
+     "спа для двоих подарочный",
+     16
+    ]
+   ]
+  },
+  "rf": {
+   "region": "225",
+   "status": "measured",
+   "chastota": 17306,
+   "prichina": null,
+   "hvosty": [
+    [
+     "спа для двоих",
+     17306
+    ],
+    [
+     "спа программы для двоих",
+     2291
+    ],
+    [
+     "спа для двоих москва",
+     1932
+    ],
+    [
+     "спа для двоих спб",
+     1410
+    ],
+    [
+     "спа для двоих подарочный",
+     1210
+    ],
+    [
+     "спа для двоих подарочный сертификат",
+     1028
+    ],
+    [
+     "спа салон для двоих",
+     891
+    ],
+    [
+     "спа массаж для двоих",
+     889
+    ]
+   ]
+  }
+ },
+ {
+  "club": "imperial",
+  "query": "спа день на новый год",
+  "local": {
+   "region": "35",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  },
+  "rf": {
+   "region": "225",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  }
+ },
+ {
+  "club": "imperial",
+  "query": "хаммам зимой",
+  "local": {
+   "region": "35",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  },
+  "rf": {
+   "region": "225",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  }
+ },
+ {
+  "club": "imperial",
+  "query": "мужской педикюр",
+  "local": {
+   "region": "35",
+   "status": "measured",
+   "chastota": 46,
+   "prichina": null,
+   "hvosty": [
+    [
+     "мужской педикюр",
+     46
+    ],
+    [
+     "мужской педикюр в краснодаре",
+     8
+    ],
+    [
+     "мужской педикюр рядом",
+     7
+    ],
+    [
+     "мужской женский педикюр",
+     5
+    ],
+    [
+     "мужской педикюр рядом со мной",
+     5
+    ],
+    [
+     "мужской педикюр цена",
+     4
+    ],
+    [
+     "педикюр мужской москва рядом со мной",
+     3
+    ],
+    [
+     "педикюр мужской цена москва",
+     3
+    ]
+   ]
+  },
+  "rf": {
+   "region": "225",
+   "status": "measured",
+   "chastota": 3580,
+   "prichina": null,
+   "hvosty": [
+    [
+     "мужской педикюр",
+     3580
+    ],
+    [
+     "мужской маникюр и педикюр",
+     296
+    ],
+    [
+     "мужской педикюр цена",
+     259
+    ],
+    [
+     "мужской педикюр в москве",
+     122
+    ],
+    [
+     "педикюр мужской спб",
+     116
+    ],
+    [
+     "мужской педикюр рядом",
+     108
+    ],
+    [
+     "мужской педикюр салон",
+     96
+    ],
+    [
+     "сделать мужской педикюр",
+     72
+    ]
+   ]
+  }
+ },
+ {
+  "club": "imperial",
+  "query": "уход за кожей рук зимой",
+  "local": {
+   "region": "35",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  },
+  "rf": {
+   "region": "225",
+   "status": "measured",
+   "chastota": 21,
+   "prichina": null,
+   "hvosty": [
+    [
+     "уход за кожей рук зимой",
+     21
+    ]
+   ]
+  }
+ },
+ {
+  "club": "imperial",
+  "query": "тренировка после новогодних праздников",
+  "local": {
+   "region": "35",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  },
+  "rf": {
+   "region": "225",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  }
+ },
+ {
+  "club": "admiral",
+  "query": "секции для детей в туапсе",
+  "local": {
+   "region": "1058",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  },
+  "rf": {
+   "region": "225",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  }
+ },
+ {
+  "club": "admiral",
+  "query": "куда сходить с ребенком в туапсе зимой",
+  "local": {
+   "region": "1058",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  },
+  "rf": {
+   "region": "225",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  }
+ },
+ {
+  "club": "admiral",
+  "query": "новогодние каникулы в туапсе",
+  "local": {
+   "region": "1058",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  },
+  "rf": {
+   "region": "225",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  }
+ },
+ {
+  "club": "admiral",
+  "query": "семейный фитнес в туапсе",
+  "local": {
+   "region": "1058",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  },
+  "rf": {
+   "region": "225",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  }
+ },
+ {
+  "club": "admiral",
+  "query": "бассейн зимой в туапсе",
+  "local": {
+   "region": "1058",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  },
+  "rf": {
+   "region": "225",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  }
+ },
+ {
+  "club": "admiral",
+  "query": "cycle для начинающих",
+  "local": {
+   "region": "1058",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  },
+  "rf": {
+   "region": "225",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  }
+ },
+ {
+  "club": "admiral",
+  "query": "реформер для начинающих",
+  "local": {
+   "region": "1058",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  },
+  "rf": {
+   "region": "225",
+   "status": "measured",
+   "chastota": null,
+   "prichina": null,
+   "hvosty": [
+    [
+     "пилатес на реформере для начинающих",
+     7
+    ]
+   ]
+  }
+ },
+ {
+  "club": "admiral",
+  "query": "сканме состав тела",
+  "local": {
+   "region": "1058",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  },
+  "rf": {
+   "region": "225",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  }
+ },
+ {
+  "club": "admiral",
+  "query": "групповые программы для начинающих",
+  "local": {
+   "region": "1058",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  },
+  "rf": {
+   "region": "225",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  }
+ },
+ {
+  "club": "admiral",
+  "query": "тренировка после новогодних праздников",
+  "local": {
+   "region": "1058",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  },
+  "rf": {
+   "region": "225",
+   "status": "net_dannyh",
+   "chastota": null,
+   "prichina": "Wordstat вернул пусто",
+   "hvosty": []
+  }
+ }
+]

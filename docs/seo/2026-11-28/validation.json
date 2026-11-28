@@ -1,0 +1,14 @@
+{
+ "status": "PASS",
+ "issues": [],
+ "rows": 93,
+ "per_club": {
+  "abricosovo": 31,
+  "imperial": 31,
+  "admiral": 31
+ },
+ "unchanged": 79,
+ "replacements": 14,
+ "unique_keys": 93,
+ "unique_titles": 93
+}

@@ -1,0 +1,907 @@
+{
+ "count": 638,
+ "queries": [
+  {
+   "query_id": "5ed1daa12e85e598",
+   "query_text": "фитнес краснодар",
+   "indicators": {
+    "TOTAL_SHOWS": 287.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 8.982578397212544
+   }
+  },
+  {
+   "query_id": "bba887f0829b18a7",
+   "query_text": "фитнес клуб",
+   "indicators": {
+    "TOTAL_SHOWS": 242.0,
+    "TOTAL_CLICKS": 1.0,
+    "AVG_SHOW_POSITION": 9.640495867768594
+   }
+  },
+  {
+   "query_id": "7232c85b6a3263f8",
+   "query_text": "фитнес",
+   "indicators": {
+    "TOTAL_SHOWS": 150.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 9.673333333333334
+   }
+  },
+  {
+   "query_id": "8f9e0726627d6c9a",
+   "query_text": "абонемент фитнес краснодар купить",
+   "indicators": {
+    "TOTAL_SHOWS": 118.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 8.084745762711865
+   }
+  },
+  {
+   "query_id": "39b34aec67db8072",
+   "query_text": "balance",
+   "indicators": {
+    "TOTAL_SHOWS": 111.0,
+    "TOTAL_CLICKS": 3.0,
+    "AVG_SHOW_POSITION": 6.297297297297297
+   }
+  },
+  {
+   "query_id": "36a686324719a894",
+   "query_text": "спортзал",
+   "indicators": {
+    "TOTAL_SHOWS": 110.0,
+    "TOTAL_CLICKS": 1.0,
+    "AVG_SHOW_POSITION": 9.7
+   }
+  },
+  {
+   "query_id": "347f8f6fae91031f",
+   "query_text": "фитнес клубы",
+   "indicators": {
+    "TOTAL_SHOWS": 104.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 13.192307692307692
+   }
+  },
+  {
+   "query_id": "10eff12453224fed",
+   "query_text": "тренажерный зал",
+   "indicators": {
+    "TOTAL_SHOWS": 102.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 10.019607843137255
+   }
+  },
+  {
+   "query_id": "1c0d59810aa9aeac",
+   "query_text": "баланс фитнес клуб краснодар",
+   "indicators": {
+    "TOTAL_SHOWS": 81.0,
+    "TOTAL_CLICKS": 32.0,
+    "AVG_SHOW_POSITION": 1.4197530864197532
+   }
+  },
+  {
+   "query_id": "e4e3519a32d693ab",
+   "query_text": "тренажерный зал краснодар",
+   "indicators": {
+    "TOTAL_SHOWS": 73.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 9.794520547945206
+   }
+  },
+  {
+   "query_id": "43e1944c3851a71c",
+   "query_text": "фитнес зал краснодар",
+   "indicators": {
+    "TOTAL_SHOWS": 65.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 10.092307692307692
+   }
+  },
+  {
+   "query_id": "b020b9b3d3d35477",
+   "query_text": "спортзал краснодар цена абонемента",
+   "indicators": {
+    "TOTAL_SHOWS": 64.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 9.671875
+   }
+  },
+  {
+   "query_id": "96545b19d0d705fd",
+   "query_text": "фитнес клуб краснодар телефон",
+   "indicators": {
+    "TOTAL_SHOWS": 60.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 7.166666666666667
+   }
+  },
+  {
+   "query_id": "7cfe8e4bb721b1e4",
+   "query_text": "спортзал краснодар цены",
+   "indicators": {
+    "TOTAL_SHOWS": 60.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 8.9
+   }
+  },
+  {
+   "query_id": "e31044e1b44a9bba",
+   "query_text": "баланс фитнес клуб краснодар бородинская",
+   "indicators": {
+    "TOTAL_SHOWS": 54.0,
+    "TOTAL_CLICKS": 10.0,
+    "AVG_SHOW_POSITION": 3.4444444444444446
+   }
+  },
+  {
+   "query_id": "42b288aa56cc8dbb",
+   "query_text": "фитнес зал краснодар рядом со мной",
+   "indicators": {
+    "TOTAL_SHOWS": 51.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 10.019607843137255
+   }
+  },
+  {
+   "query_id": "d9f81c1c9817ecb5",
+   "query_text": "фитнес клуб краснодар рядом со мной",
+   "indicators": {
+    "TOTAL_SHOWS": 48.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 9.25
+   }
+  },
+  {
+   "query_id": "15fe042c51f48f51",
+   "query_text": "спортзал краснодар рядом",
+   "indicators": {
+    "TOTAL_SHOWS": 48.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 10.3125
+   }
+  },
+  {
+   "query_id": "9c809a334edabd6d",
+   "query_text": "абонемент в спортзал краснодар",
+   "indicators": {
+    "TOTAL_SHOWS": 46.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 9.695652173913043
+   }
+  },
+  {
+   "query_id": "19cfdd7cf15d0f57",
+   "query_text": "тренажерный зал краснодар рядом со мной",
+   "indicators": {
+    "TOTAL_SHOWS": 45.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 9.488888888888889
+   }
+  },
+  {
+   "query_id": "c4ad4c311dded823",
+   "query_text": "фитнес центр краснодар",
+   "indicators": {
+    "TOTAL_SHOWS": 44.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 9.522727272727273
+   }
+  },
+  {
+   "query_id": "256d4c7020be9a56",
+   "query_text": "тренажерные залы краснодар",
+   "indicators": {
+    "TOTAL_SHOWS": 44.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 9.0
+   }
+  },
+  {
+   "query_id": "36799c91265a9e71",
+   "query_text": "тренажерный зал краснодар рядом",
+   "indicators": {
+    "TOTAL_SHOWS": 44.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 8.5
+   }
+  },
+  {
+   "query_id": "f6c04869ac9c3b22",
+   "query_text": "тренажерные залы рядом со мной краснодар",
+   "indicators": {
+    "TOTAL_SHOWS": 42.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 8.571428571428571
+   }
+  },
+  {
+   "query_id": "38b5d8d7a82f8669",
+   "query_text": "абонемент в спортзал краснодар на месяц",
+   "indicators": {
+    "TOTAL_SHOWS": 42.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 9.785714285714286
+   }
+  },
+  {
+   "query_id": "5936a8ff732bec1d",
+   "query_text": "фитнес зал",
+   "indicators": {
+    "TOTAL_SHOWS": 42.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 10.357142857142858
+   }
+  },
+  {
+   "query_id": "dd48c56d82deac18",
+   "query_text": "фитнес центр",
+   "indicators": {
+    "TOTAL_SHOWS": 41.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 11.78048780487805
+   }
+  },
+  {
+   "query_id": "4d9b215f68a8f83f",
+   "query_text": "тренажерный зал в краснодаре на карте",
+   "indicators": {
+    "TOTAL_SHOWS": 41.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 8.097560975609756
+   }
+  },
+  {
+   "query_id": "48eeb5c44f2e0a81",
+   "query_text": "баланс фитнес клуб",
+   "indicators": {
+    "TOTAL_SHOWS": 37.0,
+    "TOTAL_CLICKS": 13.0,
+    "AVG_SHOW_POSITION": 2.27027027027027
+   }
+  },
+  {
+   "query_id": "948d52eba094ded4",
+   "query_text": "спортзалы краснодар карта",
+   "indicators": {
+    "TOTAL_SHOWS": 36.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 9.333333333333334
+   }
+  },
+  {
+   "query_id": "45dd449d1f843df3",
+   "query_text": "фитнес зал краснодар наскарте",
+   "indicators": {
+    "TOTAL_SHOWS": 36.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 8.027777777777779
+   }
+  },
+  {
+   "query_id": "5987fa18ff5161e0",
+   "query_text": "спортзал рядом со мной на карте краснодар",
+   "indicators": {
+    "TOTAL_SHOWS": 36.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 10.277777777777779
+   }
+  },
+  {
+   "query_id": "b9c0d1135b80b2d3",
+   "query_text": "тренажерный зал краснодар цены",
+   "indicators": {
+    "TOTAL_SHOWS": 35.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 8.485714285714286
+   }
+  },
+  {
+   "query_id": "a51f12a6ff81bc24",
+   "query_text": "баланс фитнес клуб краснодар губернский",
+   "indicators": {
+    "TOTAL_SHOWS": 33.0,
+    "TOTAL_CLICKS": 10.0,
+    "AVG_SHOW_POSITION": 1.6363636363636365
+   }
+  },
+  {
+   "query_id": "3b6e0d3c74020a1d",
+   "query_text": "баланс краснодар",
+   "indicators": {
+    "TOTAL_SHOWS": 33.0,
+    "TOTAL_CLICKS": 12.0,
+    "AVG_SHOW_POSITION": 1.4848484848484849
+   }
+  },
+  {
+   "query_id": "c7f34b85839acf73",
+   "query_text": "баланс абрикосово краснодар",
+   "indicators": {
+    "TOTAL_SHOWS": 32.0,
+    "TOTAL_CLICKS": 10.0,
+    "AVG_SHOW_POSITION": 3.28125
+   }
+  },
+  {
+   "query_id": "cab3ed9e04043864",
+   "query_text": "спортзал краснодар рядом со мной",
+   "indicators": {
+    "TOTAL_SHOWS": 31.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 9.516129032258064
+   }
+  },
+  {
+   "query_id": "73586e7b98778788",
+   "query_text": "баланс фитнес",
+   "indicators": {
+    "TOTAL_SHOWS": 28.0,
+    "TOTAL_CLICKS": 8.0,
+    "AVG_SHOW_POSITION": 2.5357142857142856
+   }
+  },
+  {
+   "query_id": "995a1dc51abe2e99",
+   "query_text": "спортзал краснодар",
+   "indicators": {
+    "TOTAL_SHOWS": 27.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 10.925925925925926
+   }
+  },
+  {
+   "query_id": "b19c22041c865320",
+   "query_text": "фитнес залы краснодар",
+   "indicators": {
+    "TOTAL_SHOWS": 27.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 8.851851851851851
+   }
+  },
+  {
+   "query_id": "23e8df045c5a1c05",
+   "query_text": "спортивный зал краснодар",
+   "indicators": {
+    "TOTAL_SHOWS": 27.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 9.851851851851851
+   }
+  },
+  {
+   "query_id": "b2e3caf0361104de",
+   "query_text": "баланс туапсе",
+   "indicators": {
+    "TOTAL_SHOWS": 26.0,
+    "TOTAL_CLICKS": 1.0,
+    "AVG_SHOW_POSITION": 2.8076923076923075
+   }
+  },
+  {
+   "query_id": "36f197eb4bfc8c3f",
+   "query_text": "купить абонемент в спортзал краснодар",
+   "indicators": {
+    "TOTAL_SHOWS": 24.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 9.458333333333334
+   }
+  },
+  {
+   "query_id": "77599ba4fee697e9",
+   "query_text": "фитнес клуб краснодар",
+   "indicators": {
+    "TOTAL_SHOWS": 24.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 10.25
+   }
+  },
+  {
+   "query_id": "c699e3456c30ce52",
+   "query_text": "фитнес зал краснодар цены",
+   "indicators": {
+    "TOTAL_SHOWS": 22.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 8.318181818181818
+   }
+  },
+  {
+   "query_id": "0341b04e08b171f5",
+   "query_text": "краснодар фитнес",
+   "indicators": {
+    "TOTAL_SHOWS": 21.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 9.476190476190476
+   }
+  },
+  {
+   "query_id": "4c1e721f784ad379",
+   "query_text": "фитнес в краснодаре",
+   "indicators": {
+    "TOTAL_SHOWS": 21.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 9.476190476190476
+   }
+  },
+  {
+   "query_id": "32cc456cbda04475",
+   "query_text": "balance краснодар губернский",
+   "indicators": {
+    "TOTAL_SHOWS": 20.0,
+    "TOTAL_CLICKS": 8.0,
+    "AVG_SHOW_POSITION": 2.25
+   }
+  },
+  {
+   "query_id": "d1980d4b4146350a",
+   "query_text": "баланс абрикосово",
+   "indicators": {
+    "TOTAL_SHOWS": 18.0,
+    "TOTAL_CLICKS": 3.0,
+    "AVG_SHOW_POSITION": 3.9444444444444446
+   }
+  },
+  {
+   "query_id": "e08903d58e0064b5",
+   "query_text": "balance краснодар",
+   "indicators": {
+    "TOTAL_SHOWS": 18.0,
+    "TOTAL_CLICKS": 9.0,
+    "AVG_SHOW_POSITION": 1.2777777777777777
+   }
+  },
+  {
+   "query_id": "f557c0e99c609165",
+   "query_text": "спортзал туапсе",
+   "indicators": {
+    "TOTAL_SHOWS": 17.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 6.235294117647059
+   }
+  },
+  {
+   "query_id": "1d62b705adcdec3a",
+   "query_text": "баланс туапсе спортзал",
+   "indicators": {
+    "TOTAL_SHOWS": 15.0,
+    "TOTAL_CLICKS": 3.0,
+    "AVG_SHOW_POSITION": 2.933333333333333
+   }
+  },
+  {
+   "query_id": "4b1ce34a3f5db369",
+   "query_text": "баланс спортзал краснодар",
+   "indicators": {
+    "TOTAL_SHOWS": 17.0,
+    "TOTAL_CLICKS": 7.0,
+    "AVG_SHOW_POSITION": 2.0
+   }
+  },
+  {
+   "query_id": "547feef55cff78a7",
+   "query_text": "студии спорта фитнеса краснодар на карте",
+   "indicators": {
+    "TOTAL_SHOWS": 17.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 10.117647058823529
+   }
+  },
+  {
+   "query_id": "6d2cd259f406a28a",
+   "query_text": "balance fit",
+   "indicators": {
+    "TOTAL_SHOWS": 17.0,
+    "TOTAL_CLICKS": 1.0,
+    "AVG_SHOW_POSITION": 2.235294117647059
+   }
+  },
+  {
+   "query_id": "c64d3457c898bada",
+   "query_text": "фитнес рядом со мной краснодар",
+   "indicators": {
+    "TOTAL_SHOWS": 16.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 10.0625
+   }
+  },
+  {
+   "query_id": "fca1f8f0c30d097c",
+   "query_text": "баланс краснодар фитнес бородинская",
+   "indicators": {
+    "TOTAL_SHOWS": 16.0,
+    "TOTAL_CLICKS": 2.0,
+    "AVG_SHOW_POSITION": 3.375
+   }
+  },
+  {
+   "query_id": "21bf98acf789fe5a",
+   "query_text": "фитнес клуб рядом",
+   "indicators": {
+    "TOTAL_SHOWS": 16.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 15.375
+   }
+  },
+  {
+   "query_id": "c6ac1e1770a02d35",
+   "query_text": "баланс фэмили",
+   "indicators": {
+    "TOTAL_SHOWS": 15.0,
+    "TOTAL_CLICKS": 1.0,
+    "AVG_SHOW_POSITION": 8.066666666666666
+   }
+  },
+  {
+   "query_id": "c2667725ab9ee93d",
+   "query_text": "бассейн туапсе",
+   "indicators": {
+    "TOTAL_SHOWS": 14.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 9.0
+   }
+  },
+  {
+   "query_id": "ac20815c7592c93d",
+   "query_text": "балансе",
+   "indicators": {
+    "TOTAL_SHOWS": 13.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 6.384615384615385
+   }
+  },
+  {
+   "query_id": "943b43101ac6b398",
+   "query_text": "фитнес клуб баланс абрикосово",
+   "indicators": {
+    "TOTAL_SHOWS": 12.0,
+    "TOTAL_CLICKS": 1.0,
+    "AVG_SHOW_POSITION": 2.6666666666666665
+   }
+  },
+  {
+   "query_id": "b72a998dd6666e38",
+   "query_text": "спортивный зал",
+   "indicators": {
+    "TOTAL_SHOWS": 12.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 10.166666666666666
+   }
+  },
+  {
+   "query_id": "11e6864ce3b80377",
+   "query_text": "фитнес клуб баланс",
+   "indicators": {
+    "TOTAL_SHOWS": 12.0,
+    "TOTAL_CLICKS": 5.0,
+    "AVG_SHOW_POSITION": 4.333333333333333
+   }
+  },
+  {
+   "query_id": "3c7ebbf693250176",
+   "query_text": "фитнес клуб в краснодаре",
+   "indicators": {
+    "TOTAL_SHOWS": 12.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 14.75
+   }
+  },
+  {
+   "query_id": "a7a2a5258d97779d",
+   "query_text": "зал для фитнеса",
+   "indicators": {
+    "TOTAL_SHOWS": 11.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 11.545454545454545
+   }
+  },
+  {
+   "query_id": "53a9da570969b943",
+   "query_text": "баланс спа",
+   "indicators": {
+    "TOTAL_SHOWS": 11.0,
+    "TOTAL_CLICKS": 1.0,
+    "AVG_SHOW_POSITION": 3.5454545454545454
+   }
+  },
+  {
+   "query_id": "7acca75e61e42907",
+   "query_text": "баланс краснодар бородинская",
+   "indicators": {
+    "TOTAL_SHOWS": 11.0,
+    "TOTAL_CLICKS": 3.0,
+    "AVG_SHOW_POSITION": 2.8181818181818183
+   }
+  },
+  {
+   "query_id": "95920122c4195df6",
+   "query_text": "баланс фитнес клуб краснодар губернский телефон",
+   "indicators": {
+    "TOTAL_SHOWS": 10.0,
+    "TOTAL_CLICKS": 4.0,
+    "AVG_SHOW_POSITION": 1.8
+   }
+  },
+  {
+   "query_id": "a828271cd0ead69e",
+   "query_text": "баланс туапсе фитнес клуб",
+   "indicators": {
+    "TOTAL_SHOWS": 10.0,
+    "TOTAL_CLICKS": 5.0,
+    "AVG_SHOW_POSITION": 3.1
+   }
+  },
+  {
+   "query_id": "c90b68c74d4f1d7e",
+   "query_text": "спортзалы краснодар",
+   "indicators": {
+    "TOTAL_SHOWS": 10.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 10.7
+   }
+  },
+  {
+   "query_id": "dc331c78448a177a",
+   "query_text": "зал краснодар",
+   "indicators": {
+    "TOTAL_SHOWS": 10.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 7.5
+   }
+  },
+  {
+   "query_id": "f7c601cae8ef7406",
+   "query_text": "фитнес центры клубы туапсе",
+   "indicators": {
+    "TOTAL_SHOWS": 10.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 4.1
+   }
+  },
+  {
+   "query_id": "06af9598d0439b18",
+   "query_text": "баланс кафе",
+   "indicators": {
+    "TOTAL_SHOWS": 10.0,
+    "TOTAL_CLICKS": 4.0,
+    "AVG_SHOW_POSITION": 2.9
+   }
+  },
+  {
+   "query_id": "16a0e21dfd55a63a",
+   "query_text": "спа баланс",
+   "indicators": {
+    "TOTAL_SHOWS": 10.0,
+    "TOTAL_CLICKS": 4.0,
+    "AVG_SHOW_POSITION": 1.6
+   }
+  },
+  {
+   "query_id": "55fc531cd6ddb9c7",
+   "query_text": "спортклуб",
+   "indicators": {
+    "TOTAL_SHOWS": 10.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 8.3
+   }
+  },
+  {
+   "query_id": "a8a49d53aaeb2582",
+   "query_text": "баланс абрикосово краснодар телефон",
+   "indicators": {
+    "TOTAL_SHOWS": 9.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 3.7777777777777777
+   }
+  },
+  {
+   "query_id": "a92b60b067e99aad",
+   "query_text": "фитнесс",
+   "indicators": {
+    "TOTAL_SHOWS": 9.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 23.11111111111111
+   }
+  },
+  {
+   "query_id": "d41c551a47d3d0de",
+   "query_text": "баланс фитнес клуб краснодар бородинская цена абонемента",
+   "indicators": {
+    "TOTAL_SHOWS": 9.0,
+    "TOTAL_CLICKS": 3.0,
+    "AVG_SHOW_POSITION": 1.3333333333333333
+   }
+  },
+  {
+   "query_id": "fdea20a9252346fa",
+   "query_text": "фитнес клуб баланс краснодар губернский",
+   "indicators": {
+    "TOTAL_SHOWS": 8.0,
+    "TOTAL_CLICKS": 2.0,
+    "AVG_SHOW_POSITION": 1.625
+   }
+  },
+  {
+   "query_id": "04f34e86b22dcf17",
+   "query_text": "спортивный клуб",
+   "indicators": {
+    "TOTAL_SHOWS": 9.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 8.88888888888889
+   }
+  },
+  {
+   "query_id": "1bdc376403da2be7",
+   "query_text": "баланс бородинская",
+   "indicators": {
+    "TOTAL_SHOWS": 9.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 2.3333333333333335
+   }
+  },
+  {
+   "query_id": "49c4aeeeb70fedf5",
+   "query_text": "спортзал рядом",
+   "indicators": {
+    "TOTAL_SHOWS": 9.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 10.333333333333334
+   }
+  },
+  {
+   "query_id": "73d3061d9f6663bd",
+   "query_text": "тренажерный зал баланс краснодар",
+   "indicators": {
+    "TOTAL_SHOWS": 9.0,
+    "TOTAL_CLICKS": 2.0,
+    "AVG_SHOW_POSITION": 1.8888888888888888
+   }
+  },
+  {
+   "query_id": "8a839d1ed952be9a",
+   "query_text": "спорт зал краснодар",
+   "indicators": {
+    "TOTAL_SHOWS": 7.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 10.142857142857142
+   }
+  },
+  {
+   "query_id": "8f82911ef0c02e47",
+   "query_text": "баланс спа краснодар на бородинской",
+   "indicators": {
+    "TOTAL_SHOWS": 8.0,
+    "TOTAL_CLICKS": 2.0,
+    "AVG_SHOW_POSITION": 1.625
+   }
+  },
+  {
+   "query_id": "b303266503c5ccb1",
+   "query_text": "фитнес баланс краснодар бородинская",
+   "indicators": {
+    "TOTAL_SHOWS": 8.0,
+    "TOTAL_CLICKS": 2.0,
+    "AVG_SHOW_POSITION": 4.25
+   }
+  },
+  {
+   "query_id": "d808d69b3ad13e1f",
+   "query_text": "баланс спа краснодар",
+   "indicators": {
+    "TOTAL_SHOWS": 8.0,
+    "TOTAL_CLICKS": 2.0,
+    "AVG_SHOW_POSITION": 2.75
+   }
+  },
+  {
+   "query_id": "ec6fd533bce9c0cf",
+   "query_text": "абонемент в спортзал краснодар цена на месяц",
+   "indicators": {
+    "TOTAL_SHOWS": 8.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 8.0
+   }
+  },
+  {
+   "query_id": "ed3c2702e4e281d8",
+   "query_text": "расписание занятий фитнес клуба balance",
+   "indicators": {
+    "TOTAL_SHOWS": 8.0,
+    "TOTAL_CLICKS": 3.0,
+    "AVG_SHOW_POSITION": 1.875
+   }
+  },
+  {
+   "query_id": "f7bb55f3ea0040fd",
+   "query_text": "сайкл краснодар",
+   "indicators": {
+    "TOTAL_SHOWS": 8.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 9.625
+   }
+  },
+  {
+   "query_id": "141300840c2be29b",
+   "query_text": "фитнес клуб balance",
+   "indicators": {
+    "TOTAL_SHOWS": 8.0,
+    "TOTAL_CLICKS": 2.0,
+    "AVG_SHOW_POSITION": 2.5
+   }
+  },
+  {
+   "query_id": "3831034084563259",
+   "query_text": "balance бородинская ул., 137, корп. 2 отзывы",
+   "indicators": {
+    "TOTAL_SHOWS": 8.0,
+    "TOTAL_CLICKS": 2.0,
+    "AVG_SHOW_POSITION": 4.75
+   }
+  },
+  {
+   "query_id": "86f95672ecd72da8",
+   "query_text": "спортзал баланс",
+   "indicators": {
+    "TOTAL_SHOWS": 7.0,
+    "TOTAL_CLICKS": 1.0,
+    "AVG_SHOW_POSITION": 1.8571428571428572
+   }
+  },
+  {
+   "query_id": "9ddfdecb76db546c",
+   "query_text": "balance бородинская ул., 137, корп. 2 цены",
+   "indicators": {
+    "TOTAL_SHOWS": 7.0,
+    "TOTAL_CLICKS": 1.0,
+    "AVG_SHOW_POSITION": 2.2857142857142856
+   }
+  },
+  {
+   "query_id": "9e2a716e3a921e11",
+   "query_text": "кафе баланс краснодар",
+   "indicators": {
+    "TOTAL_SHOWS": 7.0,
+    "TOTAL_CLICKS": 3.0,
+    "AVG_SHOW_POSITION": 1.5714285714285714
+   }
+  },
+  {
+   "query_id": "a1e46ce7dd77f6fb",
+   "query_text": "спорт зал",
+   "indicators": {
+    "TOTAL_SHOWS": 6.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 11.166666666666666
+   }
+  },
+  {
+   "query_id": "076b666af5ddb5c3",
+   "query_text": "фитнес клуб баланс туапсе",
+   "indicators": {
+    "TOTAL_SHOWS": 7.0,
+    "TOTAL_CLICKS": 4.0,
+    "AVG_SHOW_POSITION": 2.0
+   }
+  },
+  {
+   "query_id": "1ddb34f9692bd6e5",
+   "query_text": "фитнес спортзал",
+   "indicators": {
+    "TOTAL_SHOWS": 7.0,
+    "TOTAL_CLICKS": 0.0,
+    "AVG_SHOW_POSITION": 10.285714285714286
+   }
+  },
+  {
+   "query_id": "5510873157651764",
+   "query_text": "баланс краснодар фитнес",
+   "indicators": {
+    "TOTAL_SHOWS": 7.0,
+    "TOTAL_CLICKS": 3.0,
+    "AVG_SHOW_POSITION": 1.2857142857142858
+   }
+  }
+ ],
+ "date_from": "2026-10-01",
+ "date_to": "2026-11-25"
+}

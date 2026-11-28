@@ -1,0 +1,166 @@
+[
+ {
+  "query": "site:balance-fit.ru",
+  "engine": "yandex",
+  "region": 225,
+  "status": "measured",
+  "adresa": [
+   "https://fit.ru/"
+  ]
+ },
+ {
+  "query": "site:balance-fit.ru",
+  "engine": "google",
+  "region": "Russia",
+  "status": "net_dannyh",
+  "prichina": "код 15: Для заданного поискового запроса отсутствуют результаты поиска."
+ },
+ {
+  "query": "фитнес краснодар",
+  "engine": "yandex",
+  "region": 53,
+  "status": "measured",
+  "adresa": [
+   "https://yandex.ru/maps/35/krasnodar/search/Спортзалы/?page=2",
+   "https://2gis.ru/krasnodar/search/fitnes_kluby/rubricId/268",
+   "https://zoon.ru/krasnodar/fitness/",
+   "https://www.ddxfitness.ru/clubs/ddx-krasnodar-infiniti/",
+   "https://www.xfit.ru/club/krasnodar/",
+   "https://megafitness.club/?ybaip=1",
+   "https://www.fitmost.ru/krdr/fitness",
+   "https://sportgyms.ru/krasnodar/",
+   "https://boomfitness.ru/krasnodar_cn",
+   "https://bull-gym.ru/fmr"
+  ]
+ },
+ {
+  "query": "абонемент фитнес краснодар купить",
+  "engine": "yandex",
+  "region": 53,
+  "status": "measured",
+  "adresa": [
+   "https://rep-it.ru/",
+   "https://www.avito.ru/krasnodar/sport_i_otdyh/fitnes_i_trenazhyory/karty_i_abonementy-ASgBAgICAkTKAuAKmIUVlOCQAw?q=абонемент в фитнес",
+   "https://www.xfit.ru/club/krasnodar/x-fit-yubileinyi-partner/cards/",
+   "https://diggerfit.ru/klubnyye-karty/",
+   "https://megafitness.club/",
+   "https://krasnodar.alexfitness.ru/",
+   "https://galaktika.darkfit.ru/tariffs/",
+   "https://non-stop.club/abonementy/",
+   "https://yandex.ru/maps/35/krasnodar/search/Безлимитные абонементы/",
+   "https://www.ddxfitness.ru/clubs/ddx-krasnodar-infiniti/"
+  ]
+ },
+ {
+  "query": "спортзал краснодар цена абонемента",
+  "engine": "yandex",
+  "region": 53,
+  "status": "measured",
+  "adresa": [
+   "https://rep-it.ru/",
+   "https://zoon.ru/krasnodar/fitness/price/trenazhernyj_zal/",
+   "https://2gis.ru/krasnodar/search/Тренажёрные залы цены",
+   "https://yandex.ru/maps/org/pro100_sport/24597968118/prices/",
+   "https://www.ddxfitness.ru/clubs/ddx-krasnodar-solnechnaya/",
+   "https://domfk.ru/ceny/",
+   "https://galaktika.darkfit.ru/tariffs/",
+   "https://domfk-vostochka.ru/ceny/",
+   "https://www.avito.ru/krasnodar/sport_i_otdyh/fitnes_i_trenazhery-ASgBAgICAUTKAuAK?q=абонемент в тренажерный зал",
+   "https://diggerfit.ru/klubnyye-karty/"
+  ]
+ },
+ {
+  "query": "тренажерный зал краснодар",
+  "engine": "yandex",
+  "region": 53,
+  "status": "net_dannyh",
+  "prichina": "код 500: Выполните перезапрос. Ответ от поисковой системы не получен."
+ },
+ {
+  "query": "бассейн краснодар",
+  "engine": "yandex",
+  "region": 53,
+  "status": "measured",
+  "adresa": [
+   "https://yandex.ru/maps/35/krasnodar/search/бассейны/?page=2",
+   "https://2gis.ru/krasnodar/search/bassejjny/rubricId/261",
+   "https://sportgyms.ru/krasnodar/pool/",
+   "https://krasnodar.termoland.ru/",
+   "https://zoon.ru/krasnodar/entertainment/type/bassejn/",
+   "https://городспорта.рф/plavanie.html",
+   "https://forma-fit.com/pool",
+   "https://93.ru/text/summer/2026/07/20/76473530/",
+   "https://vk.ru/shkolaplavaniyakrd",
+   "https://domfk.ru/bassejn-v-krasnodare/"
+  ]
+ },
+ {
+  "query": "спа краснодар",
+  "engine": "yandex",
+  "region": 53,
+  "status": "measured",
+  "adresa": [
+   "https://yandex.ru/maps/35/krasnodar/category/spa/184105818/",
+   "https://2gis.ru/krasnodar/search/Spa-салоны",
+   "https://www.tripadvisor.ru/Attractions-g298532-Activities-c40-Krasnodar_Krasnodar_Krai_Southern_District.html",
+   "https://krasnodar.termoland.ru/spa/",
+   "https://райская-птица-спа.рф/promo",
+   "https://краснодар.экстраспа.рф/spamenu",
+   "https://prodoctorov.ru/krasnodar/uslugi/spa-procedury/",
+   "https://altayspa.ru/krasnodar/",
+   "https://zoon.ru/krasnodar/beauty/type/spa_salon/",
+   "https://grandhotelkrd.ru/services/spa-tsentr/"
+  ]
+ },
+ {
+  "query": "фитнес краснодар",
+  "engine": "google",
+  "region": "Krasnodar",
+  "status": "measured",
+  "adresa": [
+   "https://2gis.ru/krasnodar/search/fitnes_kluby/rubricId/268",
+   "https://yandex.ru/maps/discovery/podborka_fitnes-klub_krasnodar-35/",
+   "https://www.xfit.ru/club/krasnodar/",
+   "https://bcroc.ru/",
+   "https://boomfitness.ru/krasnodar_fs",
+   "https://betone-fit.ru/",
+   "https://www.fitmost.ru/krdr/fitness",
+   "https://zhenskiy-fitnes.ru/",
+   "https://vk.ru/orangefitness"
+  ]
+ },
+ {
+  "query": "абонемент фитнес краснодар купить",
+  "engine": "google",
+  "region": "Krasnodar",
+  "status": "measured",
+  "adresa": [
+   "https://2gis.ru/krasnodar/search/Абонемент в фитнес с бассейном",
+   "https://2gis.ru/krasnodar/search/Дешёвые залы",
+   "https://krasnodar.biglion.ru/services/fitness/fitnes-i-trenazhernyy-zal/",
+   "https://2gis.ru/krasnodar/search/Персональные тренировки",
+   "https://2gis.ru/krasnodar/search/Фитнес краснодар московская",
+   "https://krasnodar.fitness-firmika.ru/__abonement_halfyear",
+   "https://www.avito.ru/krasnodar/sport_i_otdyh/abonement_v_fitnes_klub_s_basseynom_8514115944",
+   "https://krasnodar.biglion.ru/deals/month-membership-yubileyny-50/",
+   "https://uslugio.org/krasnodar/17/abonement-v-fitnes-klub"
+  ]
+ },
+ {
+  "query": "бассейн краснодар",
+  "engine": "google",
+  "region": "Krasnodar",
+  "status": "measured",
+  "adresa": [
+   "https://2gis.ru/krasnodar/search/Бассейн открытый в центре",
+   "https://2gis.ru/krasnodar/search/Бассейны с проживанием",
+   "https://2gis.ru/krasnodar/search/Бассейн открытыйкраснодар",
+   "https://2gis.ru/krasnodar/search/Бассейны доя взрослых в краснодаре адреса",
+   "https://2gis.ru/krasnodar/search/Бассейны плавательный",
+   "https://zoon.ru/krasnodar/entertainment/price/bassejn/",
+   "https://krasnodar.gdekrasa.ru/basseyny",
+   "https://mir23.ru/firms/cat-bassejjny/",
+   "https://2gis.ru/krasnodar/search/Бассейн для взрослых рядом"
+  ]
+ }
+]

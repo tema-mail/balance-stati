@@ -1,0 +1,1091 @@
+{
+ "query": {
+  "ids": [
+   71090701
+  ],
+  "dimensions": [
+   "ym:s:startURLPath"
+  ],
+  "metrics": [
+   "ym:s:visits",
+   "ym:s:goal153512305visits",
+   "ym:s:goal504462922visits",
+   "ym:s:goal680610326visits"
+  ],
+  "sort": [
+   "-ym:s:visits"
+  ],
+  "date1": "2026-10-31",
+  "date2": "2026-11-27",
+  "filters": "ym:s:lastsignTrafficSource=='organic'",
+  "limit": 10000,
+  "offset": 1,
+  "group": "Week",
+  "benchmarks_version": "1794787200000",
+  "benchmarks_sub_industry": "false",
+  "auto_group_size": "1",
+  "exp_bucket_size": "100",
+  "attr_name": "",
+  "funnel_window": "",
+  "benchmarks_quantile": "50",
+  "time_interval": "1SECOND",
+  "intervals": "1",
+  "quantile": "50",
+  "offline_window": "21",
+  "attribution": "CROSS_DEVICE_LAST_SIGNIFICANT",
+  "currency": "RUB",
+  "benchmarks_attribution": "Automatic",
+  "adfox_event_id": "0",
+  "funnel_pattern": ""
+ },
+ "data": [
+  {
+   "dimensions": [
+    {
+     "name": "/",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    1054.0,
+    66.0,
+    41.0,
+    21.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/admiral",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    576.0,
+    26.0,
+    22.0,
+    18.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/abricosovo",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    418.0,
+    31.0,
+    12.0,
+    5.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/imperial",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    284.0,
+    22.0,
+    17.0,
+    8.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/imperial/schedule",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    106.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/imperial/cards",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    104.0,
+    4.0,
+    4.0,
+    2.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/imperial/spa",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    77.0,
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/imperial/cafe",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    56.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/imperial/job",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    52.0,
+    9.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/abricosovo/account",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    44.0,
+    8.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/abricosovo/schedule",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    43.0,
+    2.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/imperial/promotions",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    39.0,
+    2.0,
+    2.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/imperial/contacts",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    37.0,
+    0.0,
+    0.0,
+    1.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/admiral/schedule",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    28.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/abricosovo/contacts",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    25.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/abricosovo/promotions",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    24.0,
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/imperial/kids",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    23.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/abricosovo/services",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    17.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/admiral/cards",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    15.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/admiral/kids",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    15.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/abricosovo/cards",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    14.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/admiral/contacts",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    13.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/admiral/promotions",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    13.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/imperial/kids/services",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    13.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/imperial/spa/price",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    13.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/abricosovo/menu",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    11.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/imperial/services",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    10.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/abricosovo/kids",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    9.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/imperial/news",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    9.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/main",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    9.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/imperial/pravila",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    8.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/admiral/news",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    7.0,
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/admiral/blog/shkola-plavaniya-tuapse",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    6.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/trainers_abricosovo",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    6.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/abricosovo/jobs",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    5.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/abricosovo/spa",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    5.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/admiral/blog/bassejn-tuapse",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    5.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/admiral/blog/fitnes-klub-tuapse",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    5.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/admiral/services",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    5.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/abricosovo/blog/inbody-krasnodar",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/admiral/jobs",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    4.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/abricosovo/blog/tancevalnaya-aerobika-krasnodar",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/abricosovo/rekvizity",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/abricosovo/spa/price",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/admiral/blog/edinoborstva-tuapse",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/admiral/blog/igrovaya-komnata-tuapse",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/day",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/lkabrikosovo",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    3.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/abricosovo/blog/fitnes-dlya-nachinayushchih-krasnodar",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/abricosovo/blog/obuchenie-plavaniyu-vzroslyh-krasnodar",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/borodinskaya/blog/trener-po-plavaniyu-krasnodar",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/imperial/dogovor",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/oferta_case_adm",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    2.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/page141512016.html",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    2.0,
+    1.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/abricosovo/blog/grudnichkovoe-plavanie-krasnodar",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/abricosovo/blog/infrakrasnaya-sauna-krasnodar",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/abricosovo/blog/kak-vybrat-fitnes-klub-krasnodar",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/abricosovo/blog/personalnyj-trener-krasnodar",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/abricosovo/blog/pitanie-do-i-posle-trenirovki-krasnodar",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/abricosovo/news",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/abricosovo/oplata",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/admiral/blog/giperekstenziya-tuapse",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/admiral/blog/pilates-tuapse",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/admiral/blog/sajkl-tuapse",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/admiral/blog/trenajernyj-zal-tuapse",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/admiral/blog/uprazhneniya-dlya-shei-tuapse",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/borodinskaya/blog/plavanie-dla-detej-krasnodar",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/borodinskaya/blog/solyarij-krasnodar",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/challenge",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/loylity_page",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/page82104286.html",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/tilda/form4994989701/submitted/",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    1.0,
+    1.0,
+    1.0,
+    0.0
+   ]
+  },
+  {
+   "dimensions": [
+    {
+     "name": "/trainers_admiral",
+     "favicon": "balance-fit.ru"
+    }
+   ],
+   "metrics": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "total_rows": 73,
+ "total_rows_rounded": false,
+ "sampled": false,
+ "contains_sensitive_data": false,
+ "sample_share": 1.0,
+ "sample_size": 10979,
+ "sample_space": 10979,
+ "data_lag": 0,
+ "totals": [
+  3263.0,
+  177.0,
+  102.0,
+  55.0
+ ],
+ "min": [
+  1.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "max": [
+  1054.0,
+  66.0,
+  41.0,
+  21.0
+ ]
+}

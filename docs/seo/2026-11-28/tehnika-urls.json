@@ -1,0 +1,48 @@
+[
+ {
+  "url": "http://balance-fit.ru/",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ {
+  "url": "https://balance-fit.ru/",
+  "final": "https://balance-fit.ru/",
+  "status": 200,
+  "content_type": "text/html; charset=UTF-8"
+ },
+ {
+  "url": "https://www.balance-fit.ru/",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ {
+  "url": "http://www.balance-fit.ru/",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ {
+  "url": "https://balance-fit.ru/robots.txt",
+  "final": "https://balance-fit.ru/robots.txt",
+  "status": 200,
+  "content_type": "text/plain; charset=UTF-8"
+ },
+ {
+  "url": "https://balance-fit.ru/sitemap.xml",
+  "final": "https://balance-fit.ru/sitemap.xml",
+  "status": 200,
+  "content_type": "application/xml"
+ },
+ {
+  "url": "https://balance-fit.ru/definitely-not-a-page-92837",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ {
+  "url": "https://balance-fit.ru/abricosovo/blog",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ {
+  "url": "https://balance-fit.ru/imperial/blog",
+  "error": "HTTP Error 403: Forbidden"
+ },
+ {
+  "url": "https://balance-fit.ru/admiral/blog",
+  "error": "HTTP Error 403: Forbidden"
+ }
+]
