@@ -3,8 +3,9 @@
 обоснование из шапки) и день в плане выхода. Текст статьи в завод не копируется – кабинет открывает превью.
 Запуск на claude-vps от пользователя zavod:
   PYTHONPATH=/opt/zavod/app python3 stati_v_zavod.py /opt/zavod/data/zavod.db <папка со статьями> [--dry] [--s 2026-12-01]
---dry – на копии базы. --s – брать статьи с этой даты. Повторный запуск: статья уже есть (по slug) –
-обновляет только обоснование. Ничего не выкладывает: статус «готово», выкладка – отдельным «да»."""
+--dry – на копии базы. --s – брать статьи с этой даты. Для предварительного согласования достаточно превью;
+Tilda UID добавляется, если уже есть. Повторный запуск: статья уже есть (по slug) – обновляет обоснование
+и UID, если он появился. Ничего не выкладывает: статус «готово», выкладка – отдельным «да»."""
 import json, re, shutil, sys, tempfile, time
 from pathlib import Path
 
@@ -37,16 +38,14 @@ def zagruzit(con, papka: Path, s_daty: str = "") -> list[str]:
         iso = f"{god}-{mes}-{den}"
         if s_daty and iso < s_daty:
             continue
-        if d["slug"] not in uids:
-            itogi.append(f"{iso} {d['slug']}: СТОП нет Tilda UID – сначала создать нативный черновик")
-            continue
+        uid = uids.get(d["slug"], "")
         ob = obosnovanie(d)
         byl = con.execute("SELECT id, dannye FROM stati_chernoviki WHERE site_id=? AND slug=?", (sid, d["slug"])).fetchone()
         if byl:
             dn = json.loads(byl["dannye"] or "{}")
             izmenen = False
-            if dn.get("tilda_uid") != uids[d["slug"]]:
-                dn["tilda_uid"] = uids[d["slug"]]
+            if uid and dn.get("tilda_uid") != uid:
+                dn["tilda_uid"] = uid
                 izmenen = True
             if ob and dn.get("obosnovanie") != ob:
                 dn["obosnovanie"] = ob
@@ -62,7 +61,9 @@ def zagruzit(con, papka: Path, s_daty: str = "") -> list[str]:
             itogi.append(f"{iso} {d['slug']}: СТОП нет обоснования в шапке")
             continue
         now = time.time()
-        dn = {"prevyu": PREVYU.format(slug=d["slug"]), "obosnovanie": ob, "tilda_uid": uids[d["slug"]]}
+        dn = {"prevyu": PREVYU.format(slug=d["slug"]), "obosnovanie": ob}
+        if uid:
+            dn["tilda_uid"] = uid
         con.execute("BEGIN")
         try:
             cid = con.execute("INSERT INTO stati_chernoviki(site_id, tema, slug, dannye, status, url, created, updated) "

@@ -156,7 +156,8 @@
     "room": "refs/3d/abricosovo/03-kafe.jpg",
     "trainer": null,
     "status": "accepted",
-    "variants": 1
+    "variants": 1,
+    "source": "gemini"
   },
   {
     "article": 39,
@@ -165,8 +166,9 @@
     "prompt": "Изменить реальную фотографию Balance кафе: крупный план вымышленных рук клиента и сотрудника, сравнивающих две безымянные упаковки с пустыми этикетками, естественные пальцы, исходная мебель и свет, кадр 16:9, без текста",
     "room": "refs/3d/abricosovo/03-kafe-v.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 1,
+    "source": "gemini"
   },
   {
     "article": 39,
@@ -175,8 +177,9 @@
     "prompt": "Изменить реальную фотографию Balance кафе Абрикосово: вымышленный мужчина после тренировки выбирает блюдо у витрины без читаемых надписей, обычная одежда, исходный интерьер и освещение, кадр 16:9, без текста",
     "room": "refs/3d/abricosovo/02-holl-kafe.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 2,
+    "source": "gemini"
   },
   {
     "article": 39,
@@ -185,8 +188,9 @@
     "prompt": "Изменить реальную фотографию Balance кафе: вымышленная клиентка держит тарелку с обычным полноценным блюдом и стакан воды после занятия, естественная поза, исходный интерьер, кадр 16:9, без текста",
     "room": "refs/3d/abricosovo/03-kafe.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 1,
+    "source": "gemini"
   },
   {
     "article": 40,
@@ -195,8 +199,9 @@
     "prompt": "Изменить реальную фотографию маникюрного кабинета Balance спа из фотобанка Drive: вымышленная клиентка наносит каплю масла на кожу вокруг ногтя, мастер рядом объясняет уход, правильные кисти и пальцы, исходный интерьер и свет, репортажный кадр 4:3, без текста",
     "room": "refs/3d/imperial/31-pedikyur.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 1,
+    "source": "gemini"
   },
   {
     "article": 40,
@@ -205,8 +210,9 @@
     "prompt": "Изменить реальную фотографию Balance спа: крупный план вымышленных рук, мастер аккуратно использует пушер на смягчённой коже, без крови и глубокого среза, исходный кабинет, кадр 16:9, без текста",
     "room": "refs/3d/imperial/31-pedikyur.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 1,
+    "source": "gemini"
   },
   {
     "article": 40,
@@ -215,8 +221,9 @@
     "prompt": "Изменить реальную фотографию маникюрного кабинета Balance спа: вымышленный мастер раскладывает обработанные инструменты и одноразовые материалы без надписей, клиентка наблюдает, исходное освещение, кадр 16:9, без текста",
     "room": "refs/3d/imperial/31-pedikyur.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 1,
+    "source": "gemini"
   },
   {
     "article": 40,
@@ -225,8 +232,9 @@
     "prompt": "Изменить реальную фотографию Balance спа: вымышленная клиентка с аккуратным маникюром держит крем без этикетки и обсуждает домашний уход с мастером, исходная мебель и свет, кадр 16:9, без текста",
     "room": "refs/3d/imperial/26-spa.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 41,
@@ -239,8 +247,9 @@
       "role": "ГП",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ГП/01.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 41,
@@ -253,8 +262,9 @@
       "role": "ГП",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ГП/01.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 41,
@@ -267,22 +277,24 @@
       "role": "ГП",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ГП/01.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 41,
     "slug": "tabata-trenirovka-tuapse",
     "index": 3,
     "prompt": "Изменить реальную фотографию функциональной зоны Balance Адмирал: вымышленные клиент и тренер спокойно обсуждают самочувствие после интервального занятия, клиент держит воду, исходный свет и геометрия, кадр 16:9, без текста",
-    "room": "refs/3d/admiral/11-funktsionalnyy-trening.jpg",
+    "room": "refs/3d/admiral/01-vhod-v.jpg",
     "trainer": {
       "name": "Олеся Волкова",
       "role": "ГП",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ГП/01.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 42,
@@ -295,8 +307,9 @@
       "role": "ГП",
       "ref": "ii-fotograf/2026-11-29/short/Balance Абрикосово_ГП/01.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 42,
@@ -309,8 +322,9 @@
       "role": "ГП",
       "ref": "ii-fotograf/2026-11-29/short/Balance Абрикосово_ГП/01.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 42,
@@ -323,22 +337,24 @@
       "role": "ГП",
       "ref": "ii-fotograf/2026-11-29/short/Balance Абрикосово_ГП/01.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 42,
     "slug": "myshtsy-kora-uprazhneniya-krasnodar",
     "index": 3,
     "prompt": "Изменить реальную фотографию функциональной зоны Balance Абрикосово: вымышленный клиент идёт с одной умеренной гантелью в руке, корпус ровный, тренер рядом оценивает походку, исходный свет и оборудование, кадр 16:9, без текста",
-    "room": "refs/3d/abricosovo/09-funktsionalnyy-trening.jpg",
+    "room": "refs/3d/abricosovo/01-resepshen-v.jpg",
     "trainer": {
       "name": "Ксения Ермолова",
       "role": "ГП",
       "ref": "ii-fotograf/2026-11-29/short/Balance Абрикосово_ГП/01.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 43,
@@ -347,8 +363,9 @@
     "prompt": "Изменить реальную фотографию бассейна Balance Империал из фотобанка Drive: вымышленная женщина спокойно плавает в свободной дорожке в мягком темпе, исходная вода, дорожки, архитектура и свет сохранить, репортажный кадр 4:3, без текста и логотипов",
     "room": "refs/3d/imperial/21-basseyn.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 43,
@@ -357,8 +374,9 @@
     "prompt": "Изменить реальную фотографию хаммама Balance Империал: вымышленная клиентка сидит на лежаке отдыха рядом с банной зоной с полотенцем и водой, без перегрева, исходный интерьер и свет, кадр 16:9, без текста",
     "room": "refs/3d/imperial/24-hammam.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 43,
@@ -367,8 +385,9 @@
     "prompt": "Изменить реальную фотографию массажного кабинета Balance Империал: вымышленный специалист проводит спокойный расслабляющий массаж спины клиентке, профессиональная драпировка, правильная анатомия рук, исходный кабинет, кадр 16:9, без текста",
     "room": "refs/3d/imperial/28-massazh.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 43,
@@ -377,64 +396,69 @@
     "prompt": "Изменить реальную фотографию Balance кафе Империал: вымышленная клиентка в обычной одежде пьёт воду и ест лёгкое блюдо после процедур, исходный интерьер и освещение, кадр 16:9, без текста",
     "room": "refs/3d/imperial/05-kafe.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 44,
     "slug": "kak-sest-na-shpagat-vzroslomu-tuapse",
     "index": 0,
     "prompt": "Изменить реальную фотографию зоны стретчинга Balance Адмирал из фотобанка Drive: вымышленная женщина 35 лет выполняет низкий выпад с опорой рук на блоки, таз ровный, тренер рядом, правильные колени и стопы, исходный зал и свет, репортажный кадр 4:3, без текста",
-    "room": "refs/3d/admiral/11-funktsionalnyy-trening.jpg",
+    "room": "refs/3d/admiral/01-vhod.jpg",
     "trainer": {
       "name": "Жанна Карабаджан",
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/01.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 44,
     "slug": "kak-sest-na-shpagat-vzroslomu-tuapse",
     "index": 1,
     "prompt": "Изменить реальную фотографию студии Balance Адмирал: вымышленный взрослый клиент лёжа использует ремень для мягкой работы с задней поверхностью бедра, вторая нога согнута, тренер контролирует положение таза, исходный интерьер, кадр 16:9, без текста",
-    "room": "refs/3d/admiral/13-zal-gruppovyh-1.jpg",
+    "room": "refs/3d/admiral/05-trenazhernyy-zal-v.jpg",
     "trainer": {
       "name": "Жанна Карабаджан",
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/01.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 44,
     "slug": "kak-sest-na-shpagat-vzroslomu-tuapse",
     "index": 2,
     "prompt": "Изменить реальную фотографию функциональной зоны Balance Адмирал: вымышленный клиент выполняет отведение таза назад на четвереньках с разведёнными коленями в комфортной амплитуде, без прогиба и боли, тренер сбоку, кадр 16:9, без текста",
-    "room": "refs/3d/admiral/11-funktsionalnyy-trening.jpg",
+    "room": "refs/3d/admiral/02-resepshen-v.jpg",
     "trainer": {
       "name": "Жанна Карабаджан",
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/01.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 44,
     "slug": "kak-sest-na-shpagat-vzroslomu-tuapse",
     "index": 3,
     "prompt": "Изменить реальную фотографию зоны стретчинга Balance Адмирал: вымышленные клиент и тренер обсуждают дневник подвижности у коврика, без демонстрации полного шпагата, обычные люди, исходный свет, кадр 16:9, без текста",
-    "room": "refs/3d/admiral/11-funktsionalnyy-trening.jpg",
+    "room": "refs/3d/admiral/02-resepshen.jpg",
     "trainer": {
       "name": "Жанна Карабаджан",
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/01.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 45,
@@ -443,18 +467,20 @@
     "prompt": "Изменить реальное фото массажного кабинета Balance Абрикосово: добавить вымышленного специалиста и взрослую клиентку, спокойное обсуждение перед процедурой, одежда без надписей, естественная анатомия рук, репортажный кадр 4:3, сохранить интерьер и свет, без текста и логотипов",
     "room": "refs/3d/abricosovo/24-massazh.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 45,
     "slug": "massazh-dlya-pohudeniya-krasnodar",
     "index": 1,
     "prompt": "Изменить реальное фото массажного кабинета Balance Абрикосово: вымышленный специалист выполняет аккуратный массаж взрослому клиенту, профессиональная этичная сцена, без медицинских атрибутов и обещаний, реалистичные руки, горизонтальный кадр 16:9, без текста",
-    "room": "refs/3d/abricosovo/24-massazh.jpg",
+    "room": "refs/3d/abricosovo/01-resepshen.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 45,
@@ -463,8 +489,9 @@
     "prompt": "Изменить реальное фото Balance кафе Абрикосово: добавить вымышленную взрослую клиентку за столом с обычным блюдом и водой после тренировки, без читаемых этикеток и экранов, естественный репортаж, кадр 16:9, сохранить интерьер, без текста",
     "room": "refs/3d/abricosovo/03-kafe.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 45,
@@ -473,48 +500,53 @@
     "prompt": "Изменить реальное фото зоны релакса Balance Абрикосово: добавить вымышленную взрослую клиентку, спокойно отдыхающую на лежаке после процедуры, одежда и полотенце без надписей, исходный свет и архитектура, кадр 16:9, без текста",
     "room": "refs/3d/abricosovo/17-basseyn.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 46,
     "slug": "mozhno-li-v-bassejn-pri-prostude-krasnodar",
     "index": 0,
     "prompt": "Изменить реальное фото бассейна Balance Империал: добавить вымышленного тренера и взрослого клиента на бортике, спокойный разговор перед занятием, оба здоровы и одеты для бассейна без надписей, без медицинских атрибутов, естественная анатомия, кадр 4:3, без текста",
-    "room": "refs/3d/imperial/21-basseyn.jpg",
+    "room": "refs/3d/imperial/21-basseyn-v.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 46,
     "slug": "mozhno-li-v-bassejn-pri-prostude-krasnodar",
     "index": 1,
     "prompt": "Изменить реальное фото бассейна Balance Империал: добавить вымышленного взрослого пловца, спокойно плывущего кролем на спокойной дорожке, правильная техника и анатомия, без других людей, сохранить архитектуру и свет, кадр 16:9, без текста и логотипов",
-    "room": "refs/3d/imperial/21-basseyn.jpg",
+    "room": "refs/3d/imperial/22-detskiy-basseyn-v.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 46,
     "slug": "mozhno-li-v-bassejn-pri-prostude-krasnodar",
     "index": 2,
     "prompt": "Изменить реальное фото бассейна Balance Империал: вымышленный тренер на бортике наблюдает за взрослым клиентом в воде и показывает спокойный темп, без спасательных драматичных сцен, правильные руки и пропорции, кадр 16:9, без текста",
-    "room": "refs/3d/imperial/05-kafe.jpg",
+    "room": "refs/3d/imperial/05-kafe-v.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 46,
     "slug": "mozhno-li-v-bassejn-pri-prostude-krasnodar",
     "index": 3,
     "prompt": "Изменить реальное фото зоны релакса у бассейна Balance Империал: добавить вымышленного взрослого клиента, отдыхающего после плавания с водой и полотенцем без надписей, репортажная сцена, кадр 16:9, без текста",
-    "room": "refs/3d/imperial/21-basseyn.jpg",
+    "room": "refs/3d/imperial/22-detskiy-basseyn.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 47,
@@ -527,50 +559,54 @@
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/03.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 47,
     "slug": "krugovaya-trenirovka-tuapse",
     "index": 1,
     "prompt": "Изменить реальное фото тренажёрного зала Balance Адмирал: добавить вымышленного взрослого клиента, выполняющего контролируемые приседания с небольшой гантелей, рядом тренер по референсу Евгения Шаповалова, правильная техника и стопы, кадр 16:9, без текста",
-    "room": "refs/3d/admiral/07-trenazhernyy-zal.jpg",
+    "room": "refs/3d/admiral/05-trenazhernyy-zal.jpg",
     "trainer": {
       "name": "Евгений Шаповалов",
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/03.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 47,
     "slug": "krugovaya-trenirovka-tuapse",
     "index": 2,
     "prompt": "Изменить реальное фото блочного тренажёра Balance Адмирал: добавить вымышленную взрослую клиентку, выполняющую тягу с нейтральной спиной, тренер рядом корректирует положение плеч, реалистичные руки, кадр 16:9, сохранить оборудование, без текста",
-    "room": "refs/3d/admiral/07-trenazhernyy-zal.jpg",
+    "room": "refs/3d/admiral/06-trenazhernyy-zal.jpg",
     "trainer": {
       "name": "Евгений Шаповалов",
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/03.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 47,
     "slug": "krugovaya-trenirovka-tuapse",
     "index": 3,
     "prompt": "Изменить реальное фото функциональной зоны Balance Адмирал: добавить вымышленного тренера и клиента во время спокойного разговора между упражнениями, вода без этикетки, без читаемых таймеров, кадр 16:9, без текста",
-    "room": "refs/3d/admiral/07-trenazhernyy-zal.jpg",
+    "room": "refs/3d/admiral/13-zal-gruppovyh-1-v.jpg",
     "trainer": {
       "name": "Евгений Шаповалов",
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/03.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 48,
@@ -583,50 +619,54 @@
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Абрикосово_ТЗ/01.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 48,
     "slug": "kreatin-dlya-chego-nuzhen-krasnodar",
     "index": 1,
     "prompt": "Изменить реальное фото тренажёрного зала Balance Абрикосово: вымышленный взрослый клиент выполняет жим с умеренным весом, тренер рядом контролирует технику, реалистичные руки и стопы, кадр 16:9, без текста",
-    "room": "refs/3d/abricosovo/06-trenazhernyy-zal.jpg",
+    "room": "refs/3d/abricosovo/05-trenazhernyy-zal-v.jpg",
     "trainer": {
       "name": "Сергей Белов",
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Абрикосово_ТЗ/01.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 48,
     "slug": "kreatin-dlya-chego-nuzhen-krasnodar",
     "index": 2,
     "prompt": "Изменить реальное фото Balance кафе Абрикосово: добавить вымышленного взрослого клиента за столом с обычным блюдом, водой и овощами, без упаковок спортивного питания, естественный репортаж, кадр 16:9, без текста",
-    "room": "refs/3d/abricosovo/03-kafe.jpg",
+    "room": "refs/3d/abricosovo/03-kafe-v.jpg",
     "trainer": {
       "name": "Сергей Белов",
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Абрикосово_ТЗ/01.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 48,
     "slug": "kreatin-dlya-chego-nuzhen-krasnodar",
     "index": 3,
     "prompt": "Изменить реальное фото зала Balance Абрикосово: вымышленный тренер и клиент обсуждают неделю у стойки, никаких читаемых документов и логотипов, исходный интерьер и свет, кадр 16:9",
-    "room": "refs/3d/abricosovo/06-trenazhernyy-zal.jpg",
+    "room": "refs/3d/abricosovo/05-trenazhernyy-zal.jpg",
     "trainer": {
       "name": "Сергей Белов",
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Абрикосово_ТЗ/01.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 49,
@@ -635,28 +675,31 @@
     "prompt": "Изменить реальное фото кабинета Balance спа Империала: добавить вымышленного специалиста и взрослую клиентку, разговор перед массажем ног, профессиональная одежда без надписей, этичная спокойная сцена, кадр 4:3, без текста",
     "room": "refs/3d/imperial/28-massazh.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 49,
     "slug": "massazh-nog-krasnodar",
     "index": 1,
     "prompt": "Изменить реальное фото массажного кабинета Balance спа: вымышленный специалист аккуратно выполняет массаж голени взрослой клиентки, анатомически правильные кисти и пальцы, без медицинских обещаний и крови, кадр 16:9, сохранить интерьер",
-    "room": "refs/3d/imperial/28-massazh.jpg",
+    "room": "refs/3d/imperial/27-podvodnyy-dush-massazh.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 49,
     "slug": "massazh-nog-krasnodar",
     "index": 2,
     "prompt": "Изменить реальное фото кабинета Balance спа: крупная профессиональная сцена массажа стопы взрослого клиента, пять пальцев, натуральные пропорции, чистые простыни без надписей, репортажный свет исходника, кадр 16:9, без текста",
-    "room": "refs/3d/imperial/28-massazh.jpg",
+    "room": "refs/3d/imperial/01-vhod-resepshen-v.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 49,
@@ -665,8 +708,9 @@
     "prompt": "Изменить реальное фото зоны отдыха Balance спа: добавить вымышленную взрослую клиентку, отдыхающую после процедуры с водой без этикетки, одежда без логотипов, кадр 16:9, без текста",
     "room": "refs/3d/imperial/26-spa.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 50,
@@ -675,38 +719,42 @@
     "prompt": "Изменить реальное фото зоны фитнес-диагностики Balance Адмирал: добавить вымышленного специалиста и взрослого клиента у оборудования ScanMe без читаемого экрана, профессиональная одежда без надписей, кадр 4:3, сохранить интерьер, без текста",
     "room": "refs/3d/admiral/15-studiya-personalnyh-1.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 50,
     "slug": "procent-zhira-v-organizme-tuapse",
     "index": 1,
     "prompt": "Изменить реальное фото тренажёрного зала Balance Адмирал: вымышленный тренер объясняет взрослой клиентке план, документ без читаемых цифр и графиков, спокойный разговор, кадр 16:9, без текста",
-    "room": "refs/3d/admiral/07-trenazhernyy-zal.jpg",
+    "room": "refs/3d/admiral/05-trenazhernyy-zal-v.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 50,
     "slug": "procent-zhira-v-organizme-tuapse",
     "index": 2,
     "prompt": "Изменить реальное фото зала Balance Адмирал: вымышленный взрослый клиент проводит нейтральный замер талии сантиметровой лентой без читаемой шкалы, одежда закрывает тело, корректная анатомия, кадр 16:9, без текста",
-    "room": "refs/3d/admiral/07-trenazhernyy-zal.jpg",
+    "room": "refs/3d/admiral/13-zal-gruppovyh-1.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 50,
     "slug": "procent-zhira-v-organizme-tuapse",
     "index": 3,
     "prompt": "Изменить реальное фото тренажёрного зала Balance Адмирал: тренер и взрослый клиент обсуждают дальнейшие занятия после диагностики, никаких читаемых экранов и документов, кадр 16:9, исходный свет",
-    "room": "refs/3d/admiral/15-studiya-personalnyh-1.jpg",
+    "room": "refs/3d/admiral/16-studiya-personalnyh-2.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 51,
@@ -715,28 +763,31 @@
     "prompt": "Изменить реальное фото массажного кабинета Balance Абрикосово: добавить вымышленного специалиста и взрослого мужчину, разговор перед процедурой, профессиональная одежда без надписей, спокойная этичная сцена, кадр 4:3, без текста",
     "room": "refs/3d/abricosovo/24-massazh.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 51,
     "slug": "massazh-dlya-muzhchin-krasnodar",
     "index": 1,
     "prompt": "Изменить реальное фото кабинета Balance Абрикосово: вымышленный специалист выполняет взрослому мужчине расслабляющий массаж спины, правильная анатомия рук, без медицинских атрибутов, кадр 16:9, сохранить интерьер, без текста",
-    "room": "refs/3d/abricosovo/24-massazh.jpg",
+    "room": "refs/3d/abricosovo/01-resepshen-v.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 51,
     "slug": "massazh-dlya-muzhchin-krasnodar",
     "index": 2,
     "prompt": "Изменить реальное фото массажного кабинета Абрикосово: вымышленный специалист проводит аккуратный спортивный массаж взрослому мужчине после нагрузки, профессиональная сцена без болезненной гримасы, кадр 16:9, без текста",
-    "room": "refs/3d/abricosovo/24-massazh.jpg",
+    "room": "refs/3d/abricosovo/01-resepshen.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 51,
@@ -745,8 +796,9 @@
     "prompt": "Изменить реальное фото зоны релакса Абрикосово: добавить вымышленного взрослого мужчину на лежаке после процедуры, вода без этикетки, одежда без логотипов, исходный свет, кадр 16:9, без текста",
     "room": "refs/3d/abricosovo/17-basseyn.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 52,
@@ -755,8 +807,9 @@
     "prompt": "Изменить реальное фото зала групповых программ Balance Империал: добавить вымышленного тренера по смешанным единоборствам и взрослого новичка, спокойное объяснение стойки, спортивная одежда без надписей, кадр 4:3, без текста",
     "room": "refs/3d/imperial/13-edinoborstva.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 52,
@@ -765,28 +818,31 @@
     "prompt": "Изменить реальное фото зала Balance Империал: вымышленный тренер показывает взрослому новичку базовую стойку и передвижение, без ударов и контактного боя, правильная анатомия, кадр 16:9, без текста",
     "room": "refs/3d/imperial/08-trenazhernyy-zal.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 52,
     "slug": "smeshannye-edinoborstva-krasnodar",
     "index": 2,
     "prompt": "Изменить реальное фото зала единоборств Balance Империал: два вымышленных взрослых спортсмена отрабатывают лёгкий технический элемент в защитной экипировке без травм и агрессии, тренер рядом, кадр 16:9, без текста",
-    "room": "refs/3d/imperial/13-edinoborstva.jpg",
+    "room": "refs/3d/imperial/13-edinoborstva-v.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 52,
     "slug": "smeshannye-edinoborstva-krasnodar",
     "index": 3,
     "prompt": "Изменить реальное фото тренажёрного зала Империала: вымышленный тренер показывает взрослому клиенту базовое силовое упражнение с небольшим весом, правильная техника, кадр 16:9, сохранить оборудование, без текста",
-    "room": "refs/3d/imperial/08-trenazhernyy-zal.jpg",
+    "room": "refs/3d/imperial/07-trenazhernyy-zal-v.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 53,
@@ -799,50 +855,54 @@
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/03.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 53,
     "slug": "planka-uprazhnenie-tuapse",
     "index": 1,
     "prompt": "Изменить реальное фото функциональной зоны Адмирала: вымышленная взрослая клиентка стоит в планке на локтях, тело собрано, шея нейтральна, пальцы и локти анатомически правильные, тренер наблюдает сбоку, кадр 16:9, без текста",
-    "room": "refs/3d/admiral/07-trenazhernyy-zal.jpg",
+    "room": "refs/3d/admiral/05-trenazhernyy-zal.jpg",
     "trainer": {
       "name": "Евгений Шаповалов",
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/03.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 53,
     "slug": "planka-uprazhnenie-tuapse",
     "index": 2,
     "prompt": "Изменить реальное фото зала Balance Адмирал: вымышленный взрослый новичок выполняет планку руками на устойчивой скамье, ноги устойчивы, без провисания поясницы, тренер рядом, кадр 16:9, без текста",
-    "room": "refs/3d/admiral/07-trenazhernyy-zal.jpg",
+    "room": "refs/3d/admiral/06-trenazhernyy-zal.jpg",
     "trainer": {
       "name": "Евгений Шаповалов",
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/03.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 53,
     "slug": "planka-uprazhnenie-tuapse",
     "index": 3,
     "prompt": "Изменить реальное фото зала Адмирала: тренер по референсу Евгения Шаповалова корректирует планку взрослого клиента словами и жестом без резкого нажатия, репортажный кадр 16:9, без текста",
-    "room": "refs/3d/admiral/07-trenazhernyy-zal.jpg",
+    "room": "refs/3d/admiral/13-zal-gruppovyh-1-v.jpg",
     "trainer": {
       "name": "Евгений Шаповалов",
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/03.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 54,
@@ -855,50 +915,54 @@
       "role": "ГП",
       "ref": "ii-fotograf/2026-11-29/short/Balance Абрикосово_ГП/01.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 54,
     "slug": "step-aerobika-krasnodar",
     "index": 1,
     "prompt": "Изменить реальное фото студии Абрикосово: небольшая группа вымышленных взрослых клиентов выполняет базовый шаг на степ-платформах, тренер по референсу Ксении Ермоловой впереди, реалистичные стопы и пропорции, кадр 16:9, без текста",
-    "room": "refs/3d/abricosovo/12-zal-gruppovyh-1.jpg",
+    "room": "refs/3d/abricosovo/12-zal-gruppovyh-1-v.jpg",
     "trainer": {
       "name": "Ксения Ермолова",
       "role": "ГП",
       "ref": "ii-fotograf/2026-11-29/short/Balance Абрикосово_ГП/01.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 54,
     "slug": "step-aerobika-krasnodar",
     "index": 2,
     "prompt": "Изменить реальное фото группового зала Balance Абрикосово: вымышленный тренер показывает взрослой клиентке полную постановку стопы на середину степ-платформы, безопасная высота, кадр 16:9, без текста",
-    "room": "refs/3d/abricosovo/12-zal-gruppovyh-1.jpg",
+    "room": "refs/3d/abricosovo/13-zal-gruppovyh-2.jpg",
     "trainer": {
       "name": "Ксения Ермолова",
       "role": "ГП",
       "ref": "ii-fotograf/2026-11-29/short/Balance Абрикосово_ГП/01.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 54,
     "slug": "step-aerobika-krasnodar",
     "index": 3,
     "prompt": "Изменить реальное фото студии Абрикосово: вымышленные взрослые клиенты спокойно отдыхают после занятия, вода без этикеток, платформы аккуратно стоят у края зала, кадр 16:9, без текста",
-    "room": "refs/3d/abricosovo/12-zal-gruppovyh-1.jpg",
+    "room": "refs/3d/abricosovo/05-trenazhernyy-zal-v.jpg",
     "trainer": {
       "name": "Ксения Ермолова",
       "role": "ГП",
       "ref": "ii-fotograf/2026-11-29/short/Balance Абрикосово_ГП/01.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 55,
@@ -907,18 +971,20 @@
     "prompt": "Изменить реальное фото душевой зоны Balance Империал: добавить вымышленного специалиста и взрослого клиента вне душа, спокойное объяснение порядка процедуры, одежда и полотенца без надписей, корректная приватная сцена, кадр 4:3, без текста",
     "room": "refs/3d/imperial/26-spa.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 55,
     "slug": "kontrastnyj-dush-krasnodar",
     "index": 1,
     "prompt": "Изменить реальное фото душевой Balance Империал: вымышленный взрослый клиент в закрытом купальнике принимает комфортный душ, без обнажения и экстремальной ледяной воды, сохранить интерьер, кадр 16:9, без текста",
-    "room": "refs/3d/imperial/26-spa.jpg",
+    "room": "refs/3d/imperial/26-spa-v.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 55,
@@ -927,32 +993,35 @@
     "prompt": "Изменить реальное фото зоны релакса Империала: вымышленный взрослый клиент спокойно отдыхает на лежаке с водой без этикетки после водных процедур, кадр 16:9, без текста",
     "room": "refs/3d/imperial/21-basseyn.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 55,
     "slug": "kontrastnyj-dush-krasnodar",
     "index": 3,
     "prompt": "Изменить реальное фото кабинета Balance спа: вымышленный специалист объясняет взрослому клиенту процедуру душа Шарко до начала, профессиональная одежда без надписей, кадр 16:9, без текста",
-    "room": "refs/3d/imperial/26-spa.jpg",
+    "room": "refs/3d/imperial/01-vhod-resepshen-v.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 56,
     "slug": "razminka-pered-trenirovkoj-tuapse",
     "index": 0,
     "prompt": "Изменить реальное фото тренажёрного зала Balance Адмирал: добавить вымышленного тренера по референсу Евгения Шаповалова и взрослого клиента, спокойное начало разминки, одежда без надписей, кадр 4:3, без текста",
-    "room": "refs/3d/admiral/07-trenazhernyy-zal.jpg",
+    "room": "refs/3d/admiral/05-trenazhernyy-zal-v.jpg",
     "trainer": {
       "name": "Евгений Шаповалов",
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/03.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 56,
@@ -965,36 +1034,39 @@
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/03.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 56,
     "slug": "razminka-pered-trenirovkoj-tuapse",
     "index": 2,
     "prompt": "Изменить реальное фото функциональной зоны Balance Адмирал: вымышленная взрослая клиентка выполняет контролируемые движения тазобедренных суставов, тренер рядом, кадр 16:9, без текста",
-    "room": "refs/3d/admiral/07-trenazhernyy-zal.jpg",
+    "room": "refs/3d/admiral/13-zal-gruppovyh-1.jpg",
     "trainer": {
       "name": "Евгений Шаповалов",
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/03.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 56,
     "slug": "razminka-pered-trenirovkoj-tuapse",
     "index": 3,
     "prompt": "Изменить реальное фото блочного тренажёра Balance Адмирал: вымышленный взрослый клиент выполняет лёгкий разминочный подход, тренер контролирует спину и плечи, кадр 16:9, без текста",
-    "room": "refs/3d/admiral/07-trenazhernyy-zal.jpg",
+    "room": "refs/3d/admiral/01-vhod-v.jpg",
     "trainer": {
       "name": "Евгений Шаповалов",
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/03.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 57,
@@ -1003,28 +1075,31 @@
     "prompt": "Изменить реальное фото Balance кафе Абрикосово: добавить вымышленную взрослую клиентку, выбирающую обед, без читаемого меню и ценников, обычная сервировка, кадр 4:3, без текста",
     "room": "refs/3d/abricosovo/03-kafe.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 57,
     "slug": "pravilnoe-pitanie-dlya-pohudeniya-krasnodar",
     "index": 1,
     "prompt": "Изменить реальное фото Balance кафе Абрикосово: на столе обычное блюдо из источника белка, овощей и гарнира, вода без этикетки, натуральная еда без надписей, кадр 16:9, сохранить интерьер",
-    "room": "refs/3d/abricosovo/03-kafe.jpg",
+    "room": "refs/3d/abricosovo/03-kafe-v.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 57,
     "slug": "pravilnoe-pitanie-dlya-pohudeniya-krasnodar",
     "index": 2,
     "prompt": "Изменить реальное фото кафе Абрикосово: вымышленный взрослый клиент завтракает перед тренировкой, естественная еда и напиток без читаемых упаковок, кадр 16:9, без текста",
-    "room": "refs/3d/abricosovo/03-kafe.jpg",
+    "room": "refs/3d/abricosovo/02-holl-kafe.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 57,
@@ -1037,8 +1112,9 @@
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Абрикосово_ТЗ/01.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 58,
@@ -1047,28 +1123,31 @@
     "prompt": "Изменить реальное фото ногтевой студии Balance спа: добавить вымышленного мастера и взрослую клиентку, спокойный выбор дизайна без читаемых каталогов и телефонных экранов, кадр 4:3, без текста",
     "room": "refs/3d/imperial/31-pedikyur.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 58,
     "slug": "french-manikyur-krasnodar",
     "index": 1,
     "prompt": "Изменить реальное фото маникюрного стола Balance спа: крупный план рук взрослой клиентки с аккуратным классическим френчем на коротких ногтях, по пять пальцев, натуральная кожа, кадр 16:9, без текста",
-    "room": "refs/3d/imperial/31-pedikyur.jpg",
+    "room": "refs/3d/imperial/01-vhod-resepshen.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 58,
     "slug": "french-manikyur-krasnodar",
     "index": 2,
     "prompt": "Изменить реальное фото ногтевой студии Balance спа: вымышленный мастер тонкой кистью наносит линию френча взрослой клиентке, анатомически правильные кисти, инструменты реалистичные, кадр 16:9, без текста",
-    "room": "refs/3d/imperial/31-pedikyur.jpg",
+    "room": "refs/3d/imperial/02-resepshen.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 58,
@@ -1077,8 +1156,9 @@
     "prompt": "Изменить реальное фото кабинета Balance спа: крупный план рук взрослой клиентки с молочно-бежевым зимним френчем на миндальной форме, по пять пальцев, никаких надписей и украшений с логотипами, кадр 16:9",
     "room": "refs/3d/imperial/08-trenazhernyy-zal.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 59,
@@ -1091,50 +1171,54 @@
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/03.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 59,
     "slug": "trenirovka-posle-bolezni-tuapse",
     "index": 1,
     "prompt": "Изменить реальное фото зала Адмирала: вымышленный взрослый клиент выполняет лёгкое базовое упражнение с небольшим весом, тренер контролирует технику, кадр 16:9, без текста",
-    "room": "refs/3d/admiral/07-trenazhernyy-zal.jpg",
+    "room": "refs/3d/admiral/05-trenazhernyy-zal.jpg",
     "trainer": {
       "name": "Евгений Шаповалов",
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/03.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 59,
     "slug": "trenirovka-posle-bolezni-tuapse",
     "index": 2,
     "prompt": "Изменить реальное фото бассейна Balance Адмирал: вымышленный взрослый клиент спокойно плывёт в комфортном темпе после возвращения к активности, тренер наблюдает с бортика, кадр 16:9, без текста",
-    "room": "refs/3d/admiral/07-trenazhernyy-zal.jpg",
+    "room": "refs/3d/admiral/06-trenazhernyy-zal.jpg",
     "trainer": {
       "name": "Евгений Шаповалов",
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/03.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 59,
     "slug": "trenirovka-posle-bolezni-tuapse",
     "index": 3,
     "prompt": "Изменить реальное фото зала Адмирала: тренер и взрослый клиент спокойно обсуждают самочувствие после занятия, вода без этикетки, кадр 16:9, без текста",
-    "room": "refs/3d/admiral/07-trenazhernyy-zal.jpg",
+    "room": "refs/3d/admiral/13-zal-gruppovyh-1-v.jpg",
     "trainer": {
       "name": "Евгений Шаповалов",
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/03.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 60,
@@ -1143,18 +1227,20 @@
     "prompt": "Изменить реальное фото акватермальной зоны Balance Абрикосово: добавить вымышленного специалиста и взрослого клиента вне парной, спокойный разговор о правилах посещения, одежда и полотенца без надписей, кадр 4:3, без текста",
     "room": "refs/3d/abricosovo/22-hammam.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 60,
     "slug": "mozhno-li-v-banyu-pri-prostude-krasnodar",
     "index": 1,
     "prompt": "Изменить реальное фото хаммама Balance Абрикосово: добавить вымышленного взрослого клиента в закрытом купальнике, спокойно сидящего в умеренном тепле, без обнажения, кадр 16:9, сохранить интерьер, без текста",
-    "room": "refs/3d/abricosovo/22-hammam.jpg",
+    "room": "refs/3d/abricosovo/01-resepshen-v.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 60,
@@ -1163,8 +1249,9 @@
     "prompt": "Изменить реальное фото финской сауны Абрикосово: вымышленный взрослый клиент сидит спокойно на полотенце без надписей, без чрезмерного пара и драматичных ощущений, кадр 16:9, без текста",
     "room": "refs/3d/abricosovo/20-finskaya-sauna.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 60,
@@ -1173,8 +1260,9 @@
     "prompt": "Изменить реальное фото зоны релакса Абрикосово: вымышленный взрослый клиент отдыхает на лежаке с водой без этикетки после тёплой процедуры, кадр 16:9, без текста",
     "room": "refs/3d/abricosovo/17-basseyn.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 61,
@@ -1183,28 +1271,31 @@
     "prompt": "Изменить реальное фото кабинета Balance спа с оборудованием Акваторнадо: добавить вымышленного специалиста и взрослого клиента до процедуры, спокойное объяснение, одежда без надписей, кадр 4:3, без текста",
     "room": "refs/3d/imperial/27-podvodnyy-dush-massazh.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 61,
     "slug": "akvatornado-krasnodar",
     "index": 1,
     "prompt": "Использовать реальное фото кабинета Акваторнадо Balance спа, сохранить оборудование и интерьер без изменений, убрать случайные надписи и логотипы одежды, людей не добавлять, горизонтальный кадр 16:9, без текста",
-    "room": "refs/3d/imperial/27-podvodnyy-dush-massazh.jpg",
+    "room": "refs/3d/imperial/28-massazh.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 61,
     "slug": "akvatornado-krasnodar",
     "index": 2,
     "prompt": "Изменить реальное фото кабинета Balance спа: вымышленный специалист отвечает на вопросы взрослого клиента перед процедурой, документы без читаемых надписей, кадр 16:9, без текста",
-    "room": "refs/3d/imperial/08-trenazhernyy-zal.jpg",
+    "room": "refs/3d/imperial/07-trenazhernyy-zal-v.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 61,
@@ -1213,36 +1304,39 @@
     "prompt": "Изменить реальное фото зоны отдыха Balance спа: добавить вымышленного взрослого клиента, спокойно отдыхающего после процедуры с водой без этикетки, кадр 16:9, без текста",
     "room": "refs/3d/imperial/26-spa.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 62,
     "slug": "krossovki-dlya-zala-tuapse",
     "index": 0,
     "prompt": "Изменить реальное фото тренажёрного зала Balance Адмирал: добавить вымышленного тренера по референсу Евгения Шаповалова и взрослого клиента, разговор об устойчивой обуви без читаемых брендов, кадр 4:3, без текста",
-    "room": "refs/3d/admiral/07-trenazhernyy-zal.jpg",
+    "room": "refs/3d/admiral/05-trenazhernyy-zal-v.jpg",
     "trainer": {
       "name": "Евгений Шаповалов",
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/03.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 62,
     "slug": "krossovki-dlya-zala-tuapse",
     "index": 1,
     "prompt": "Изменить реальное фото зала Адмирала: вымышленный взрослый клиент приседает с небольшим весом в нейтральных кроссовках без логотипов, стопы полностью видны и анатомически правильные, тренер рядом, кадр 16:9, без текста",
-    "room": "refs/3d/admiral/07-trenazhernyy-zal.jpg",
+    "room": "refs/3d/admiral/13-zal-gruppovyh-1.jpg",
     "trainer": {
       "name": "Евгений Шаповалов",
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/03.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 62,
@@ -1255,22 +1349,24 @@
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/03.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 62,
     "slug": "krossovki-dlya-zala-tuapse",
     "index": 3,
     "prompt": "Изменить реальное фото студии групповых программ Адмирала: на полу пара нейтральных кроссовок без логотипов и бутылка воды без этикетки, людей нет, кадр 16:9, сохранить интерьер, без текста",
-    "room": "refs/3d/admiral/13-zal-gruppovyh-1.jpg",
+    "room": "refs/3d/admiral/15-studiya-personalnyh-1.jpg",
     "trainer": {
       "name": "Евгений Шаповалов",
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/03.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 63,
@@ -1283,28 +1379,31 @@
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Абрикосово_ТЗ/01.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 63,
     "slug": "vosstanovlenie-posle-trenirovki-krasnodar",
     "index": 1,
     "prompt": "Изменить реальное фото бассейна Абрикосово: вымышленный взрослый клиент спокойно плывёт в комфортном темпе, без гонки и других людей, исходная архитектура, кадр 16:9, без текста",
-    "room": "refs/3d/abricosovo/17-basseyn.jpg",
+    "room": "refs/3d/abricosovo/17-basseyn-v.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 63,
     "slug": "vosstanovlenie-posle-trenirovki-krasnodar",
     "index": 2,
     "prompt": "Изменить реальное фото зоны релакса Абрикосово: вымышленный взрослый клиент отдыхает на лежаке с водой без этикетки после тёплой процедуры, кадр 16:9, без текста",
-    "room": "refs/3d/abricosovo/17-basseyn.jpg",
+    "room": "refs/3d/abricosovo/18-basseyn.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 63,
@@ -1313,8 +1412,9 @@
     "prompt": "Изменить реальное фото Balance кафе Абрикосово: вымышленный взрослый клиент ест обычное блюдо с белком, овощами и гарниром после занятия, кадр 16:9, без читаемых меню и текста",
     "room": "refs/3d/abricosovo/03-kafe.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 64,
@@ -1323,18 +1423,20 @@
     "prompt": "Изменить реальное фото кабинета педикюра Balance спа: добавить вымышленного мастера и взрослую клиентку, разговор перед процедурой, профессиональная одежда без надписей, кадр 4:3, без текста",
     "room": "refs/3d/imperial/31-pedikyur.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 64,
     "slug": "apparatnyj-pedikyur-krasnodar",
     "index": 1,
     "prompt": "Изменить реальное фото педикюрного кабинета Balance спа: вымышленный мастер выполняет аппаратный педикюр взрослой клиентке, правильные кисти и стопы, без крови и воспаления, кадр 16:9, без текста",
-    "room": "refs/3d/imperial/31-pedikyur.jpg",
+    "room": "refs/3d/imperial/01-vhod-resepshen-v.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 64,
@@ -1343,18 +1445,20 @@
     "prompt": "Изменить реальное фото кабинета Balance спа: крупный профессиональный план аккуратной обработки пятки аппаратом, анатомически правильная стопа с пятью пальцами, кадр 16:9, без текста",
     "room": "refs/3d/imperial/08-trenazhernyy-zal.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 64,
     "slug": "apparatnyj-pedikyur-krasnodar",
     "index": 3,
     "prompt": "Изменить реальное фото педикюрного кресла Balance спа: взрослая клиентка после процедуры с аккуратным нейтральным педикюром, натуральная кожа, по пять пальцев на каждой стопе, кадр 16:9, без текста",
-    "room": "refs/3d/imperial/31-pedikyur.jpg",
+    "room": "refs/3d/imperial/01-vhod-resepshen.jpg",
     "trainer": null,
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 65,
@@ -1367,49 +1471,53 @@
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/03.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 65,
     "slug": "kak-nakachat-spinu-tuapse",
     "index": 1,
     "prompt": "Изменить реальное фото верхнего блока Balance Адмирал: вымышленная взрослая клиентка выполняет вертикальную тягу с нейтральной спиной, плечи не подняты, правильные руки, тренер рядом, кадр 16:9, без текста",
-    "room": "refs/3d/admiral/07-trenazhernyy-zal.jpg",
+    "room": "refs/3d/admiral/05-trenazhernyy-zal.jpg",
     "trainer": {
       "name": "Евгений Шаповалов",
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/03.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 65,
     "slug": "kak-nakachat-spinu-tuapse",
     "index": 2,
     "prompt": "Изменить реальное фото блочного тренажёра Адмирала: вымышленный взрослый клиент выполняет горизонтальную тягу без рывка, корпус стабилен, кадр 16:9, без текста",
-    "room": "refs/3d/admiral/07-trenazhernyy-zal.jpg",
+    "room": "refs/3d/admiral/06-trenazhernyy-zal.jpg",
     "trainer": {
       "name": "Евгений Шаповалов",
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/03.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   },
   {
     "article": 65,
     "slug": "kak-nakachat-spinu-tuapse",
     "index": 3,
     "prompt": "Изменить реальное фото зала Balance Адмирал: тренер по референсу Евгения Шаповалова корректирует положение плеч взрослого клиента перед тягой, кадр 16:9, без текста",
-    "room": "refs/3d/admiral/07-trenazhernyy-zal.jpg",
+    "room": "refs/3d/admiral/13-zal-gruppovyh-1-v.jpg",
     "trainer": {
       "name": "Евгений Шаповалов",
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/03.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 0,
+    "source": "original"
   }
 ]
