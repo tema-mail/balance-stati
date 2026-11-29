@@ -1,0 +1,588 @@
+{
+  "status": "PASS",
+  "date": "2026-11-29",
+  "articles": [
+    {
+      "file": "stati/36-skolko-shagov-v-den-krasnodar.md",
+      "slug": "skolko-shagov-v-den-krasnodar",
+      "club": "abricosovo",
+      "date": "01.12.2026 14:40",
+      "words": 1199,
+      "faq": 0,
+      "h3": 1,
+      "title_length": 47,
+      "description_length": 145,
+      "keywords": [
+        "сколько шагов в день",
+        "сколько нужно шагов в день",
+        "ежедневная активность",
+        "вводная тренировка"
+      ],
+      "lint_errors": [],
+      "images_ready": true
+    },
+    {
+      "file": "stati/37-narashchivanie-nogtey-krasnodar.md",
+      "slug": "narashchivanie-nogtey-krasnodar",
+      "club": "imperial",
+      "date": "01.12.2026 16:40",
+      "words": 1163,
+      "faq": 0,
+      "h3": 1,
+      "title_length": 51,
+      "description_length": 140,
+      "keywords": [
+        "наращивание ногтей",
+        "наращивание ногтей гелем",
+        "коррекция ногтей",
+        "ногтевой сервис Краснодар"
+      ],
+      "lint_errors": [],
+      "images_ready": false
+    },
+    {
+      "file": "stati/38-kak-nauchitsya-podtyagivatsya-tuapse.md",
+      "slug": "kak-nauchitsya-podtyagivatsya-tuapse",
+      "club": "admiral",
+      "date": "01.12.2026 19:40",
+      "words": 1175,
+      "faq": 0,
+      "h3": 1,
+      "title_length": 52,
+      "description_length": 146,
+      "keywords": [
+        "как научиться подтягиваться",
+        "как научиться подтягиваться на турнике",
+        "программа подтягиваний",
+        "вводная тренировка"
+      ],
+      "lint_errors": [],
+      "images_ready": false
+    },
+    {
+      "file": "stati/39-kakoy-protein-vybrat-krasnodar.md",
+      "slug": "kakoy-protein-vybrat-krasnodar",
+      "club": "abricosovo",
+      "date": "02.12.2026 14:40",
+      "words": 1184,
+      "faq": 0,
+      "h3": 1,
+      "title_length": 42,
+      "description_length": 141,
+      "keywords": [
+        "какой протеин лучше",
+        "какой протеин выбрать",
+        "сывороточный протеин",
+        "белок после тренировки"
+      ],
+      "lint_errors": [],
+      "images_ready": false
+    },
+    {
+      "file": "stati/40-kutikula-uhod-krasnodar.md",
+      "slug": "kutikula-uhod-krasnodar",
+      "club": "imperial",
+      "date": "02.12.2026 16:40",
+      "words": 1153,
+      "faq": 0,
+      "h3": 1,
+      "title_length": 42,
+      "description_length": 133,
+      "keywords": [
+        "кутикула",
+        "масло для кутикулы",
+        "ремувер для кутикулы",
+        "маникюр Краснодар"
+      ],
+      "lint_errors": [],
+      "images_ready": false
+    },
+    {
+      "file": "stati/41-tabata-trenirovka-tuapse.md",
+      "slug": "tabata-trenirovka-tuapse",
+      "club": "admiral",
+      "date": "02.12.2026 19:40",
+      "words": 1165,
+      "faq": 0,
+      "h3": 1,
+      "title_length": 48,
+      "description_length": 140,
+      "keywords": [
+        "табата",
+        "табата тренировка",
+        "табата таймер",
+        "групповые тренировки Туапсе"
+      ],
+      "lint_errors": [],
+      "images_ready": false
+    },
+    {
+      "file": "stati/42-myshtsy-kora-uprazhneniya-krasnodar.md",
+      "slug": "myshtsy-kora-uprazhneniya-krasnodar",
+      "club": "abricosovo",
+      "date": "03.12.2026 14:40",
+      "words": 1164,
+      "faq": 0,
+      "h3": 6,
+      "title_length": 45,
+      "description_length": 135,
+      "keywords": [
+        "мышцы кора",
+        "упражнения на мышцы кора",
+        "глубокие мышцы кора",
+        "пилатес Краснодар"
+      ],
+      "lint_errors": [],
+      "images_ready": false
+    },
+    {
+      "file": "stati/43-spa-den-krasnodar.md",
+      "slug": "spa-den-krasnodar",
+      "club": "imperial",
+      "date": "03.12.2026 16:40",
+      "words": 1168,
+      "faq": 0,
+      "h3": 1,
+      "title_length": 45,
+      "description_length": 129,
+      "keywords": [
+        "спа день",
+        "спа программы Краснодар",
+        "спа для женщин",
+        "массаж и бассейн"
+      ],
+      "lint_errors": [],
+      "images_ready": false
+    },
+    {
+      "file": "stati/44-kak-sest-na-shpagat-vzroslomu-tuapse.md",
+      "slug": "kak-sest-na-shpagat-vzroslomu-tuapse",
+      "club": "admiral",
+      "date": "03.12.2026 19:40",
+      "words": 1193,
+      "faq": 0,
+      "h3": 5,
+      "title_length": 47,
+      "description_length": 138,
+      "keywords": [
+        "как сесть на шпагат",
+        "шпагат для начинающих",
+        "растяжка взрослым",
+        "персональная тренировка"
+      ],
+      "lint_errors": [],
+      "images_ready": false
+    },
+    {
+      "file": "stati/45-massazh-dlya-pohudeniya-krasnodar.md",
+      "slug": "massazh-dlya-pohudeniya-krasnodar",
+      "club": "abricosovo",
+      "date": "04.12.2026 14:40",
+      "words": 1279,
+      "faq": 0,
+      "h3": 0,
+      "title_length": 52,
+      "description_length": 126,
+      "keywords": [
+        "массаж для похудения",
+        "массаж живота для похудения",
+        "лимфодренажный массаж",
+        "восстановление после тренировки"
+      ],
+      "lint_errors": [],
+      "images_ready": false
+    },
+    {
+      "file": "stati/46-mozhno-li-v-bassejn-pri-prostude-krasnodar.md",
+      "slug": "mozhno-li-v-bassejn-pri-prostude-krasnodar",
+      "club": "imperial",
+      "date": "04.12.2026 16:40",
+      "words": 1193,
+      "faq": 0,
+      "h3": 1,
+      "title_length": 50,
+      "description_length": 126,
+      "keywords": [
+        "можно ли в бассейн при простуде",
+        "можно ли плавать в бассейне при простуде",
+        "бассейн после болезни",
+        "плавание в Краснодаре"
+      ],
+      "lint_errors": [],
+      "images_ready": false
+    },
+    {
+      "file": "stati/47-krugovaya-trenirovka-tuapse.md",
+      "slug": "krugovaya-trenirovka-tuapse",
+      "club": "admiral",
+      "date": "04.12.2026 19:40",
+      "words": 1174,
+      "faq": 0,
+      "h3": 1,
+      "title_length": 53,
+      "description_length": 107,
+      "keywords": [
+        "круговая тренировка",
+        "круговая тренировка в зале",
+        "упражнения для круговой тренировки",
+        "круговая силовая тренировка"
+      ],
+      "lint_errors": [],
+      "images_ready": false
+    },
+    {
+      "file": "stati/48-kreatin-dlya-chego-nuzhen-krasnodar.md",
+      "slug": "kreatin-dlya-chego-nuzhen-krasnodar",
+      "club": "abricosovo",
+      "date": "05.12.2026 14:40",
+      "words": 1197,
+      "faq": 0,
+      "h3": 1,
+      "title_length": 44,
+      "description_length": 126,
+      "keywords": [
+        "креатин для чего нужен",
+        "для чего нужен креатин в спорте",
+        "креатин для женщин",
+        "силовые тренировки"
+      ],
+      "lint_errors": [],
+      "images_ready": false
+    },
+    {
+      "file": "stati/49-massazh-nog-krasnodar.md",
+      "slug": "massazh-nog-krasnodar",
+      "club": "imperial",
+      "date": "05.12.2026 16:40",
+      "words": 1164,
+      "faq": 0,
+      "h3": 0,
+      "title_length": 54,
+      "description_length": 91,
+      "keywords": [
+        "массаж ног",
+        "лимфодренажный массаж ног",
+        "как делать массаж ног",
+        "массаж в Краснодаре"
+      ],
+      "lint_errors": [],
+      "images_ready": false
+    },
+    {
+      "file": "stati/50-procent-zhira-v-organizme-tuapse.md",
+      "slug": "procent-zhira-v-organizme-tuapse",
+      "club": "admiral",
+      "date": "05.12.2026 19:40",
+      "words": 1179,
+      "faq": 0,
+      "h3": 1,
+      "title_length": 56,
+      "description_length": 112,
+      "keywords": [
+        "процент жира в организме",
+        "как узнать процент жира в организме",
+        "как определить процент жира в организме",
+        "фитнес-диагностика"
+      ],
+      "lint_errors": [],
+      "images_ready": false
+    },
+    {
+      "file": "stati/51-massazh-dlya-muzhchin-krasnodar.md",
+      "slug": "massazh-dlya-muzhchin-krasnodar",
+      "club": "abricosovo",
+      "date": "06.12.2026 14:40",
+      "words": 1179,
+      "faq": 0,
+      "h3": 1,
+      "title_length": 51,
+      "description_length": 112,
+      "keywords": [
+        "массаж для мужчин",
+        "спортивный массаж",
+        "расслабляющий массаж",
+        "массаж в Краснодаре"
+      ],
+      "lint_errors": [],
+      "images_ready": false
+    },
+    {
+      "file": "stati/52-smeshannye-edinoborstva-krasnodar.md",
+      "slug": "smeshannye-edinoborstva-krasnodar",
+      "club": "imperial",
+      "date": "06.12.2026 16:40",
+      "words": 1189,
+      "faq": 0,
+      "h3": 1,
+      "title_length": 54,
+      "description_length": 109,
+      "keywords": [
+        "смешанные единоборства",
+        "ММА в Краснодаре",
+        "единоборства для начинающих",
+        "тренировка по ММА"
+      ],
+      "lint_errors": [],
+      "images_ready": false
+    },
+    {
+      "file": "stati/53-planka-uprazhnenie-tuapse.md",
+      "slug": "planka-uprazhnenie-tuapse",
+      "club": "admiral",
+      "date": "06.12.2026 19:40",
+      "words": 1204,
+      "faq": 0,
+      "h3": 1,
+      "title_length": 41,
+      "description_length": 110,
+      "keywords": [
+        "планка упражнение",
+        "упражнение планка как правильно",
+        "сколько стоять в планке",
+        "планка для начинающих"
+      ],
+      "lint_errors": [],
+      "images_ready": false
+    },
+    {
+      "file": "stati/54-step-aerobika-krasnodar.md",
+      "slug": "step-aerobika-krasnodar",
+      "club": "abricosovo",
+      "date": "07.12.2026 14:40",
+      "words": 1203,
+      "faq": 0,
+      "h3": 1,
+      "title_length": 47,
+      "description_length": 103,
+      "keywords": [
+        "степ-аэробика",
+        "степ-аэробика в Краснодаре",
+        "степ-аэробика для начинающих",
+        "занятие на степ-платформе"
+      ],
+      "lint_errors": [],
+      "images_ready": false
+    },
+    {
+      "file": "stati/55-kontrastnyj-dush-krasnodar.md",
+      "slug": "kontrastnyj-dush-krasnodar",
+      "club": "imperial",
+      "date": "07.12.2026 16:40",
+      "words": 1200,
+      "faq": 0,
+      "h3": 1,
+      "title_length": 49,
+      "description_length": 117,
+      "keywords": [
+        "контрастный душ",
+        "как принимать контрастный душ",
+        "контрастный душ как правильно",
+        "душ Шарко"
+      ],
+      "lint_errors": [],
+      "images_ready": false
+    },
+    {
+      "file": "stati/56-razminka-pered-trenirovkoj-tuapse.md",
+      "slug": "razminka-pered-trenirovkoj-tuapse",
+      "club": "admiral",
+      "date": "07.12.2026 19:40",
+      "words": 1178,
+      "faq": 0,
+      "h3": 0,
+      "title_length": 53,
+      "description_length": 120,
+      "keywords": [
+        "разминка перед тренировкой",
+        "разминка перед тренировкой в зале",
+        "разминка в тренажёрном зале",
+        "подготовка к тренировке"
+      ],
+      "lint_errors": [],
+      "images_ready": false
+    },
+    {
+      "file": "stati/57-pravilnoe-pitanie-dlya-pohudeniya-krasnodar.md",
+      "slug": "pravilnoe-pitanie-dlya-pohudeniya-krasnodar",
+      "club": "abricosovo",
+      "date": "08.12.2026 14:40",
+      "words": 1207,
+      "faq": 0,
+      "h3": 1,
+      "title_length": 48,
+      "description_length": 115,
+      "keywords": [
+        "правильное питание для похудения",
+        "правильное питание для похудения меню",
+        "правильное питание на неделю для похудения",
+        "меню без подсчёта калорий"
+      ],
+      "lint_errors": [],
+      "images_ready": false
+    },
+    {
+      "file": "stati/58-french-manikyur-krasnodar.md",
+      "slug": "french-manikyur-krasnodar",
+      "club": "imperial",
+      "date": "08.12.2026 16:40",
+      "words": 1203,
+      "faq": 0,
+      "h3": 0,
+      "title_length": 46,
+      "description_length": 102,
+      "keywords": [
+        "френч маникюр",
+        "маникюр френч миндаль",
+        "френч на короткие ногти",
+        "маникюр в Краснодаре"
+      ],
+      "lint_errors": [],
+      "images_ready": false
+    },
+    {
+      "file": "stati/59-trenirovka-posle-bolezni-tuapse.md",
+      "slug": "trenirovka-posle-bolezni-tuapse",
+      "club": "admiral",
+      "date": "08.12.2026 19:40",
+      "words": 1169,
+      "faq": 0,
+      "h3": 1,
+      "title_length": 57,
+      "description_length": 119,
+      "keywords": [
+        "тренировка после болезни",
+        "первая тренировка после болезни",
+        "возвращение в зал после болезни",
+        "нагрузка после простуды"
+      ],
+      "lint_errors": [],
+      "images_ready": false
+    },
+    {
+      "file": "stati/60-mozhno-li-v-banyu-pri-prostude-krasnodar.md",
+      "slug": "mozhno-li-v-banyu-pri-prostude-krasnodar",
+      "club": "abricosovo",
+      "date": "09.12.2026 14:40",
+      "words": 1161,
+      "faq": 0,
+      "h3": 0,
+      "title_length": 49,
+      "description_length": 119,
+      "keywords": [
+        "можно ли в баню при простуде",
+        "можно ли париться в бане при простуде",
+        "баня после болезни",
+        "хаммам в Краснодаре"
+      ],
+      "lint_errors": [],
+      "images_ready": false
+    },
+    {
+      "file": "stati/61-akvatornado-krasnodar.md",
+      "slug": "akvatornado-krasnodar",
+      "club": "imperial",
+      "date": "09.12.2026 16:40",
+      "words": 1172,
+      "faq": 0,
+      "h3": 1,
+      "title_length": 39,
+      "description_length": 108,
+      "keywords": [
+        "акваторнадо",
+        "акваторнадо в Краснодаре",
+        "гидромассажная процедура",
+        "Balance спа"
+      ],
+      "lint_errors": [],
+      "images_ready": false
+    },
+    {
+      "file": "stati/62-krossovki-dlya-zala-tuapse.md",
+      "slug": "krossovki-dlya-zala-tuapse",
+      "club": "admiral",
+      "date": "09.12.2026 19:40",
+      "words": 1234,
+      "faq": 0,
+      "h3": 0,
+      "title_length": 49,
+      "description_length": 120,
+      "keywords": [
+        "кроссовки для зала",
+        "кроссовки для тренажёрного зала",
+        "кроссовки для занятий в зале",
+        "обувь для тренировок"
+      ],
+      "lint_errors": [],
+      "images_ready": false
+    },
+    {
+      "file": "stati/63-vosstanovlenie-posle-trenirovki-krasnodar.md",
+      "slug": "vosstanovlenie-posle-trenirovki-krasnodar",
+      "club": "abricosovo",
+      "date": "10.12.2026 14:40",
+      "words": 1210,
+      "faq": 0,
+      "h3": 0,
+      "title_length": 52,
+      "description_length": 120,
+      "keywords": [
+        "восстановление после тренировки",
+        "восстановление после тренировок",
+        "восстановление мышц после тренировки",
+        "что пить после тренировки"
+      ],
+      "lint_errors": [],
+      "images_ready": false
+    },
+    {
+      "file": "stati/64-apparatnyj-pedikyur-krasnodar.md",
+      "slug": "apparatnyj-pedikyur-krasnodar",
+      "club": "imperial",
+      "date": "10.12.2026 16:40",
+      "words": 1170,
+      "faq": 0,
+      "h3": 2,
+      "title_length": 51,
+      "description_length": 118,
+      "keywords": [
+        "аппаратный педикюр",
+        "аппаратный педикюр пошагово",
+        "аппаратный педикюр пяток",
+        "педикюр в Краснодаре"
+      ],
+      "lint_errors": [],
+      "images_ready": false
+    },
+    {
+      "file": "stati/65-kak-nakachat-spinu-tuapse.md",
+      "slug": "kak-nakachat-spinu-tuapse",
+      "club": "admiral",
+      "date": "10.12.2026 19:40",
+      "words": 1177,
+      "faq": 0,
+      "h3": 0,
+      "title_length": 48,
+      "description_length": 107,
+      "keywords": [
+        "как накачать спину",
+        "как накачать мышцы спины",
+        "как накачать спину в зале",
+        "упражнения для спины"
+      ],
+      "lint_errors": [],
+      "images_ready": false
+    }
+  ],
+  "max_pair_5word_shingle_jaccard": {
+    "a": "razminka-pered-trenirovkoj-tuapse",
+    "b": "kak-nakachat-spinu-tuapse",
+    "similarity": 0.035
+  },
+  "images": {
+    "ready_articles": 1,
+    "total_articles": 30,
+    "ready_files": 4,
+    "total_files": 120
+  },
+  "note": "Тексты и SEO проверены; статьи без четырёх новых проверенных Gemini-кадров не считаются готовыми к выкладке."
+}

@@ -1,0 +1,117 @@
+{
+  "status": "PASS",
+  "date": "2026-11-29",
+  "articles": [
+    {
+      "file": "stati/36-skolko-shagov-v-den-krasnodar.md",
+      "slug": "skolko-shagov-v-den-krasnodar",
+      "club": "abricosovo",
+      "date": "01.12.2026 14:40",
+      "words": 1194,
+      "faq": 6,
+      "title_length": 47,
+      "description_length": 145,
+      "lint_errors": []
+    },
+    {
+      "file": "stati/37-narashchivanie-nogtey-krasnodar.md",
+      "slug": "narashchivanie-nogtey-krasnodar",
+      "club": "imperial",
+      "date": "01.12.2026 16:40",
+      "words": 1158,
+      "faq": 6,
+      "title_length": 51,
+      "description_length": 140,
+      "lint_errors": []
+    },
+    {
+      "file": "stati/38-kak-nauchitsya-podtyagivatsya-tuapse.md",
+      "slug": "kak-nauchitsya-podtyagivatsya-tuapse",
+      "club": "admiral",
+      "date": "01.12.2026 19:40",
+      "words": 1170,
+      "faq": 6,
+      "title_length": 52,
+      "description_length": 146,
+      "lint_errors": []
+    },
+    {
+      "file": "stati/39-kakoy-protein-vybrat-krasnodar.md",
+      "slug": "kakoy-protein-vybrat-krasnodar",
+      "club": "abricosovo",
+      "date": "02.12.2026 14:40",
+      "words": 1179,
+      "faq": 6,
+      "title_length": 42,
+      "description_length": 141,
+      "lint_errors": []
+    },
+    {
+      "file": "stati/40-kutikula-uhod-krasnodar.md",
+      "slug": "kutikula-uhod-krasnodar",
+      "club": "imperial",
+      "date": "02.12.2026 16:40",
+      "words": 1150,
+      "faq": 6,
+      "title_length": 42,
+      "description_length": 133,
+      "lint_errors": []
+    },
+    {
+      "file": "stati/41-tabata-trenirovka-tuapse.md",
+      "slug": "tabata-trenirovka-tuapse",
+      "club": "admiral",
+      "date": "02.12.2026 19:40",
+      "words": 1160,
+      "faq": 6,
+      "title_length": 48,
+      "description_length": 140,
+      "lint_errors": []
+    },
+    {
+      "file": "stati/42-myshtsy-kora-uprazhneniya-krasnodar.md",
+      "slug": "myshtsy-kora-uprazhneniya-krasnodar",
+      "club": "abricosovo",
+      "date": "03.12.2026 14:40",
+      "words": 1164,
+      "faq": 6,
+      "title_length": 45,
+      "description_length": 135,
+      "lint_errors": []
+    },
+    {
+      "file": "stati/43-spa-den-krasnodar.md",
+      "slug": "spa-den-krasnodar",
+      "club": "imperial",
+      "date": "03.12.2026 16:40",
+      "words": 1164,
+      "faq": 6,
+      "title_length": 45,
+      "description_length": 129,
+      "lint_errors": []
+    },
+    {
+      "file": "stati/44-kak-sest-na-shpagat-vzroslomu-tuapse.md",
+      "slug": "kak-sest-na-shpagat-vzroslomu-tuapse",
+      "club": "admiral",
+      "date": "03.12.2026 19:40",
+      "words": 1189,
+      "faq": 6,
+      "title_length": 47,
+      "description_length": 138,
+      "lint_errors": []
+    }
+  ],
+  "max_pair_similarity": {
+    "a": "kak-nauchitsya-podtyagivatsya-tuapse",
+    "b": "kak-sest-na-shpagat-vzroslomu-tuapse",
+    "similarity": 0.0335
+  },
+  "manual_checks": {
+    "aeo_answer_first_paragraph": "PASS",
+    "geo_address_and_club_contacts": "PASS by build.py lint",
+    "visible_faq": "PASS by build.py lint",
+    "commercial_cta": "PASS, club service link in first third and final section",
+    "technical_note": "Черновики для завода; sitemap и Search Console остаются отдельным техническим шагом перед боевой публикацией"
+  }
+}
