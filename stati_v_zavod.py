@@ -33,6 +33,8 @@ def zagruzit(con, papka: Path, s_daty: str = "") -> list[str]:
                 if "\t" in l)
     itogi = []
     for f in sorted(papka.glob("*.md")):
+        if f.name.startswith("._"):
+            continue
         d = shapka(f.read_text(encoding="utf8"))
         den, mes, god = d["date"].split()[0].split(".")
         iso = f"{god}-{mes}-{den}"
