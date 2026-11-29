@@ -38,7 +38,7 @@
         "ногтевой сервис Краснодар"
       ],
       "lint_errors": [],
-      "images_ready": false
+      "images_ready": true
     },
     {
       "file": "stati/38-kak-nauchitsya-podtyagivatsya-tuapse.md",
@@ -579,9 +579,9 @@
     "similarity": 0.0349
   },
   "images": {
-    "ready_articles": 1,
+    "ready_articles": 2,
     "total_articles": 30,
-    "ready_files": 4,
+    "ready_files": 8,
     "total_files": 120
   },
   "note": "Тексты и SEO проверены; статьи без четырёх новых проверенных Gemini-кадров не считаются готовыми к выкладке."

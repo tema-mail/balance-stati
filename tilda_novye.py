@@ -17,6 +17,16 @@ LENTA = {"abricosovo": "573779099091", "imperial": "961482311971", "admiral": "9
 CHAS = {"abricosovo": "14:40", "imperial": "16:40", "admiral": "19:40"}
 CDN_F, UIDS_F, RASP_F = ROOT / "tilda/cdn.json", ROOT / "tilda/uids.tsv", ROOT / "tilda/raspisanie.tsv"
 ART_IMG_CSS = ".bal-page .art-img{width:100%;height:100%;object-fit:cover;display:block}"
+ARTICLE_RULE_CSS = (
+    ".bal-page .facts,.bal-page .hero__actions{display:none!important}"
+    ".bal-page .top .btn--lime{display:none!important}"
+    ".bal-page h1,.bal-page h2,.bal-page h3,.bal-page h4,.bal-page h5,.bal-page h6{color:#fff!important}"
+    ".bal-page h1 a,.bal-page h2 a,.bal-page h3 a,.bal-page h4 a,.bal-page h5 a,.bal-page h6 a{color:#fff!important}"
+    ".bal-page .eyebrow{color:rgba(255,255,255,.62)!important}"
+    ".bal-page .foot__clubs{grid-template-columns:1fr!important}"
+    ".bal-page .foot__clubs:not(.foot__clubs--single) .foot__club{display:none!important}"
+    ".bal-page .foot__clubs:not(.foot__clubs--single) .foot__club:first-child{display:block!important}"
+)
 
 
 def kartinki(slug, cdn):
@@ -42,8 +52,9 @@ def css(slugi, cdn):
     except (ValueError, AttributeError):
         pass
     stroki = []
-    if ART_IMG_CSS not in staryy:
-        stroki.append(ART_IMG_CSS)
+    for rule in (ART_IMG_CSS, ARTICLE_RULE_CSS):
+        if rule not in staryy:
+            stroki.append(rule)
     for slug in slugi:
         if f"hero__cover--{slug}" not in staryy:
             stroki.append(f".bal-page .hero__cover--{slug}{{background-image:url({cdn[slug + '-0']})}}")

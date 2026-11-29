@@ -42,3 +42,22 @@ def test_preview_contains_title_description_and_keywords():
     assert f"<title>{meta['title']}</title>" in html
     assert meta["description"] in html
     assert meta["klyuchi"] in html
+
+
+def test_club_specific_layout_and_neutral_headings():
+    _, meta, blocks = article(36)
+    p1, p2, _ = render(meta, blocks, preview=True)
+    html = p1 + p2
+    assert p1.count("<div") == p1.count("</div>")
+    assert p2.count("<div") == p2.count("</div>")
+    assert "Выбрать клуб" not in html
+    assert 'class="facts"' not in html
+    assert "hero__actions" not in html
+    assert p2.count('class="foot__club"') == 1
+    assert 'href="https://balance-fit.ru/abricosovo">Записаться в клуб</a>' in p1
+    assert 'href="https://balance-fit.ru/abricosovo">Гостевой визит</a>' in p2
+    css = Path("theme/custom.css").read_text(encoding="utf8")
+    assert ".bal-page h1,.bal-page h2,.bal-page h3" in css
+    assert ".bal-page .sec h2 a{color:var(--text)}" in css
+    assert ".bal-page .sec--warn h2{color:var(--text)}" in css
+    assert ".bal-page .sec--price h2{color:var(--text)}" in css

@@ -24,10 +24,6 @@ CLUBS = {
         tel="+7 861 205 18 18", telh="+78612051818", page="/admiral",
         marks=["Портовиков", "205 18 18", "opadmiral@balancefit.ru"]),
 }
-ORDER = {"imperial": ["imperial", "abricosovo", "admiral"],
-         "abricosovo": ["abricosovo", "imperial", "admiral"],
-         "admiral": ["admiral", "imperial", "abricosovo"]}
-
 LINKS = set("""/blog/bassejn-krasnodar /blog/fitnes-krasnodar /blog/spa-krasnodar /blog/sauna-krasnodar
 /blog/semeynyy-fitnes-klub-krasnodar /blog/yoga-krasnodar /blog/hamam-krasnodar /blog/pilates-krasnodar
 /blog/akvaaerobika-krasnodar /blog/trenazhyornyy-zal-krasnodar /blog/krossfit-krasnodar
@@ -107,12 +103,6 @@ def sections(blocks):
     return intro, secs
 
 
-def fact(key, i):
-    c = CLUBS[key]
-    return (f'<a class="fact fact--{i} fact--club" href="{BASE}{c["page"]}"><div class="fact__k">Balance {c["name"]}</div>'
-            f'<div class="fact__v">{c["addr"]}<br>{c["hours"]}</div><div class="fact__tel">{c["tel"]}</div></a>')
-
-
 def foot_club(key):
     c = CLUBS[key]
     return (f'<div class="foot__club"><b><a class="foot__club-name" href="{BASE}{c["page"]}">Balance {c["name"]}</a></b>'
@@ -132,15 +122,13 @@ def render(meta, blocks, cdn=None, preview=False):
     mins = max(1, round(word_count(blocks) / 200))
     t = html.escape(meta["theme"], quote=False)
     p1 = ('<div class="bal-page"><div class="shell"><div class="top"><div class="shell top__in">'
-          f'<a class="top__logo" href="{BASE}"></a><div class="top__nav"></div><a class="btn btn--lime" href="{BASE}/">Выбрать клуб</a></div></div>'
+          f'<a class="top__logo" href="{BASE}"></a><div class="top__nav"></div><a class="btn btn--club" href="{BASE}{c["page"]}">Записаться в клуб</a></div></div>'
           f'<div class="hero"><div class="crumbs"><a href="{BASE}">Главная</a><span>/</span><a href="{c["blog"]}">Блог {c["name"]}</a><span>/</span>{t} </div>'
           f'<div class="hero__grid"><div class="hero__text"><div class="eyebrow">{t}</div><h1>{html.escape(meta["h1"], quote=False)}</h1>'
-          f'<p class="hero__lead">{inline(lead)}</p><div class="hero__meta"><span>{mins} мин чтения</span><span>{html.escape(meta["date"], quote=False)}</span></div>'
-          f'<div class="hero__actions"><a class="btn btn--action" href="{BASE}/">Выбрать клуб</a></div></div>'
+          f'<p class="hero__lead">{inline(lead)}</p><div class="hero__meta"><span>{mins} мин чтения</span><span>{html.escape(meta["date"], quote=False)}</span></div></div>'
           f'<div class="hero__media"><div class="hero__cover hero__cover--{slug}" role="img" aria-label="{html.escape(meta.get("alt0", meta["card"]), quote=True)}">'
           + (f'<img class="art-img" src="{media(0)}" alt="{html.escape(meta.get("alt0", meta["card"]), quote=True)}" loading="eager">' if preview else "")
-          + '</div></div></div></div>'
-          '<div class="facts">' + "".join(fact(k, i + 1) for i, k in enumerate(ORDER[club])) + "</div></div></div>")
+          + '</div></div></div></div></div></div>')
     body, toc, faq, n = "", "", "", 0
     if rest:
         body += '<div class="sec sec--intro">' + "".join(block_html(b) for b in rest) + "</div>"
@@ -166,13 +154,13 @@ def render(meta, blocks, cdn=None, preview=False):
         body += (f'<div class="sec" data-a="razdel-{n}"><h2><a name="razdel-{n}">{safe}</a></h2>{fig}'
                  + "".join(block_html(b) for b in bl) + "</div>")
         toc += f'<li><a href="#razdel-{n}">{safe}</a></li>'
-    foot = ('<div class="foot"><div class="shell"><div class="foot__clubs">' + "".join(foot_club(k) for k in ORDER[club]) +
+    foot = ('<div class="foot"><div class="shell"><div class="foot__clubs foot__clubs--single">' + foot_club(club) +
             '</div><div class="foot__in"><span>Balance – сеть фитнес-клубов в Краснодаре и Туапсе</span><span class="foot__links">'
             '<a href="https://vk.com/balance_krd" rel="noopener" target="_blank">ВКонтакте</a>'
             '<a href="https://t.me/Balance_krd_bot" rel="noopener" target="_blank">Telegram</a>'
             f'<a href="tel:{c["telh"]}">{c["tel"]}</a></span></div></div></div>')
     cta = ('<p>Гостевой визит – целый день в клубе без ограничений по зонам: бассейн, сауны, тренажёрный зал и групповые программы.</p>'
-           f'<a class="btn" href="{BASE}/">Гостевой визит</a>')
+           f'<a class="btn" href="{BASE}{c["page"]}">Гостевой визит</a>')
     p2 = (f'<div class="bal-page"><div class="shell"><div class="grid"><div class="article">{body}{faq}</div><div class="side"><div class="side__card">'
           f'<div class="side__title">Содержание</div><div class="side__bar"><span id="progress"></span></div><ul class="side__nav">{toc}</ul></div>'
           f'<div class="side__cta">{cta}</div></div></div>{foot}</div></div>')
@@ -251,6 +239,11 @@ def lint(path, meta, blocks):
     # обоснование (docs/obosnovanie.md): с декабря 2026 обязательно, у более ранних проверяем, если уже вписано
     d, m, g = meta["date"].split()[0].split(".")
     if f"{g}-{m}-{d}" >= "2026-12-01":
+        if "Balance" in meta["h1"]:
+            errs.append("бренд механически вставлен в H1")
+        city = CLUBS[club]["city"]
+        if city in meta["h1"] and city.lower() not in meta["query"].lower():
+            errs.append("город механически вставлен в H1")
         if not any(b.lstrip().startswith("### ") for b in blocks):
             errs.append("нет заголовка H3")
         for i in range(4):
