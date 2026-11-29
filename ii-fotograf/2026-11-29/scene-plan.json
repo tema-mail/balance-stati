@@ -102,8 +102,8 @@
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/03.jpg"
     },
-    "status": "pending",
-    "variants": 1,
+    "status": "accepted",
+    "variants": 2,
     "previous_reject_reason": "Стопы и голени клиента пересекают тренажёр, опора под ногами физически невозможна. Нужен свободный турник без оборудования вокруг ног."
   },
   {
@@ -117,8 +117,8 @@
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/03.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 1
   },
   {
     "article": 38,
@@ -131,8 +131,8 @@
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/03.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 1
   },
   {
     "article": 38,
@@ -145,8 +145,8 @@
       "role": "ТЗ",
       "ref": "ii-fotograf/2026-11-29/short/Balance Адмирал_ТЗ/03.jpg"
     },
-    "status": "pending",
-    "variants": 0
+    "status": "accepted",
+    "variants": 1
   },
   {
     "article": 39,
