@@ -251,6 +251,8 @@ def lint(path, meta, blocks):
     # обоснование (docs/obosnovanie.md): с декабря 2026 обязательно, у более ранних проверяем, если уже вписано
     d, m, g = meta["date"].split()[0].split(".")
     if f"{g}-{m}-{d}" >= "2026-12-01":
+        if not any(b.lstrip().startswith("### ") for b in blocks):
+            errs.append("нет заголовка H3")
         for i in range(4):
             if not meta.get(f"alt{i}"):
                 errs.append(f"нет поля alt{i}")
