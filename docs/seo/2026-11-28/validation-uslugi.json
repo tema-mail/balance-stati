@@ -1,0 +1,20 @@
+{
+ "status": "PASS",
+ "issues": [],
+ "rows": 93,
+ "per_club": {
+  "abricosovo": 31,
+  "imperial": 31,
+  "admiral": 31
+ },
+ "unique_keys": 93,
+ "unique_titles": 93,
+ "intents": {
+  "local_service": 52,
+  "comparison": 10,
+  "howto": 14,
+  "recovery": 12,
+  "local_commercial": 4,
+  "seasonal": 1
+ }
+}
