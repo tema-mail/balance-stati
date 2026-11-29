@@ -16,6 +16,7 @@ PROEKT = 4906566
 LENTA = {"abricosovo": "573779099091", "imperial": "961482311971", "admiral": "954359792021"}
 CHAS = {"abricosovo": "14:40", "imperial": "16:40", "admiral": "19:40"}
 CDN_F, UIDS_F, RASP_F = ROOT / "tilda/cdn.json", ROOT / "tilda/uids.tsv", ROOT / "tilda/raspisanie.tsv"
+ART_IMG_CSS = ".bal-page .art-img{width:100%;height:100%;object-fit:cover;display:block}"
 
 
 def kartinki(slug, cdn):
@@ -41,6 +42,8 @@ def css(slugi, cdn):
     except (ValueError, AttributeError):
         pass
     stroki = []
+    if ART_IMG_CSS not in staryy:
+        stroki.append(ART_IMG_CSS)
     for slug in slugi:
         if f"hero__cover--{slug}" not in staryy:
             stroki.append(f".bal-page .hero__cover--{slug}{{background-image:url({cdn[slug + '-0']})}}")

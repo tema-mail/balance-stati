@@ -79,6 +79,8 @@ def plain(s):
 
 def block_html(b):
     lines = b.split("\n")
+    if lines[0].startswith("### "):
+        return f"<h3>{inline(lines[0][4:].strip())}</h3>" + "".join(block_html(x) for x in b.split("\n\n")[1:] if x.strip())
     if lines[0].startswith("- "):
         return "<ul>" + "".join(f"<li>{inline(l[2:])}</li>" for l in lines) + "</ul>"
     if re.match(r"\d+\. ", lines[0]):
@@ -121,9 +123,10 @@ def word_count(blocks):
     return len(re.findall(r"[0-9A-Za-zА-Яа-яЁё°%+-]+", plain(" ".join(blocks)).replace("|", " ")))
 
 
-def render(meta, blocks):
+def render(meta, blocks, cdn=None, preview=False):
     club, slug = meta["club"], meta["slug"]
     c = CLUBS[club]
+    media = lambda i: cdn[f"{slug}-{i}"] if cdn else f"img/{slug}-{i}.jpg"
     intro, secs = sections(blocks)
     lead, rest = intro[0], intro[1:]
     mins = max(1, round(word_count(blocks) / 200))
@@ -132,9 +135,11 @@ def render(meta, blocks):
           f'<a class="top__logo" href="{BASE}"></a><div class="top__nav"></div><a class="btn btn--lime" href="{BASE}/">Выбрать клуб</a></div></div>'
           f'<div class="hero"><div class="crumbs"><a href="{BASE}">Главная</a><span>/</span><a href="{c["blog"]}">Блог {c["name"]}</a><span>/</span>{t} </div>'
           f'<div class="hero__grid"><div class="hero__text"><div class="eyebrow">{t}</div><h1>{html.escape(meta["h1"], quote=False)}</h1>'
-          f'<p class="hero__lead">{inline(lead)}</p><div class="hero__meta"><span>{mins} мин чтения</span></div>'
+          f'<p class="hero__lead">{inline(lead)}</p><div class="hero__meta"><span>{mins} мин чтения</span><span>{html.escape(meta["date"], quote=False)}</span></div>'
           f'<div class="hero__actions"><a class="btn btn--action" href="{BASE}/">Выбрать клуб</a></div></div>'
-          f'<div class="hero__media"><div class="hero__cover hero__cover--{slug}"></div></div></div></div>'
+          f'<div class="hero__media"><div class="hero__cover hero__cover--{slug}" role="img" aria-label="{html.escape(meta.get("alt0", meta["card"]), quote=True)}">'
+          + (f'<img class="art-img" src="{media(0)}" alt="{html.escape(meta.get("alt0", meta["card"]), quote=True)}" loading="eager">' if preview else "")
+          + '</div></div></div></div>'
           '<div class="facts">' + "".join(fact(k, i + 1) for i, k in enumerate(ORDER[club])) + "</div></div></div>")
     body, toc, faq, n = "", "", "", 0
     if rest:
@@ -153,8 +158,10 @@ def render(meta, blocks):
         n += 1
         fig = ""
         if n <= 3:
-            fig = (f'<div class="art-fig art-fig--sec"><div class="art-pic pic--{slug}-sec{n}"></div>'
-                   f'<div class="art-cap">{html.escape(meta["cap%d" % n], quote=False)}</div></div>')
+            alt = html.escape(meta.get(f"alt{n}", meta[f"cap{n}"]), quote=True)
+            fig = (f'<div class="art-fig art-fig--sec"><div class="art-pic pic--{slug}-sec{n}" role="img" aria-label="{alt}">'
+                   + (f'<img class="art-img" src="{media(n)}" alt="{alt}" loading="lazy">' if preview else "")
+                   + f'</div><div class="art-cap">{html.escape(meta["cap%d" % n], quote=False)}</div></div>')
         safe = html.escape(title, quote=False)
         body += (f'<div class="sec" data-a="razdel-{n}"><h2><a name="razdel-{n}">{safe}</a></h2>{fig}'
                  + "".join(block_html(b) for b in bl) + "</div>")
@@ -243,6 +250,10 @@ def lint(path, meta, blocks):
             errs.append(f"вопрос без формата: {b[:40]}")
     # обоснование (docs/obosnovanie.md): с декабря 2026 обязательно, у более ранних проверяем, если уже вписано
     d, m, g = meta["date"].split()[0].split(".")
+    if f"{g}-{m}-{d}" >= "2026-12-01":
+        for i in range(4):
+            if not meta.get(f"alt{i}"):
+                errs.append(f"нет поля alt{i}")
     if meta.get("zachem") or f"{g}-{m}-{d}" >= "2026-12-01":
         ob = {"zachem": meta.get("zachem", ""), "vedyot_na": meta.get("vedyot", ""), "ssylka": meta.get("vedyot_url", ""),
               "klyuchi": [k.strip() for k in meta.get("klyuchi", "").split(";") if k.strip()], "spros": meta.get("spros", "")}
@@ -258,13 +269,15 @@ def page(meta, p1, p2, blocks, n):
     for i, cls in enumerate([f"hero__cover--{slug}", f"pic--{slug}-sec1", f"pic--{slug}-sec2", f"pic--{slug}-sec3"]):
         pics += f".bal-page .{cls}{{background-image:url(img/{slug}-{i}.jpg)}}\n"
     fields = [("Лента", c["feed"]), ("Заголовок карточки", meta["card"]), ("H1", meta["h1"]), ("SEO title", meta["title"]),
-              ("SEO description", meta["description"]), ("Адрес поста", slug), ("Дата", meta["date"]),
+              ("SEO description", meta["description"]), ("SEO keywords", meta.get("klyuchi", "")), ("Адрес поста", slug), ("Дата", meta["date"]),
               ("Запрос", meta["query"]), ("Слов", str(n))]
     rows = "".join(f"<tr><th>{k}</th><td>{html.escape(v)}</td></tr>" for k, v in fields)
     prompts = "".join(f"<li><b>{['Главное 4:3', 'Раздел 1 16:9', 'Раздел 2 16:9', 'Раздел 3 16:9'][i]}.</b> {html.escape(meta[f'img{i}'])}</li>" for i in range(4))
     return f"""<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(meta['card'])} – {c['name']}</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(meta['title'])}</title>
+<meta name="description" content="{html.escape(meta['description'], quote=True)}"><meta name="keywords" content="{html.escape(meta.get('klyuchi', ''), quote=True)}">
 <link rel="stylesheet" href="theme.css"><style>{pics}
+.bal-page .art-img{{width:100%;height:100%;object-fit:cover;display:block}}
 .kit{{font:15px/1.5 -apple-system,Arial,sans-serif;max-width:1100px;margin:0 auto;padding:20px;color:#111}}
 .kit table{{border-collapse:collapse;width:100%}}.kit th,.kit td{{border:1px solid #ccc;padding:6px 10px;text-align:left;vertical-align:top}}.kit th{{width:190px;font-weight:600}}
 .kit textarea{{width:100%;height:90px;font:12px monospace}}.kit button{{padding:8px 14px;margin:6px 0;cursor:pointer}}.kit a{{color:#06c}}</style></head><body>
@@ -305,7 +318,7 @@ def main():
         bad += bool(errs)
         items.append((meta, n))
         if not only_lint and meta.get("cap3"):
-            p1, p2, secs = render(meta, blocks)
+            p1, p2, secs = render(meta, blocks, preview=True)
             for part in (p1, p2):
                 assert part.count("<div") == part.count("</div>"), f.name
             (site / f"{meta['slug']}.html").write_text(page(meta, p1, p2, blocks, n), encoding="utf8")
