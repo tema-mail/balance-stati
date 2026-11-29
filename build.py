@@ -31,7 +31,7 @@ LINKS = set("""/blog/bassejn-krasnodar /blog/fitnes-krasnodar /blog/spa-krasnoda
 /abricosovo /abricosovo/schedule /abricosovo/kids /admiral /admiral/schedule /admiral/kids
 /admiral/kids/services /admiral/services""".split())
 
-BAN = [(r"₽|\bруб", "цена"), (r"\bразов", "разовое"), (r"абонемент", "абонемент"), (r"\bVIP\b", "VIP"),
+BAN = [(r"₽|\bруб", "цена"), (r"\bразов", "разовое"), (r"абонемент", "абонемент"), (r"(?-i:\bVIP\b)", "VIP"),
        (r"(?-i:\bSPA\b|\bСПА\b)", "SPA"), (r"WhatsApp|ватсап", "WhatsApp"), (r"\bбилет", "билет"),
        (r"в базе|по нашим данным|в материалах|мы не выдумываем", "служебная фраза"),
        (r"спортзал|качалк|джакузи|фитнес-студи", "запрещённое слово"),
