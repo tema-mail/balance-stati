@@ -33,3 +33,31 @@ def test_bez_statusa_v_zavode_publikaciya_razreshena(tmp_path, monkeypatch):
     p = zagruzit(tmp_path, monkeypatch)
     monkeypatch.setattr(p, "statya_v_zavode", lambda slug: {"tilda_uid": "uid-1", "status": "gotovo"})
     assert not p.uzhe_vylozhena_v_zavode("statya", "uid-1")
+
+
+def test_den_vyhoda_beretsya_iz_zavoda(tmp_path, monkeypatch):
+    """Правило Артёма 03.12: какой день стоит в заводе – в такой и выкладываем; час остаётся из расписания."""
+    p = zagruzit(tmp_path, monkeypatch)
+    (tmp_path / "tilda").mkdir()
+    (tmp_path / "tilda/raspisanie.tsv").write_text("rano\tuid-1\t2000-01-01 14:40\npozzhe\tuid-2\t2999-01-01 16:40\n")
+    p.ROOT = tmp_path
+    p.LOG = tmp_path / "tilda/opublikovano.log"
+    monkeypatch.setattr(p, "uids", lambda: {"rano": "uid-1", "pozzhe": "uid-2"})
+    # в заводе «rano» перенесли в будущее, «pozzhe» – в прошлое
+    monkeypatch.setattr(p, "den_v_zavode", lambda slug: {"rano": "2999-01-01", "pozzhe": "2000-01-02"}[slug])
+    monkeypatch.setattr(p, "uzhe_vylozhena_v_zavode", lambda slug, uid: False)
+    monkeypatch.setattr(p, "proverit_live", lambda slug: f"https://balance-fit.ru/blog/{slug}")
+    monkeypatch.setattr(p, "otmetit_v_zavode", lambda *a: None)
+    vyzovy = []
+    monkeypatch.setattr(p, "call", lambda tool, a: vyzovy.append(a) or "OK")
+    monkeypatch.setattr(p, "args", lambda slug, uid, date, pub="": {"slug": slug, "date": date, "pub": pub})
+    monkeypatch.setattr(sys, "argv", ["publish_due.py"])
+    p.main()
+    assert vyzovy == [{"slug": "pozzhe", "date": "2000-01-02 16:40", "pub": "y"}]
+    assert p.LOG.read_text() == "pozzhe\n"
+
+
+def test_bez_zavoda_den_iz_raspisaniya(tmp_path, monkeypatch):
+    p = zagruzit(tmp_path, monkeypatch)
+    monkeypatch.delenv("ZAVOD_DB", raising=False)
+    assert p.den_v_zavode("lyubaya") is None

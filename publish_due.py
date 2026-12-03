@@ -49,6 +49,23 @@ def proverit_live(slug):
     return url
 
 
+def den_v_zavode(slug):
+    """День выхода статьи в календаре Завода (правило Артёма 03.12: какой день в заводе – в такой и выкладываем).
+    Без ZAVOD_DB (мак) – None, тогда день из tilda/raspisanie.tsv."""
+    baza = os.environ.get("ZAVOD_DB")
+    if not baza:
+        return None
+    app = os.environ.get("ZAVOD_APP", "/opt/zavod/app")
+    if app not in sys.path:
+        sys.path.insert(0, app)
+    from engine import db as zdb
+    row = zdb.connect(baza).execute(
+        "SELECT v.data FROM stati_chernoviki c JOIN sites s ON s.id=c.site_id "
+        "JOIN plan_vyhoda v ON v.vid='statya' AND v.obekt_id=c.id WHERE s.slug='balance' AND c.slug=?",
+        (slug,)).fetchone()
+    return (row[0] or "")[:10] or None if row else None
+
+
 def statya_v_zavode(slug):
     """Точная запись Balance из Завода; без ZAVOD_DB коннектор остаётся автономным."""
     baza = os.environ.get("ZAVOD_DB")
@@ -133,6 +150,9 @@ def main():
             raise RuntimeError(f"расписание: UID {uid!r} не совпал с uids.tsv {uidy.get(slug)!r} у {slug}")
         if slug in done:
             continue
+        den = den_v_zavode(slug)
+        if den:
+            date = den + date[10:]
         if mode == "--drafts":
             print(date, slug, "черновик", call("feeds_update_post", args(slug, uid, date)))
         elif date <= now:
