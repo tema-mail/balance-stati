@@ -79,6 +79,15 @@ def md_v_html(tekst: str, kartinki: list[str]) -> str:
     return "\n".join(out)
 
 
+def obedinit_vhody(staryy: dict, novyy: dict) -> dict:
+    klyuch = lambda c: (c.get("name"), c.get("domain"), c.get("path"))
+    cookies = {klyuch(c): c for c in staryy.get("cookies", [])}
+    cookies.update({klyuch(c): c for c in novyy.get("cookies", [])})
+    origins = {o["origin"]: o for o in staryy.get("origins", [])}
+    origins.update({o["origin"]: o for o in novyy.get("origins", [])})
+    return {"cookies": list(cookies.values()), "origins": list(origins.values())}
+
+
 def kartinki_spisok(x) -> list[str]:
     if isinstance(x, list):
         return [str(k) for k in x]
@@ -245,8 +254,13 @@ class Brauzer:
             raise RuntimeError("вход в кабинеты не подгрузился")
 
     def sohranit_vhod(self):
+        """Дописать свежие cookies к файлу входов, не затирая чужие сайты (04.12 сохранение из нового сеанса
+        затёрло Яндекс и Дзен). Свежая cookie заменяет старую с тем же именем, доменом и путём."""
+        novyy = VHODY.with_suffix(".novyy.json")
         self.kod("async (page) => { const s = await page.context().storageState({path: %s}); return s.cookies.length; }"
-                 % json.dumps(str(VHODY)))
+                 % json.dumps(str(novyy)))
+        VHODY.write_text(json.dumps(obedinit_vhody(json.loads(VHODY.read_text()), json.loads(novyy.read_text()))))
+        novyy.unlink()
         os.chmod(VHODY, 0o600)
 
     def zakryt(self):

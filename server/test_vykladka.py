@@ -33,3 +33,12 @@ def test_kartinki_iz_stroki_i_spiska():
     assert v.kartinki_spisok("['https://a/1.jpg', 'https://a/2.jpg']") == ["https://a/1.jpg", "https://a/2.jpg"]
     assert v.kartinki_spisok(["https://a/1.jpg"]) == ["https://a/1.jpg"]
     assert v.kartinki_spisok(None) == []
+
+
+def test_vhody_dopisyvayutsya_ne_zatirayutsya():
+    staryy = {"cookies": [{"name": "Session_id", "domain": ".yandex.ru", "path": "/", "value": "y"},
+                          {"name": "remixsid", "domain": ".vk.ru", "path": "/", "value": "old"}], "origins": []}
+    novyy = {"cookies": [{"name": "remixsid", "domain": ".vk.ru", "path": "/", "value": "new"}], "origins": []}
+    o = v.obedinit_vhody(staryy, novyy)
+    po = {(c["domain"], c["name"]): c["value"] for c in o["cookies"]}
+    assert po == {(".yandex.ru", "Session_id"): "y", (".vk.ru", "remixsid"): "new"}   # Яндекс остался, ВК свежий
