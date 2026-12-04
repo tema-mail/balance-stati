@@ -1,0 +1,9 @@
+[Unit]
+Description=Автовыкладка Баланса 10, 13, 17, 21 по Москве
+
+[Timer]
+OnCalendar=*-*-* 10,13,17,21:00:00 Europe/Moscow
+Persistent=true
+
+[Install]
+WantedBy=timers.target

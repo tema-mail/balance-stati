@@ -1,0 +1,10 @@
+[Unit]
+Description=Автовыкладка Баланса: Яндекс Карты, Дзен, сверка ссылок (по дням завода)
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=omniadmin
+ExecStart=/home/omniadmin/vykladka-balans/vykladka.sh
+MemoryMax=300M
+TimeoutStartSec=3600

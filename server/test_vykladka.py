@@ -1,0 +1,35 @@
+import importlib.util
+from pathlib import Path
+
+spec = importlib.util.spec_from_file_location("vykladka", Path(__file__).with_name("vykladka.py"))
+v = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(v)
+
+
+def test_den_tolko_nastupivshiy():
+    assert v.nastupil("2026-12-04", "2026-12-04")
+    assert v.nastupil("2026-11-26", "2026-12-04")
+    assert not v.nastupil("2026-12-06", "2026-12-04")      # будущее не трогаем (ошибка 04.12: 109/120/131 ушли за 2 дня)
+    assert not v.nastupil(None, "2026-12-04")
+
+
+def test_zagolovok_bez_filiala():
+    assert v.bez_filiala("Абрикосово · Бассейн зимой: как плавать") == "Бассейн зимой: как плавать"
+    assert v.bez_filiala("Просто заголовок") == "Просто заголовок"
+
+
+def test_md_v_html():
+    t = "Первый абзац.\n\n{img1}\n\n## Подзаголовок\n\nТекст & «кавычки».\n\n{img3}\n\nВ [блоге клуба](https://balance-fit.ru/b?utm_source=dzen&x=1)."
+    h = v.md_v_html(t, ["https://x/1.jpg", "https://x/2.jpg"])
+    assert h.split("\n")[0] == "<p>Первый абзац.</p>"
+    assert '<p><img src="https://x/1.jpg"></p>' in h
+    assert "<h2>Подзаголовок</h2>" in h
+    assert "Текст &amp; «кавычки»." in h
+    assert "{img3}" not in h and "2.jpg" not in h          # картинки нет – место убрали, лишнюю не ставим
+    assert '<a href="https://balance-fit.ru/b?utm_source=dzen&amp;x=1">блоге клуба</a>' in h
+
+
+def test_kartinki_iz_stroki_i_spiska():
+    assert v.kartinki_spisok("['https://a/1.jpg', 'https://a/2.jpg']") == ["https://a/1.jpg", "https://a/2.jpg"]
+    assert v.kartinki_spisok(["https://a/1.jpg"]) == ["https://a/1.jpg"]
+    assert v.kartinki_spisok(None) == []
