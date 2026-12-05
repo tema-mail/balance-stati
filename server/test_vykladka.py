@@ -42,3 +42,20 @@ def test_vhody_dopisyvayutsya_ne_zatirayutsya():
     o = v.obedinit_vhody(staryy, novyy)
     po = {(c["domain"], c["name"]): c["value"] for c in o["cookies"]}
     assert po == {(".yandex.ru", "Session_id"): "y", (".vk.ru", "remixsid"): "new"}   # Яндекс остался, ВК свежий
+
+
+def test_vk_tekst_bez_razmetki():
+    t = "Первый абзац.\n\n{img1}\n\n## Подзаголовок\n\nЗапишитесь в [клубе](https://balance-fit.ru/x?utm_source=vk).\n\n#BalanceАдмирал"
+    assert v.vk_tekst(t) == ("Первый абзац.\n\nПодзаголовок\n\nЗапишитесь в клубе: https://balance-fit.ru/x?utm_source=vk."
+                             "\n\n#BalanceАдмирал")
+
+
+def test_avariya_raz_v_den(tmp_path, monkeypatch):
+    monkeypatch.setattr(v, "PROBA", False)
+    monkeypatch.setattr(v, "SOST", tmp_path)
+    monkeypatch.setattr(v, "ZHURNAL", tmp_path / "zhurnal.json")
+    monkeypatch.setattr(v, "otpravit_avarii", lambda: None)
+    v.avariya("нет входа в Яндекс")
+    v.avariya("нет входа в Яндекс")          # второй запуск таймера в тот же день – не дублируем
+    v.avariya("Дзен: другое")
+    assert (tmp_path / "avarii.txt").read_text().splitlines() == ["нет входа в Яндекс", "Дзен: другое"]

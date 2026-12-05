@@ -13,7 +13,8 @@
          dzen   – статьи в Дзен, отметка «вышла» со ссылкой (если завод ждёт «да» – ссылка в журнале,
                   отметка повторяется каждым запуском, пока не пройдёт);
          sverka – ссылки вышедших новостей Яндекса после модерации (страницы карточек открывает Chrome);
-         vk     – пока только список должного: ВК на сервере за капчей, нужен ключ сообщества.
+         vk     – посты ВК ключом сообщества (API, без браузера: сайт ВК на сервере за капчей), фото – через
+                  загрузку для сообщений (стеновая загрузка ключу сообщества закрыта), отметка «вышла» со ссылкой.
 Флаг --proba – ничего не публикует, только печатает, что вышло бы.
 """
 import http.server
@@ -96,6 +97,19 @@ def kartinki_spisok(x) -> list[str]:
     return []
 
 
+def vk_tekst(tekst: str) -> str:
+    """Текст пакета → текст поста ВК: ВК не понимает разметку – места картинок убрать, «## » снять,
+    [текст](адрес) → «текст: адрес»."""
+    out = []
+    for blok in re.split(r"\n\s*\n", tekst.strip()):
+        b = blok.strip()
+        if re.fullmatch(r"\{img\d+\}", b):
+            continue
+        b = b[3:].strip() if b.startswith("## ") else b
+        out.append(re.sub(r"\[([^\]]+)\]\((https://[^)\s]+)\)", r"\1: \2", b))
+    return "\n\n".join(out)
+
+
 # ---------- журнал ----------
 def zhurnal() -> dict:
     try:
@@ -119,6 +133,15 @@ def avariya(chto: str) -> None:
     print("АВАРИЯ:", chto, file=sys.stderr)
     if PROBA:   # проба ничего не шлёт и не копит
         return
+    z = zhurnal()
+    den, uzhe = segodnya(), z.get("avarii_dnya", {})
+    if uzhe.get("den") != den:
+        uzhe = {"den": den, "bylo": []}
+    if chto in uzhe["bylo"]:   # та же авария сегодня уже ушла – таймер 4 раза в день не спамит Еве
+        return
+    uzhe["bylo"].append(chto)
+    z["avarii_dnya"] = uzhe
+    zapisat_zhurnal(z)
     SOST.mkdir(parents=True, exist_ok=True)
     ochered = SOST / "avarii.txt"
     with ochered.open("a") as f:
@@ -358,18 +381,97 @@ def dzen(zv: Zavod, br: Brauzer | None, den: str) -> list[str]:
     return itog
 
 
-def vk(zv: Zavod, den: str) -> list[str]:
-    z = zhurnal()
-    soobshcheno = set(z.setdefault("vk_soobshcheno", []))
-    dolg = [e for e in zv.elementy("vk", den)]
-    novye = [e for e in dolg if str(e["id"]) not in soobshcheno]
-    if novye:
-        avariya("ВК не выложен (на сервере капча, нужен ключ сообщества): "
-                + "; ".join(f"{e['data']} {e['zagolovok'][:50]}" for e in novye))
-        if not PROBA:
-            z["vk_soobshcheno"] = sorted(soobshcheno | {str(e["id"]) for e in novye})
-            zapisat_zhurnal(z)
-    return [f"ВК ждёт ключа: {e['data']} {e['zagolovok'][:60]}" for e in dolg]
+VK_KLYUCHI = DOM / ".config/vk-klyuchi/klyuchi.json"     # {gruppa: {id, klyuch, prava}}, 600
+VK_GRUPPA = "balance_krd"
+
+
+class Vk:
+    """API ВК ключом сообщества. Ключ – только в запросе, в вывод и журнал не попадает."""
+    def __init__(self, gruppa: str = VK_GRUPPA):
+        k = json.loads(VK_KLYUCHI.read_text())[gruppa]
+        self.gid, self._tok = int(k["id"]), k["klyuch"]
+
+    def api(self, metod: str, **p):
+        p.update(access_token=self._tok, v="5.199")
+        r = json.loads(urllib.request.urlopen("https://api.vk.com/method/" + metod,
+                                              urllib.parse.urlencode(p).encode(), timeout=60).read())
+        if "error" in r:
+            raise RuntimeError(f"ВК {metod}: {r['error'].get('error_code')} {r['error'].get('error_msg')}")
+        return r["response"]
+
+    def foto(self, put: str) -> str:
+        """Фото → вложение photo<owner>_<id>_<key>. Поле формы – file (с полем photo ВК отвечает 405)."""
+        srv = self.api("photos.getMessagesUploadServer")
+        b = secrets.token_hex(16)
+        telo = (f'--{b}\r\nContent-Disposition: form-data; name="file"; filename="foto.jpg"\r\n'
+                f"Content-Type: image/jpeg\r\n\r\n").encode() + Path(put).read_bytes() + f"\r\n--{b}--\r\n".encode()
+        up = json.loads(urllib.request.urlopen(urllib.request.Request(
+            srv["upload_url"], telo, {"Content-Type": "multipart/form-data; boundary=" + b}), timeout=120).read())
+        if not up.get("photo") or up["photo"] == "[]":
+            raise RuntimeError("ВК не принял фото")
+        ph = self.api("photos.saveMessagesPhoto", photo=up["photo"], server=up["server"], hash=up["hash"])[0]
+        return f"photo{ph['owner_id']}_{ph['id']}" + (f"_{ph['access_key']}" if ph.get("access_key") else "")
+
+    def post(self, tekst: str, vlozheniya: list[str]) -> str:
+        r = self.api("wall.post", owner_id=-self.gid, from_group=1, message=tekst, attachments=",".join(vlozheniya))
+        return f"https://vk.com/wall-{self.gid}_{r['post_id']}"
+
+
+def vk(zv: Zavod, den: str, proba: bool) -> list[str]:
+    """Посты ВК. Ключ сообщества не читает стену (wall.get закрыт) – защита от дубля только журналом:
+    метка «в работе» ставится до публикации, без ссылки повтор не делаем (урок Дзена 04.12)."""
+    z = zhurnal().setdefault("vk", {})
+    pub = {x["zagolovok"]: x for x in zv.get(f"/v1/ploshchadki/{zv.sid}")["ploshchadki"]["vk"]["publikacii"]}
+    itog, api = [], None
+    for e in zv.elementy("vk", den):
+        p = pub.get(e["zagolovok"])
+        if not p or p["status"] in ("vyshla", "otklonena", "proverena"):
+            continue
+        klyuch = str(p["id"])
+        if klyuch in z and not z[klyuch].get("url"):
+            if not z[klyuch].get("soobshcheno"):
+                z[klyuch]["soobshcheno"] = True
+                avariya(f"ВК {klyuch}: прошлый запуск оборвался на публикации – проверить стену руками, повтор не делаю")
+            continue
+        if klyuch in z:
+            continue
+        el = zv.get(f"/v1/kalendar/element/{e['id']}")
+        tekst = vk_tekst(el.get("tekst") or "")
+        kart = kartinki_spisok(el.get("kartinki"))[:10]
+        if proba:
+            itog.append(f"проба: ВК {klyuch} {e['data']} «{e['zagolovok'][:50]}», {len(tekst)} знаков, фото {len(kart)}")
+            continue
+        if not tekst.strip():
+            avariya(f"ВК {klyuch}: пустой текст в заводе")
+            continue
+        api = api or Vk()
+        z[klyuch] = {"v_rabote": time.time()}
+        vse = zhurnal(); vse["vk"] = z; zapisat_zhurnal(vse)
+        try:
+            url = api.post(tekst, [api.foto(skachat(u)) for u in kart])
+        except Exception as ex:
+            # до wall.post ничего не вышло – метку снимаем, следующий запуск повторит; после – оставляем
+            if "wall.post" not in str(ex):
+                z.pop(klyuch, None)
+            vse = zhurnal(); vse["vk"] = z; zapisat_zhurnal(vse)
+            avariya(f"ВК {klyuch} ({e['data']}): {str(ex)[:300]}")
+            break
+        z[klyuch] = {"url": url, "ts": time.time(), "otmecheno": False}
+        vse = zhurnal(); vse["vk"] = z; zapisat_zhurnal(vse)
+        itog.append(f"ВК {klyuch} {e['data']}: опубликован {url}")
+    for klyuch, zap in z.items():
+        if zap.get("otmecheno") or not zap.get("url"):
+            continue
+        kod, otvet = zv.post(f"/v1/ploshchadki/publikaciya/{klyuch}", {"status": "vyshla", "url": zap["url"]})
+        if kod == 200:
+            zap["otmecheno"] = True
+            itog.append(f"ВК {klyuch}: отмечено в заводе «вышла» {zap['url']}")
+        elif not zap.get("oshibka_soobshchena"):
+            zap["oshibka_soobshchena"] = True
+            avariya(f"ВК {klyuch} вышел ({zap['url']}), завод не принял отметку: {kod} {otvet[:200]}")
+    if not proba:
+        vse = zhurnal(); vse["vk"] = z; vse.pop("vk_soobshcheno", None); zapisat_zhurnal(vse)
+    return itog
 
 
 def sverka(br: Brauzer | None) -> list[str]:
@@ -409,7 +511,7 @@ def main(argv: list[str]) -> int:
         elif rezhim == "dzen":
             itog = dzen(zv, br, den)
         elif rezhim == "vk":
-            itog = vk(zv, den)
+            itog = vk(zv, den, proba)
         else:
             itog = sverka(br)
         if br:
