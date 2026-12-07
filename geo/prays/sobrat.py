@@ -1,0 +1,116 @@
+"""Сборка черновика прайса Balance для Яндекс Карт: позиции по клубам, проверки, XLSX.
+Запуск: python3 sobrat.py  →  prays-balance-chernovik.xlsx, prays-balance.json, отчёт в stdout.
+Правило дробления – skills/geo-karty/references/pravila.md п. 9 (Артём 07.12.2026)."""
+import json, re, sys
+from pathlib import Path
+from spa_dannye import IMPERIAL, ABRICOSOVO
+from fitnes_dannye import FITNES
+
+TUT = Path(__file__).parent
+KLUBY = {"imp": "Империал", "abr": "Абрикосово", "adm": "Адмирал"}
+PAKET = {0: "1 сеанс", 1: "абонемент на 5 сеансов", 2: "абонемент на 10 сеансов"}
+
+
+def minuty(d):
+    return d.replace("мин", "минут").replace("минутут", "минут") if d else ""
+
+
+def spa_pozicii(tekst, klub, istochnik):
+    out = []
+    for s in tekst.strip().splitlines():
+        razdel, imya, dl, ceny, opis, flag = (s.split("|") + [""] * 6)[:6]
+        ceny = [c.strip() for c in ceny.split(";")]
+        base = f"{imya} {minuty(dl)}".strip() if dl else imya
+        mnogo = len([c for c in ceny if c]) > 1 or len(ceny) > 1
+        for i, c in enumerate(ceny):
+            if not c and i > 0:
+                continue
+            nazv = f"{base} – {PAKET[i]}" if mnogo else base
+            if "эпиляц" in imya.lower():
+                nazv = nazv.replace("1 сеанс", "1 процедура").replace("10 сеансов", "10 процедур")
+            out.append(dict(klub=klub, razdel=razdel, nazvanie=nazv, opisanie=opis,
+                            cena=int(c) if c else None, istochnik=istochnik,
+                            status="подтвердить цену" if flag else "готово", chto=flag))
+    return out
+
+
+def fitnes_pozicii():
+    out = []
+    for s in FITNES.strip().splitlines():
+        razdel, imya, opis, kluby, cena, ist, chto = (s.split("|") + [""] * 7)[:7]
+        ceny = {}
+        if "=" in cena and not cena.startswith("="):
+            ceny = {k: int(v) for k, v in (p.split("=") for p in cena.split(","))}
+        for k in kluby.split(","):
+            kod, vopros = k.rstrip("?"), k.endswith("?")
+            c = ceny.get(kod) if ceny else (int(cena) if cena.isdigit() else None)
+            if cena == "=карта1м":
+                status = "решить: цена = карта на 1 месяц"
+            elif c is None:
+                status = "нужна цена"
+            else:
+                status = "подтвердить цену"
+            if vopros:
+                status = "есть ли в клубе? " + status
+            if kod not in ceny and ceny:
+                c = None
+            out.append(dict(klub=kod, razdel=razdel, nazvanie=imya, opisanie=opis, cena=c,
+                            istochnik=ist if c else "", status=status, chto=chto))
+    return out
+
+
+LAT = re.compile(r"[A-Za-z]")
+def proverit(pozicii):
+    oshibki, vidim = [], set()
+    for p in pozicii:
+        kl = (p["klub"], p["nazvanie"])
+        if kl in vidim:
+            oshibki.append(f"дубль названия: {kl}")
+        vidim.add(kl)
+        if len(p["nazvanie"]) > 250: oshibki.append(f"название длиннее 250: {kl}")
+        if len(p["opisanie"]) > 3000: oshibki.append(f"описание длиннее 3000: {kl}")
+        if LAT.search(p["nazvanie"]): oshibki.append(f"латиница в названии: {kl}")
+        tekst = p["nazvanie"] + p["opisanie"]
+        if "—" in tekst: oshibki.append(f"длинное тире: {kl}")
+        if re.search(r"\bот \d[\d ]*(₽|руб)|https?://|\+7|8 ?\(?9\d\d", tekst): oshibki.append(f"«от», ссылка или телефон: {kl}")
+        if re.search(r"\bлеч|избав|похуде|-\d+ ?кг|целлюлит уйд", tekst, re.I): oshibki.append(f"медицинское обещание?: {kl}")
+        if p["cena"] is not None and p["cena"] <= 1: oshibki.append(f"цена 0 или 1: {kl}")
+    return oshibki
+
+
+def main():
+    poz = fitnes_pozicii()
+    poz += spa_pozicii(IMPERIAL, "imp", "sayt: balance-fit.ru/spa/price")
+    poz += spa_pozicii(ABRICOSOVO, "abr", "sayt: balance-fit.ru/spa/price_abricosovo")
+    osh = proverit(poz)
+    from openpyxl import Workbook
+    from openpyxl.styles import Font, PatternFill, Alignment
+    wb = Workbook(); wb.remove(wb.active)
+    zalivka = {"готово": "C6EFCE", "подтвердить цену": "FFEB9C"}
+    for kod, imya in KLUBY.items():
+        ws = wb.create_sheet(imya)
+        ws.append(["Раздел", "Название позиции", "Описание", "Цена, ₽", "Статус", "Что нужно от клуба", "Откуда цена"])
+        for c in ws[1]: c.font = Font(bold=True)
+        for p in [x for x in poz if x["klub"] == kod]:
+            ws.append([p["razdel"], p["nazvanie"], p["opisanie"], p["cena"], p["status"], p["chto"], p["istochnik"]])
+            f = zalivka.get(p["status"], "F8CBAD")
+            for c in ws[ws.max_row]: c.fill = PatternFill("solid", fgColor=f)
+        for col, w in zip("ABCDEFG", (24, 60, 60, 10, 30, 50, 34)):
+            ws.column_dimensions[col].width = w
+        for row in ws.iter_rows(min_row=2):
+            for c in row: c.alignment = Alignment(wrap_text=True, vertical="top")
+        ws.freeze_panes = "A2"
+    wb.save(TUT / "prays-balance-chernovik.xlsx")
+    (TUT / "prays-balance.json").write_text(json.dumps(poz, ensure_ascii=False, indent=1))
+    svod = {}
+    for p in poz:
+        s = svod.setdefault(KLUBY[p["klub"]], {})
+        k = p["status"].split("?")[0] + "?" if "?" in p["status"] else p["status"]
+        s[k] = s.get(k, 0) + 1
+    for k, v in svod.items(): print(k, sum(v.values()), v)
+    print("ошибок проверки:", len(osh)); [print(" ", o) for o in osh]
+    return 1 if osh else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
