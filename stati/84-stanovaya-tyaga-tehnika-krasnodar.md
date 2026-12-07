@@ -1,6 +1,6 @@
 club: abricosovo
 slug: stanovaya-tyaga-tehnika-krasnodar
-date: 2026.12.17 14:40
+date: 17.12.2026 14:40
 card: Становая тяга в Краснодаре
 theme: Тренажёрный зал
 query: становая тяга техника
