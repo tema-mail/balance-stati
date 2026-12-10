@@ -4,6 +4,11 @@ async (page) => {
   await page.goto(p.kabinet, {waitUntil: 'domcontentloaded'}); await page.waitForTimeout(6000);
   const body0 = await page.locator('body').innerText();
   if (/Log in with ID|Войти с Яндекс ID/.test(body0) && !body0.includes('Новая публикация')) return {oshibka: 'нет входа в Яндекс – нужен вход по QR'};
+  // окна Яндекса поверх формы («Будьте в курсе» – включить уведомления, 10.12) – закрыть крестиком, ни на что не соглашаясь
+  for (let k = 0; k < 3; k++) {
+    const x = page.locator('.CrossPlatformModal-Close');
+    if (await x.count() && await x.first().isVisible()) { await x.first().click(); await page.waitForTimeout(1000); } else break;
+  }
   const ulica = p.adres.split(',')[0].replace('ул. ', '').replace(' ул.', '').replace('им. ', '').trim();
   if (!body0.includes(ulica.split(' ')[0])) return {oshibka: 'кабинет не того клуба: ' + ulica};
   const nachalo = p.tekst.slice(0, 40);
