@@ -59,3 +59,22 @@ def test_avariya_raz_v_den(tmp_path, monkeypatch):
     v.avariya("нет входа в Яндекс")          # второй запуск таймера в тот же день – не дублируем
     v.avariya("Дзен: другое")
     assert (tmp_path / "avarii.txt").read_text().splitlines() == ["нет входа в Яндекс", "Дзен: другое"]
+
+
+def test_preduprezhdenie_vhoda(tmp_path, monkeypatch):
+    import json
+    f = tmp_path / "vhody.json"
+    f.write_text(json.dumps({"cookies": [
+        {"name": "Session_id", "domain": ".yandex.ru", "value": "x", "expires": 1_000_000 + 2 * 86400},
+        {"name": "Session_id", "domain": ".dzen.ru", "value": "x", "expires": 1_000_000 + 9 * 86400},
+        {"name": "Session_id", "domain": ".vk.com", "value": "x", "expires": 1_000_000 + 86400},
+        {"name": "yandex_login", "domain": ".yandex.ru", "value": "", "expires": 1_000_000 + 86400}]}))
+    monkeypatch.setattr(v, "VHODY", f)
+    assert v.srok_vhoda() == 1_000_000 + 2 * 86400          # vk и пустые куки не считаются
+    assert "нужен вход по QR" in v.preduprezhdenie_vhoda(3, seychas=1_000_000)
+    assert v.preduprezhdenie_vhoda(1, seychas=1_000_000) is None
+    assert "истёк" in v.preduprezhdenie_vhoda(3, seychas=1_000_000 + 5 * 86400)
+    f.write_text(json.dumps({"cookies": []}))
+    assert v.preduprezhdenie_vhoda(3, seychas=1_000_000) is None   # нет входа – говорит сам кабинет
+    monkeypatch.setattr(v, "VHODY", tmp_path / "net.json")
+    assert v.srok_vhoda() is None

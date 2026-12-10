@@ -149,6 +149,32 @@ def avariya(chto: str) -> None:
     otpravit_avarii()
 
 
+def srok_vhoda(vhody: Path | None = None) -> float | None:
+    """Самый ранний срок куки входа Яндекс ID (Session_id на yandex.ru / dzen.ru) из файла входа, unix-время.
+    Нет куки – None (тогда кабинет сам скажет «нет входа»)."""
+    try:
+        d = json.loads((vhody or VHODY).read_text())
+    except (OSError, ValueError):
+        return None
+    sroki = [c["expires"] for c in d.get("cookies", [])
+             if c.get("name") == "Session_id" and c.get("value") and (c.get("expires") or 0) > 0
+             and any(x in c.get("domain", "") for x in ("yandex.", "dzen."))]
+    return min(sroki) if sroki else None
+
+
+def preduprezhdenie_vhoda(dney: int = 3, seychas: float | None = None) -> str | None:
+    """Вход Яндекса кончится через dney дней или раньше – текст аварии, чтобы QR сделали заранее (07.12 вход истёк
+    молча, Яндекс и Дзен стояли до 10.12)."""
+    srok = srok_vhoda()
+    seychas = time.time() if seychas is None else seychas
+    if srok is None or srok - seychas > dney * 86400:
+        return None
+    kogda = datetime.fromtimestamp(srok, ZoneInfo("Europe/Moscow")).strftime("%d.%m %H:%M МСК")
+    if srok <= seychas:
+        return f"вход в Яндекс ID на сервере истёк {kogda} – нужен вход по QR, Яндекс Карты и Дзен стоят"
+    return f"вход в Яндекс ID на сервере кончается {kogda} – нужен вход по QR заранее, иначе встанут Яндекс Карты и Дзен"
+
+
 def otpravit_avarii() -> None:
     ochered = SOST / "avarii.txt"
     h = datetime.now(ZoneInfo("Asia/Novosibirsk")).hour
@@ -507,6 +533,8 @@ def main(argv: list[str]) -> int:
         if not proba and rezhim != "vk":
             br = Brauzer()
         if rezhim == "yandex":
+            if (pr := preduprezhdenie_vhoda()):
+                avariya(pr)
             itog = yandex(zv, br, den)
         elif rezhim == "dzen":
             itog = dzen(zv, br, den)
