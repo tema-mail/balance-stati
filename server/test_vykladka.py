@@ -85,3 +85,23 @@ def test_preduprezhdenie_vhoda(tmp_path, monkeypatch):
     assert v.preduprezhdenie_vhoda(3, seychas=1_000_000) is None   # нет входа – говорит сам кабинет
     monkeypatch.setattr(v, "VHODY", tmp_path / "net.json")
     assert v.srok_vhoda() is None
+
+
+def test_proba_dzena_ne_pishet_v_zavod(tmp_path, monkeypatch):
+    import json
+    monkeypatch.setattr(v, "ZHURNAL", tmp_path / "zhurnal.json")
+    monkeypatch.setattr(v, "SOST", tmp_path)
+    (tmp_path / "zhurnal.json").write_text(json.dumps({"dzen": {"45": {"url": "https://dzen.ru/a/x", "otmecheno": False}}}))
+    zapisi = []
+
+    class Zv:
+        sid = 2
+        def get(self, put):
+            return {"ploshchadki": {"dzen": {"publikacii": []}}}
+        def elementy(self, kanal, den):
+            return []
+        def post(self, put, telo):
+            zapisi.append(put)
+            return 200, ""
+    itog = v.dzen(Zv(), None, "2026-12-10")
+    assert zapisi == [] and "отметил бы" in itog[0]

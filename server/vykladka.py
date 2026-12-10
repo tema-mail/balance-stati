@@ -397,6 +397,9 @@ def dzen(zv: Zavod, br: Brauzer | None, den: str) -> list[str]:
     for klyuch, zap in z.items():
         if zap.get("otmecheno") or not zap.get("url"):
             continue
+        if not br:   # проба в завод не пишет (10.12 проба Дзена поставила отметку 45)
+            itog.append(f"проба: Дзен {klyuch} – отметил бы в заводе «вышла» {zap['url']}")
+            continue
         kod, otvet = zv.post(f"/v1/ploshchadki/publikaciya/{klyuch}", {"status": "vyshla", "url": zap["url"]})
         if kod == 200:
             zap["otmecheno"] = True
@@ -490,6 +493,9 @@ def vk(zv: Zavod, den: str, proba: bool) -> list[str]:
         itog.append(f"ВК {klyuch} {e['data']}: опубликован {url}")
     for klyuch, zap in z.items():
         if zap.get("otmecheno") or not zap.get("url"):
+            continue
+        if proba:   # проба в завод не пишет
+            itog.append(f"проба: ВК {klyuch} – отметил бы в заводе «вышла» {zap['url']}")
             continue
         kod, otvet = zv.post(f"/v1/ploshchadki/publikaciya/{klyuch}", {"status": "vyshla", "url": zap["url"]})
         if kod == 200:
