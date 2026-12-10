@@ -70,7 +70,14 @@ def test_preduprezhdenie_vhoda(tmp_path, monkeypatch):
         {"name": "Session_id", "domain": ".vk.com", "value": "x", "expires": 1_000_000 + 86400},
         {"name": "yandex_login", "domain": ".yandex.ru", "value": "", "expires": 1_000_000 + 86400}]}))
     monkeypatch.setattr(v, "VHODY", f)
-    assert v.srok_vhoda() == 1_000_000 + 2 * 86400          # vk и пустые куки не считаются
+    assert v.srok_vhoda() == 1_000_000 + 2 * 86400          # vk и пустые куки не считаются, yandex.ru главнее дзена
+    f.write_text(json.dumps({"cookies": [
+        {"name": "Session_id", "domain": ".dzen.ru", "value": "x", "expires": 1},
+        {"name": "Session_id", "domain": ".yandex.ru", "value": "x", "expires": 1_000_000 + 400 * 86400}]}))
+    assert v.preduprezhdenie_vhoda(3, seychas=1_000_000) is None   # старая кука Дзена не будит Еву
+    f.write_text(json.dumps({"cookies": [
+        {"name": "Session_id", "domain": ".yandex.ru", "value": "x", "expires": 1_000_000 + 2 * 86400},
+        {"name": "Session_id", "domain": ".dzen.ru", "value": "x", "expires": 1_000_000 + 9 * 86400}]}))
     assert "нужен вход по QR" in v.preduprezhdenie_vhoda(3, seychas=1_000_000)
     assert v.preduprezhdenie_vhoda(1, seychas=1_000_000) is None
     assert "истёк" in v.preduprezhdenie_vhoda(3, seychas=1_000_000 + 5 * 86400)

@@ -156,9 +156,12 @@ def srok_vhoda(vhody: Path | None = None) -> float | None:
         d = json.loads((vhody or VHODY).read_text())
     except (OSError, ValueError):
         return None
-    sroki = [c["expires"] for c in d.get("cookies", [])
-             if c.get("name") == "Session_id" and c.get("value") and (c.get("expires") or 0) > 0
-             and any(x in c.get("domain", "") for x in ("yandex.", "dzen."))]
+    kuki = [c for c in d.get("cookies", [])
+            if c.get("name") == "Session_id" and c.get("value") and (c.get("expires") or 0) > 0]
+    # главный вход – Яндекс ID на yandex.ru; старая кука Дзена в файле остаётся после выхода (10.12) и не в счёт
+    glavnye = [c["expires"] for c in kuki if c.get("domain", "").lstrip(".").startswith("yandex.")]
+    prochie = [c["expires"] for c in kuki if "dzen." in c.get("domain", "")]
+    sroki = glavnye or prochie
     return min(sroki) if sroki else None
 
 
