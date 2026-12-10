@@ -6,7 +6,7 @@
 import json, re, sys
 from pathlib import Path
 from spa_dannye import IMPERIAL, ABRICOSOVO
-from fitnes_dannye import FITNES
+from fitnes_dannye import FITNES, KARTA_1M
 
 TUT = Path(__file__).parent
 KLUBY = {"imp": "Империал", "abr": "Абрикосово", "adm": "Адмирал"}
@@ -111,14 +111,15 @@ def fitnes_pozicii():
             kod, vopros = k.rstrip("?"), k.endswith("?")
             c = ceny.get(kod) if ceny else (int(cena) if cena.isdigit() else None)
             if cena == "=карта1м":
-                status = "решить: цена = карта на 1 месяц"
+                c = KARTA_1M.get(kod)
+                status = "подтвердить" if c else "ждём цену карты на 1 месяц"
             elif c is None:
                 status = "нужна цена"
             else:
                 status = "подтвердить"
             if vopros:
                 status = "есть ли в клубе? " + status
-            if kod not in ceny and ceny:
+            if kod not in ceny and ceny and cena != "=карта1м":
                 c = None
             out.append(dict(klub=kod, razdel=razdel, nazvanie=imya, opisanie=opis,
                             edinica=edinica_fitnes(razdel, imya), cena=c,

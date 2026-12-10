@@ -7,9 +7,34 @@
 import collections, json, pathlib, re
 from spros import baza, KRD, TUA
 from spros_zaprosy import Z, PAKETY
+from fitnes_dannye import FITNES
 
 TUT = pathlib.Path(__file__).resolve().parent
 POROG = {KRD: (50, 10), TUA: (10, 3)}
+# Второй проход по спа и бьюти (Артём 10.12: «бьюти и массажи многовато»)
+FIT_RAZDELY = {s.split('|')[0] for s in FITNES.strip().splitlines()}
+SPA_POROG = 150
+DLINY = re.compile(r': (средние|длинные)( волосы)?$|: (до 20 см|до 30 см|свыше 30 см)$')
+DUBLI = re.compile(r'по скрабу с обёртыванием|^Миофасциальный массаж лица и тела|^Миостимуляция (ног|рук) 30|'
+                   r'^Микротоковая терапия лица и шеи|^Пилинг для сияния|^Пилинг-бустер|'
+                   r'^Ламинирование, коррекция и окрашивание бровей|^Снятие (лака|гель-лака)|'
+                   r'«(Баунти|Фруктовый взрыв|Мангомания)»|^Медовый массаж зонально')
+
+
+def spa_prohod(p):
+    """Причина убрать позицию спа или бьюти во втором проходе, пусто – оставить."""
+    n, ch = p['nazvanie'], p['chastota'] or 0
+    if ch < SPA_POROG:
+        return f'спа и бьюти: спрос {ch} в месяц, меньше {SPA_POROG}'
+    if 'премиум' in n:
+        return 'премиум свёрнут в обычную позицию'
+    if paket(n):
+        return 'абонементы на массаж убраны'
+    if DLINY.search(n):
+        return 'длины свёрнуты: оставлена цена для коротких волос'
+    if DUBLI.search(n):
+        return 'дубль соседней позиции'
+    return ''
 
 
 def klass(ch, r):
@@ -58,7 +83,12 @@ def main():
                 prich = f'слабый спрос: {ch} в месяц, можно вернуть'
             elif not ost:
                 prich = f'спроса нет: {ch} в месяц'
-            out.append({**v, 'zapros': z, 'region': r, 'chastota': ch, 'klass': k, 'ostavit': ost, 'prichina': prich})
+            o = {**v, 'zapros': z, 'region': r, 'chastota': ch, 'klass': k, 'ostavit': ost, 'prichina': prich}
+            if ost and kl != 'adm' and v['razdel'] not in FIT_RAZDELY:
+                pr = spa_prohod(o)
+                if pr:
+                    o.update(ostavit=False, prichina=pr)
+            out.append(o)
     (TUT / 'reshenie.json').write_text(json.dumps(out, ensure_ascii=False, indent=1))
     xlsx(out)
     c = collections.Counter((o['klub'], o['ostavit']) for o in out)
