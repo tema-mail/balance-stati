@@ -28,6 +28,11 @@ def metki(z):
     return "<br>".join((KR if k else ZH).format(t) for t, k in z["nuzhno"]) or "готово"
 
 
+def esc(t):
+    import html
+    return html.escape(t, quote=False)
+
+
 def yach(t):
     return t.replace("|", "/").replace("\n", " ")
 
@@ -117,14 +122,12 @@ def main(papka):
     for k, imya in KLUBY.items():
         sp = po[k]
         a(f"<details><summary><b>{imya}</b> – {poz(len(sp))}, с ценой {sum(z['cena'] is not None for z in sp)}</summary>")
-        a("")
-        a("| Категория | Название | Цена | Короткое описание | Пометки |")
-        a("|---|---|---|---|---|")
+        a("<table><thead><tr><th>Категория</th><th>Название</th><th>Цена</th><th>Короткое описание</th><th>Пометки</th></tr></thead><tbody>")
         for z in sp:
-            nz = ("★ " if z["populyarnyy"] else "") + yach(z["nazvanie"])
-            a(f"| {z['kategoriya']} | {nz} | {cena(z)} / {z['edinica']} | {yach(z['kratkoe'])} | {metki(z)} |")
-        a("")
-        a("</details>")
+            nz = ("★ " if z["populyarnyy"] else "") + esc(z["nazvanie"])
+            a(f"<tr><td>{esc(z['kategoriya'])}</td><td>{nz}</td><td>{cena(z)} / {esc(z['edinica'])}</td>"
+              f"<td>{esc(z['kratkoe'])}</td><td>{metki(z)}</td></tr>")
+        a("</tbody></table></details>")
         a("")
     a("★ – флажок «Популярный».")
     a("")
