@@ -21,31 +21,23 @@ FB = "Фотобанки/Баланс Фит/"
 KLUB_PAPKA = {"imp": "05_Империал/Фотосессия Империал новое 04.2026/Web",
               "abr": "07_Абрикосово/Фотосессия 26.07.26 Balance_Абрикосово/Web",
               "adm": "06_Адмирал/Balance интерьер"}
-TRENERY = {"imp": "Balance Империал", "abr": "Balance Абрикосово", "adm": "Balance Адмирал"}
+KLUB_DIR = {"imp": "imperial", "abr": "abricosovo", "adm": "admiral"}
 SPA_OBSHCHIY = ("02_СПА/Balance", "общий кадр СПА – уточнить, в каком клубе снят")
 NET_FOTO = (None, "нет фото в фотобанке – нужна съёмка")
 
 
-def foto(kod, razdel):
-    """(папка, пометка). Пометка пустая – кадр клуба есть."""
-    t = f"04_Тренеры/{TRENERY[kod]}/"
-    if razdel == "Клубные карты": return KLUB_PAPKA[kod], ""
-    if razdel == "Персональные тренировки": return t + "ТЗ", ""
-    if razdel in ("Групповые программы", "Единоборства"): return t + "ГП", ""
-    if razdel == "Пилатес на реформере": return t + "ГП", "реформера в кадре может не быть – проверить"
-    if razdel == "Детский клуб Balance": return t + "ДФ", ""
-    if razdel == "Аквапрограммы":
-        return ("05_Империал/Бассейн/Групповые", "") if kod == "imp" else (t + "ВП", "")
-    if razdel == "Плавание для детей":
-        return ("05_Империал/Бассейн/Детский Бассейн", "") if kod == "imp" else (t + "ВП", "")
-    if razdel in ("Массаж", "Массаж лица"):
-        return ("05_Империал/SPA/Массаж", "") if kod == "imp" else SPA_OBSHCHIY
-    if razdel == "Душ Шарко":
-        return ("05_Империал/SPA/Душ Шарко", "") if kod == "imp" else SPA_OBSHCHIY
-    if razdel in ("Стрижки", "Мужские стрижки", "Окрашивание", "Укладки и причёски",
-                  "Восстановление волос", "Макияж", "Солярий"):
-        return NET_FOTO
-    return SPA_OBSHCHIY
+def foto(kod, nazvanie):
+    """(файл картинки, пометка) по kartinki/spisok.tsv (11.12.2026). Пометка пустая – карточка на кадре клуба готова."""
+    sp = {}
+    f = TUT / "kartinki/spisok.tsv"
+    for r in (f.read_text().splitlines() if f.exists() else []):
+        if r: i, kl, naz, kadr = r.split("\t"); sp[(kl, naz)] = (i, kadr)
+    if (kod, nazvanie) not in sp: return None, NET_FOTO[1]
+    i, kadr = sp[(kod, nazvanie)]
+    fajl = f"kartinki/{KLUB_DIR[kod]}/{i}.jpg"
+    if kadr.startswith("СГЕНЕРИРОВАНО"): return fajl, "кадр сгенерирован – лучше заменить съёмкой в клубе"
+    if kadr.startswith("02_СПА"): return fajl, SPA_OBSHCHIY[1]
+    return fajl, ""
 
 
 def nuzhno(p, foto_pometka):
@@ -82,11 +74,11 @@ def sobrat():
     vyhod = []
     for p in d:
         nov, kratk, prod = T[p["nazvanie"]]
-        papka, fp = foto(p["klub"], p["razdel"])
+        papka, fp = foto(p["klub"], nov or p["nazvanie"])
         z = {"klub": p["klub"], "kategoriya": p["razdel"], "nazvanie": nov or p["nazvanie"],
              "staroe": p["nazvanie"] if nov else "", "cena": p["cena"], "edinica": p["edinica"],
              "kratkoe": kratk, "opisanie": f"{kratk} {prod}\n\n{STROKA_KLUBA[p['klub']]}",
-             "foto": (FB + papka) if papka else "", "zapros": p["zapros"], "chastota": p["chastota"],
+             "foto": papka or "", "zapros": p["zapros"], "chastota": p["chastota"],
              "region": "Туапсе" if p["region"] == "1058" else "Краснодар"}
         z["nuzhno"] = nuzhno(p, fp)
         vyhod.append(z)
@@ -105,7 +97,7 @@ def xlsx(vyhod, put):
     KR, ZH, ZL = (PatternFill("solid", fgColor=c) for c in ("FFC7CE", "FFEB9C", "C6EFCE"))
     wb = Workbook(); wb.remove(wb.active)
     shapka = ["Категория", "Название (≤250)", "Цена, ₽", "Единица", "Короткое описание (≤250)",
-              "Описание (≤3000, видно 250)", "Популярный", "В наличии", "Фото – папка фотобанка",
+              "Описание (≤3000, видно 250)", "Популярный", "В наличии", "Картинка позиции (файл)",
               "Что нужно", "Запрос Вордстата", "Частота", "Знаков: назв. / кратк. / опис.", "Было названием"]
     for kod, imya in KLUBY.items():
         ws = wb.create_sheet(imya)
