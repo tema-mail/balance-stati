@@ -23,7 +23,7 @@ def kartinki():
 
 
 def cena(x):
-    if not x["cena"]: return '<span class="net">Цена уточняется</span>'
+    if not x["cena"]: return '<span class="net">Пришлите нам цену</span>'
     return f'{x["cena"]:,}'.replace(",", " ") + " ₽" + (f' <span class="ed">· {html.escape(x["edinica"])}</span>' if x["edinica"] else "")
 
 
@@ -36,11 +36,12 @@ def main(stranica, vygruzka):
     pr = json.loads((TUT / "prays-karty-balance.json").read_text()); k = kartinki()
     (stranica / "img").mkdir(parents=True, exist_ok=True)
     nav, telo, seryh = [], [], 0
+    bez = {kod: sum(1 for x in pr if x["klub"] == kod and not x["cena"]) for kod in KLUBY}
     for kod, (imya, papka, adr) in KLUBY.items():
         poz = [x for x in pr if x["klub"] == kod]
         dv = vygruzka / imya; dv.mkdir(parents=True, exist_ok=True)
-        nav.append(f'<a href="#{papka}">{imya} <span>{len(poz)}</span></a>')
-        telo.append(f'<section id="{papka}"><h2>Balance {imya}</h2><p class="adr">{adr} · {len(poz)} позиций</p>')
+        nav.append(f'<a href="#{papka}">{imya} <span>{len(poz)}</span>' + (f' <em>{bez[kod]} без цены</em>' if bez[kod] else '') + '</a>')
+        telo.append(f'<section id="{papka}"><h2>Balance {imya}</h2><p class="adr">{adr} · {len(poz)} позиций' + (f' · <b class="krasn">нужны цены: {bez[kod]}</b>' if bez[kod] else '') + '</p>')
         kat = None
         for n, x in enumerate(poz, 1):
             src, seraya = k[(kod, x["nazvanie"])]; seryh += seraya
@@ -51,20 +52,21 @@ def main(stranica, vygruzka):
                 if kat: telo.append("</div>")
                 kat = x["kategoriya"]; telo.append(f'<h3>{html.escape(kat)}</h3><div class="grid">')
             dop = html.escape(x["opisanie"][len(x["kratkoe"]):].strip()).replace("\n\n", "</p><p>")
-            telo.append(f'''<article><img src="img/{kod}-{n:03d}.webp" alt="{html.escape(x['nazvanie'])}" loading="lazy">
+            telo.append(f'''<article{' class="bezceny"' if not x["cena"] else ''}><img src="img/{kod}-{n:03d}.webp" alt="{html.escape(x['nazvanie'])}" loading="lazy">
 <div class="t">{'<span class="pop">Популярное</span>' if x.get('populyarnyy') else ''}<h4>{html.escape(x['nazvanie'])}</h4>
 <div class="c">{cena(x)}</div><p>{html.escape(x['kratkoe'])}</p>{f'<details><summary>Полное описание</summary><p>{dop}</p></details>' if dop else ''}</div></article>''')
         telo.append("</div></section>")
     shutil.copy(TUT / "prays-karty-balance.xlsx", vygruzka / "Прайс Balance – тексты для Яндекс Карт.xlsx")
     (stranica / "index.html").write_text(SHABLON.replace("%NAV%", "".join(nav)).replace("%TELO%", "\n".join(telo))
-                                         .replace("%VSEGO%", str(len(pr))))
+                                         .replace("%VSEGO%", str(len(pr))).replace("%BEZ%", str(sum(bez.values())))
+                                         .replace("%BEZKL%", ", ".join(f"{KLUBY[k][0]} – {v}" for k, v in bez.items() if v)))
     print(f"позиций: {len(pr)}, серых карточек: {seryh}, выгрузка: {vygruzka}")
 
 
 SHABLON = """<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>Balance – прайс для Яндекс Карт</title>
 <style>
-:root{--bg:#0b0b0b;--card:#171717;--tx:#f2f2f2;--mut:#9a9a9a;--ln:#2a2a2a;--ac:#c3e900}
+:root{--kr:#ff3f4a;--bg:#0b0b0b;--card:#171717;--tx:#f2f2f2;--mut:#9a9a9a;--ln:#2a2a2a;--ac:#c3e900}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 -apple-system,system-ui,"Segoe UI",sans-serif}
 header{max-width:1180px;margin:0 auto;padding:32px 16px 8px}header .logo{font-size:28px;font-weight:600}header .logo b{color:var(--ac)}
 h1{font-size:30px;line-height:1.2;margin:14px 0 8px}.lead{color:var(--mut);max-width:760px;margin:0}
@@ -77,7 +79,9 @@ h2{font-size:26px;margin:24px 0 2px}.adr{color:var(--mut);margin:0 0 6px}h3{font
 article{background:var(--card);border:1px solid var(--ln);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
 article img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;cursor:zoom-in}
 .t{padding:12px 14px 14px}h4{font-size:16px;line-height:1.3;margin:4px 0 6px}.c{font-weight:700;font-size:17px;margin-bottom:6px}
-.ed{font-weight:400;color:var(--mut);font-size:14px}.net{font-weight:400;color:var(--mut);font-size:15px}
+.ed{font-weight:400;color:var(--mut);font-size:14px}.net{display:inline-block;background:var(--kr);color:#fff;font-size:15px;font-weight:700;padding:4px 12px;border-radius:8px}
+article.bezceny{border:2px solid var(--kr)}.krasn{color:var(--kr)}nav a em{font-style:normal;color:#fff;background:var(--kr);font-size:12.5px;font-weight:600;padding:1px 7px;border-radius:999px;margin-left:4px}
+.nuzhno{max-width:760px;margin:16px 0 4px;padding:14px 16px;border:2px solid var(--kr);border-radius:14px;background:rgba(255,63,74,.1)}.nuzhno b{color:var(--kr)}.nuzhno p{margin:4px 0}
 .t p{margin:6px 0;font-size:14.5px;color:#cfcfcf}.pop{display:inline-block;background:var(--ac);color:#000;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px}
 details{margin-top:6px;font-size:14.5px}summary{cursor:pointer;color:var(--ac)}details p{color:#cfcfcf}
 #lb{position:fixed;inset:0;background:rgba(0,0,0,.9);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
@@ -85,7 +89,8 @@ details{margin-top:6px;font-size:14.5px}summary{cursor:pointer;color:var(--ac)}d
 @media(max-width:640px){h1{font-size:24px}.grid{grid-template-columns:1fr}}
 </style></head><body>
 <header><div class="logo">Balance<b>✦</b></div><h1>Товары и услуги для карточек клубов на Яндекс Картах</h1>
-<p class="lead">%VSEGO% позиций по трём клубам. Так они будут выглядеть в карточках клубов: картинка, название, цена и описание. Пожалуйста, проверьте названия, цены и описания. Где написано «Цена уточняется», пришлите, пожалуйста, цену. Серая картинка – фото появится позже.</p></header>
+<p class="lead">%VSEGO% позиций по трём клубам. Так они будут выглядеть в карточках клубов: картинка, название, цена и описание. Пожалуйста, проверьте названия, цены и описания. Серая картинка – фото появится позже.</p>
+<div class="nuzhno"><p><b>Нужны цены на %BEZ% позиций.</b> Без цены Яндекс не показывает позицию в карточке клуба.</p><p>Такие позиции обведены красным и подписаны «Пришлите нам цену». Пришлите, пожалуйста, цены по ним: %BEZKL%.</p></div></header>
 <nav><div>%NAV%</div></nav><main>%TELO%</main>
 <div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div>
 <script>document.querySelectorAll("article img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script>
