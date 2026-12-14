@@ -1,7 +1,7 @@
 """Витрина прайса Balance для согласования с заказчиком (11.12.2026) + выгрузка всех карточек.
 python3 vitrina.py <папка страницы> <папка выгрузки>
 Страница: как позиции будут выглядеть на Яндекс Картах – картинка, название, цена, описание; без нашей кухни.
-Выгрузка: <клуб>/<NNN> <название>.jpg (1000×1000) + таблица prays-karty-balance.xlsx.
+Выгрузка: <клуб>/<NNN> <название>.jpg (1000×1000) + таблица заказчику (tablica_klientu.py), она же – кнопкой на витрине.
 Картинка: kartinki/spisok.tsv; нет – серая карточка из kartinki/zaglushki (после догенерации запустить ещё раз)."""
 import html, json, re, shutil, sys
 from pathlib import Path
@@ -56,9 +56,11 @@ def main(stranica, vygruzka):
 <div class="t">{'<span class="pop">Популярное</span>' if x.get('populyarnyy') else ''}<h4>{html.escape(x['nazvanie'])}</h4>
 <div class="c">{cena(x)}</div><p>{html.escape(x['kratkoe'])}</p>{f'<details><summary>Полное описание</summary><p>{dop}</p></details>' if dop else ''}</div></article>''')
         telo.append("</div></section>")
-    shutil.copy(TUT / "prays-karty-balance.xlsx", vygruzka / "Прайс Balance – тексты для Яндекс Карт.xlsx")
+    from tablica_klientu import sobrat as tablica  # таблица заказчику: без нашей кухни, с колонками для правок
+    tablica(stranica / "balance-uslugi-i-ceny.xlsx"); shutil.copy(stranica / "balance-uslugi-i-ceny.xlsx", vygruzka / "Balance – услуги и цены для Яндекс Карт.xlsx")
+    (vygruzka / "Прайс Balance – тексты для Яндекс Карт.xlsx").unlink(missing_ok=True)  # внутренняя таблица заказчику не уходит
     (stranica / "index.html").write_text(SHABLON.replace("%NAV%", "".join(nav)).replace("%TELO%", "\n".join(telo))
-                                         .replace("%VSEGO%", str(len(pr))).replace("%BEZ%", str(sum(bez.values())))
+                                         .replace("%SERYE%", " Серая картинка – фото появится позже." if seryh else "").replace("%VSEGO%", str(len(pr))).replace("%BEZ%", str(sum(bez.values())))
                                          .replace("%BEZKL%", ", ".join(f"{KLUBY[k][0]} – {v}" for k, v in bez.items() if v)))
     print(f"позиций: {len(pr)}, серых карточек: {seryh}, выгрузка: {vygruzka}")
 
@@ -83,14 +85,18 @@ article img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;cursor:zo
 article.bezceny{border:2px solid var(--kr)}.krasn{color:var(--kr)}nav a em{font-style:normal;color:#fff;background:var(--kr);font-size:12.5px;font-weight:600;padding:1px 7px;border-radius:999px;margin-left:4px}
 .nuzhno{max-width:760px;margin:16px 0 4px;padding:14px 16px;border:2px solid var(--kr);border-radius:14px;background:rgba(255,63,74,.1)}.nuzhno b{color:var(--kr)}.nuzhno p{margin:4px 0}
 .t p{margin:6px 0;font-size:14.5px;color:#cfcfcf}.pop{display:inline-block;background:var(--ac);color:#000;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px}
+.tab{max-width:760px;margin:12px 0 4px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}.tab p{margin:0;color:var(--mut);flex:1 1 320px;font-size:15px}
+.knopka{display:inline-block;background:var(--ac);color:#000;font-weight:700;text-decoration:none;padding:12px 22px;border-radius:12px;white-space:nowrap}
 details{margin-top:6px;font-size:14.5px}summary{cursor:pointer;color:var(--ac)}details p{color:#cfcfcf}
 #lb{position:fixed;inset:0;background:rgba(0,0,0,.9);display:none;align-items:center;justify-content:center;z-index:99;padding:16px}
 #lb img{max-width:100%;max-height:92vh;border-radius:12px}#lb button{position:absolute;top:12px;right:16px;font-size:34px;background:none;border:0;color:#fff;cursor:pointer}
 @media(max-width:640px){h1{font-size:24px}.grid{grid-template-columns:1fr}}
 </style></head><body>
 <header><div class="logo">Balance<b>✦</b></div><h1>Товары и услуги для карточек клубов на Яндекс Картах</h1>
-<p class="lead">%VSEGO% позиций по трём клубам. Так они будут выглядеть в карточках клубов: картинка, название, цена и описание. Пожалуйста, проверьте названия, цены и описания. Серая картинка – фото появится позже.</p>
-<div class="nuzhno"><p><b>Нужны цены на %BEZ% позиций.</b> Без цены Яндекс не показывает позицию в карточке клуба.</p><p>Такие позиции обведены красным и подписаны «Пришлите нам цену». Пришлите, пожалуйста, цены по ним: %BEZKL%.</p></div></header>
+<p class="lead">%VSEGO% позиций по трём клубам. Так они будут выглядеть в карточках клубов: картинка, название, цена и описание. Пожалуйста, проверьте названия, цены и описания.%SERYE%</p>
+<div class="nuzhno"><p><b>Нужны цены на %BEZ% позиций.</b> Без цены Яндекс не показывает позицию в карточке клуба.</p><p>Такие позиции обведены красным и подписаны «Пришлите нам цену». Пришлите, пожалуйста, цены по ним: %BEZKL%.</p></div>
+<div class="tab"><a class="knopka" href="balance-uslugi-i-ceny.xlsx" download="Balance – услуги и цены для Яндекс Карт.xlsx">Скачать таблицу Excel</a>
+<p>Правки удобнее вносить в таблицу: по листу на клуб, впишите цены, поправьте названия и описания, уберите лишнее, а новые услуги добавьте на отдельный лист. Готовую таблицу пришлите нам.</p></div></header>
 <nav><div>%NAV%</div></nav><main>%TELO%</main>
 <div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div>
 <script>document.querySelectorAll("article img").forEach(i=>i.onclick=()=>{const l=document.getElementById("lb");l.querySelector("img").src=i.src;l.style.display="flex"})</script>
