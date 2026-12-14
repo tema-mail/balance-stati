@@ -81,6 +81,8 @@ def main(slugi):
         d = datetime.strptime(m["date"][:10], "%d.%m.%Y").strftime("%Y-%m-%d") + " " + CHAS[m["club"]]
         kartinki(slug, cdn)
         kluby.add(m["club"])
+        if f"\n{slug}\t" in "\n" + rasp:   # уже загружена целиком – Тильду повторно не дёргаем, только CSS в конце
+            continue
         if slug not in uids:
             otvet = json.loads(call("feeds_add_post", {"projectid": PROEKT, "feeduid": LENTA[m["club"]], "title": m["card"]}))
             uid = otvet.get("postuid") or otvet.get("uid") or (otvet.get("post") or {}).get("uid")

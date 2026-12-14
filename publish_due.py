@@ -49,6 +49,17 @@ def proverit_live(slug):
     return url
 
 
+def dozhdatsya_live(slug, popytok=9, pauza=20):
+    """Тильда отдаёт новую статью не сразу: ждём до трёх минут, чтобы отметка в Заводе встала в тот же проход (выкладка раз в день)."""
+    for n in range(popytok):
+        try:
+            return proverit_live(slug)
+        except RuntimeError:
+            if n == popytok - 1:
+                raise
+            time.sleep(pauza)
+
+
 def den_v_zavode(slug):
     """День выхода статьи в календаре Завода (правило Артёма 03.12: какой день в заводе – в такой и выкладываем).
     Без ZAVOD_DB (мак) – None, тогда день из tilda/raspisanie.tsv."""
@@ -117,7 +128,21 @@ def otmetit_v_zavode(slug, uid, url):
     zdb.sobytie(con, "vykladka", f"Tilda Feed: доехало: {url}", site_id=row["site_id"], chernovik=row["id"])
 
 
-def call(tool, arguments):
+def call(tool, arguments, popytok=8):
+    """Вызов Тильды; на «Rate limit exceeded» ждёт до названного Тильдой времени и повторяет (урок 14.12: пакет из 54 статей встал на 17-й)."""
+    for n in range(popytok):
+        try:
+            return _call(tool, arguments)
+        except RuntimeError as e:
+            o = e.args[0] if e.args and isinstance(e.args[0], dict) else {}
+            if o.get("code") != -32033 or n == popytok - 1:
+                raise
+            zhdat = min(max((o.get("data") or {}).get("retry_at", 0) - time.time(), 0) + 3, 600)
+            print(f"Тильда просит подождать {zhdat:.0f} с", flush=True)
+            time.sleep(zhdat)
+
+
+def _call(tool, arguments):
     """Через curl: у python.org-питона на маке нет корневых сертификатов. Ключ уходит в curl через stdin, не в аргументах."""
     body = json.dumps({"jsonrpc": "2.0", "id": 1, "method": "tools/call",
                        "params": {"name": tool, "arguments": arguments}}, ensure_ascii=False)
@@ -167,7 +192,7 @@ def main():
                 print(now, slug, "уже выложена в Заводе — повторно не выставляю", flush=True)
                 continue
             print(now, slug, call("feeds_update_post", args(slug, uid, date, "y")), flush=True)
-            url = proverit_live(slug)
+            url = dozhdatsya_live(slug)
             LOG.parent.mkdir(parents=True, exist_ok=True)
             with LOG.open("a") as f:
                 f.write(slug + "\n")
