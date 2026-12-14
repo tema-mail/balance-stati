@@ -1,0 +1,1156 @@
+{
+ "sayt": "balance",
+ "yandex": {
+  "status": "measured",
+  "host": "https:balance-fit.ru:443",
+  "stranicy": {
+   "/": {
+    "pokazy": 1,
+    "kliki": 1,
+    "ctr": 100.0,
+    "pos": 1.0,
+    "zapros": "балансе краснодар губернский"
+   },
+   "/abricosovo": {
+    "pokazy": 1,
+    "kliki": 1,
+    "ctr": 100.0,
+    "pos": 2.0,
+    "zapros": "баланс фитнес клуб краснодар"
+   },
+   "/admiral": {
+    "pokazy": 889,
+    "kliki": 91,
+    "ctr": 10.2,
+    "pos": 4.9,
+    "zapros": "баланс туапсе"
+   },
+   "/imperial/spa": {
+    "pokazy": 620,
+    "kliki": 15,
+    "ctr": 2.4,
+    "pos": 12.2,
+    "zapros": "салон красоты краснодар ул. имени героя георгия бочарникова"
+   },
+   "/imperial": {
+    "pokazy": 520,
+    "kliki": 21,
+    "ctr": 4.0,
+    "pos": 8.7,
+    "zapros": "фитнес"
+   },
+   "/imperial/schedule": {
+    "pokazy": 377,
+    "kliki": 13,
+    "ctr": 3.4,
+    "pos": 9.2,
+    "zapros": "фитнес"
+   },
+   "/imperial/cards": {
+    "pokazy": 332,
+    "kliki": 14,
+    "ctr": 4.2,
+    "pos": 9.0,
+    "zapros": "купить абонемент фитнес"
+   },
+   "/abricosovo/schedule": {
+    "pokazy": 205,
+    "kliki": 1,
+    "ctr": 0.5,
+    "pos": 7.4,
+    "zapros": "сайкл краснодар"
+   },
+   "/imperial/spa/price": {
+    "pokazy": 177,
+    "kliki": 7,
+    "ctr": 4.0,
+    "pos": 11.3,
+    "zapros": "курс антицеллюлитного массажа цена прайс услуг салона красоты"
+   },
+   "/borodinskaya/blog/mozhno-li-v-bassejn-pri-prostude-krasnodar": {
+    "pokazy": 114,
+    "kliki": 5,
+    "ctr": 4.4,
+    "pos": 6.8,
+    "zapros": "можно ли ходить в бассейн при простуде"
+   },
+   "/imperial/cafe": {
+    "pokazy": 100,
+    "kliki": 7,
+    "ctr": 7.0,
+    "pos": 8.7,
+    "zapros": "баланс кафе"
+   },
+   "/abricosovo/kids": {
+    "pokazy": 95,
+    "kliki": 2,
+    "ctr": 2.1,
+    "pos": 8.2,
+    "zapros": "фитнес для детей"
+   },
+   "/imperial/kids/services": {
+    "pokazy": 67,
+    "kliki": 5,
+    "ctr": 7.5,
+    "pos": 7.2,
+    "zapros": "баланс кидс"
+   },
+   "/borodinskaya/table": {
+    "pokazy": 66,
+    "kliki": 7,
+    "ctr": 10.6,
+    "pos": 4.9,
+    "zapros": "фитнес клуб график занятий"
+   },
+   "/abricosovo/contacts": {
+    "pokazy": 60,
+    "kliki": 1,
+    "ctr": 1.7,
+    "pos": 3.9,
+    "zapros": "баланс абрикосово"
+   },
+   "/pravila": {
+    "pokazy": 56,
+    "kliki": 2,
+    "ctr": 3.6,
+    "pos": 5.9,
+    "zapros": "баланс 01 клуб"
+   },
+   "/contacts": {
+    "pokazy": 54,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 3.5,
+    "zapros": "баланс фитнес клуб краснодар губернский телефон"
+   },
+   "/kids_abricosovo": {
+    "pokazy": 53,
+    "kliki": 2,
+    "ctr": 3.8,
+    "pos": 5.6,
+    "zapros": "фитнес для детей"
+   },
+   "/imperial/kids": {
+    "pokazy": 49,
+    "kliki": 1,
+    "ctr": 2.0,
+    "pos": 10.2,
+    "zapros": "фитнес для детей"
+   },
+   "/admiral/kids": {
+    "pokazy": 48,
+    "kliki": 2,
+    "ctr": 4.2,
+    "pos": 7.3,
+    "zapros": "плавание туапсе"
+   },
+   "/imperial/job": {
+    "pokazy": 47,
+    "kliki": 6,
+    "ctr": 12.8,
+    "pos": 6.6,
+    "zapros": "вакансии в спортивных клубах"
+   },
+   "/abricosovo/promotions": {
+    "pokazy": 46,
+    "kliki": 1,
+    "ctr": 2.2,
+    "pos": 6.8,
+    "zapros": "фитнес акции"
+   },
+   "/admiral/schedule": {
+    "pokazy": 39,
+    "kliki": 6,
+    "ctr": 15.4,
+    "pos": 4.6,
+    "zapros": "баланс туапсе"
+   },
+   "/imperial/services": {
+    "pokazy": 39,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 8.7,
+    "zapros": "фитнес клуб с бассейном империал фитнес"
+   },
+   "/imperial/promotions": {
+    "pokazy": 37,
+    "kliki": 1,
+    "ctr": 2.7,
+    "pos": 8.1,
+    "zapros": "фитнес акции"
+   },
+   "/sale_abricosovo": {
+    "pokazy": 37,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 7.9,
+    "zapros": "фитнес акции"
+   },
+   "/page456688609.html": {
+    "pokazy": 34,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 30.0,
+    "zapros": "баланс тренажерный зал"
+   },
+   "/borodinskaya/cards": {
+    "pokazy": 31,
+    "kliki": 9,
+    "ctr": 29.0,
+    "pos": 1.6,
+    "zapros": "баланс фитнес клуб краснодар губернский цена абонемента"
+   },
+   "/admiral/services": {
+    "pokazy": 30,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 8.3,
+    "zapros": "фитнес клуб гостевой визит"
+   },
+   "/abricosovo/spa": {
+    "pokazy": 26,
+    "kliki": 1,
+    "ctr": 3.8,
+    "pos": 3.9,
+    "zapros": "баланс абрикосово краснодар"
+   },
+   "/abricosovo/cards": {
+    "pokazy": 19,
+    "kliki": 1,
+    "ctr": 5.3,
+    "pos": 8.5,
+    "zapros": "баланс фитнес центр абрикосово купить абонемент в бассейн"
+   },
+   "/spa/price": {
+    "pokazy": 18,
+    "kliki": 1,
+    "ctr": 5.6,
+    "pos": 12.0,
+    "zapros": "спа салон туапсе"
+   },
+   "/admiral/cards": {
+    "pokazy": 17,
+    "kliki": 5,
+    "ctr": 29.4,
+    "pos": 2.8,
+    "zapros": "абонемент баланс туапсе цена"
+   },
+   "/job_admiral": {
+    "pokazy": 17,
+    "kliki": 1,
+    "ctr": 5.9,
+    "pos": 10.4,
+    "zapros": "администратор фитнес клуба"
+   },
+   "/borodinskaya/spa": {
+    "pokazy": 16,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 2.4,
+    "zapros": "balance спа"
+   },
+   "/imperial/rekvizity": {
+    "pokazy": 16,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 7.3,
+    "zapros": "инн баланс краснодар"
+   },
+   "/lk_abricosovo": {
+    "pokazy": 15,
+    "kliki": 1,
+    "ctr": 6.7,
+    "pos": 7.6,
+    "zapros": "balance личный кабинет"
+   },
+   "/job": {
+    "pokazy": 13,
+    "kliki": 3,
+    "ctr": 23.1,
+    "pos": 9.5,
+    "zapros": "услуги фитнес тренера цена"
+   },
+   "/blog/bassejn-krasnodar": {
+    "pokazy": 12,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 5.6,
+    "zapros": "balance бассейн официальный сайт"
+   },
+   "/admiral/promotions": {
+    "pokazy": 10,
+    "kliki": 4,
+    "ctr": 40.0,
+    "pos": 2.2,
+    "zapros": "баланс туапсе акции"
+   },
+   "/spa": {
+    "pokazy": 10,
+    "kliki": 11,
+    "ctr": 110.0,
+    "pos": 1.1,
+    "zapros": "balance spa краснодар"
+   },
+   "/rekvizit": {
+    "pokazy": 9,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 10.1,
+    "zapros": "инн баланс краснодар"
+   },
+   "/abricosovo/menu": {
+    "pokazy": 8,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 6.2,
+    "zapros": "balance меню боул"
+   },
+   "/blog/krossfit-krasnodar": {
+    "pokazy": 8,
+    "kliki": 1,
+    "ctr": 12.5,
+    "pos": 8.5,
+    "zapros": "crossfit групповые краснодар"
+   },
+   "/qr": {
+    "pokazy": 8,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 10.0,
+    "zapros": "как заморозить абонемент в физкульт"
+   },
+   "/blog/fitnes-krasnodar": {
+    "pokazy": 7,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 5.0,
+    "zapros": "какая площадь фитнес-клуб balance в губернском краснодар"
+   },
+   "/blog/hamam-krasnodar": {
+    "pokazy": 7,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 13.6,
+    "zapros": "баланс абрикосово краснодар сауна"
+   },
+   "/admiral/kids/services": {
+    "pokazy": 6,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 6.3,
+    "zapros": "баланс фэмили занятия для детей"
+   },
+   "/cards": {
+    "pokazy": 6,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 6.3,
+    "zapros": "купить клубную карту balance пашковский"
+   },
+   "/services": {
+    "pokazy": 6,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 6.3,
+    "zapros": "spa balance"
+   },
+   "/cards_abricosovo": {
+    "pokazy": 5,
+    "kliki": 1,
+    "ctr": 20.0,
+    "pos": 10.8,
+    "zapros": "баланс абрикосово краснодар стоимость абонементов"
+   },
+   "/contacts_admiral": {
+    "pokazy": 5,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 3.0,
+    "zapros": "+7 (861) 205-18-18"
+   },
+   "/table": {
+    "pokazy": 5,
+    "kliki": 2,
+    "ctr": 40.0,
+    "pos": 3.4,
+    "zapros": "баланс фитнес клуб краснодар"
+   },
+   "/abricosovo/rekvizity": {
+    "pokazy": 4,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 4.8,
+    "zapros": "1182375028967"
+   },
+   "/abricosovo/services": {
+    "pokazy": 4,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 4.9,
+    "zapros": "абрикос фитнес центр"
+   },
+   "/table_abricosovo": {
+    "pokazy": 4,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 4.5,
+    "zapros": "атлантика клуб краснодар расписание групповых занятий"
+   },
+   "/admiral/news": {
+    "pokazy": 3,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 2.3,
+    "zapros": "balance ул. портовиков, 39/5, туапсе новости"
+   },
+   "/blog/gruppovye-trenirovki-krasnodar": {
+    "pokazy": 3,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 4.3,
+    "zapros": "v balance может ли мужчина пойти на групповую тренировку?"
+   },
+   "/cafe": {
+    "pokazy": 3,
+    "kliki": 3,
+    "ctr": 100.0,
+    "pos": 1.3,
+    "zapros": "баланс кафе меню"
+   },
+   "/rekvizit_abricosovo": {
+    "pokazy": 3,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 7.3,
+    "zapros": "баланс губернский краснодар фитнес клуб абрикосоао"
+   },
+   "/admiral/account": {
+    "pokazy": 2,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 17.0,
+    "zapros": "адмирал личный кабинет"
+   },
+   "/admiral/contacts": {
+    "pokazy": 2,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 3.0,
+    "zapros": "туапсе баланс адмирал телефон"
+   },
+   "/cards_admiral": {
+    "pokazy": 2,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 2.0,
+    "zapros": "баланс туапсе купить абонемент"
+   },
+   "/imperial/contacts": {
+    "pokazy": 2,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 1.5,
+    "zapros": "+7 (861) 207-27-17"
+   },
+   "/imperial/news": {
+    "pokazy": 2,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 7.0,
+    "zapros": "balance ул. имени героя георгия бочарникова, 4, стр. б новости"
+   },
+   "/loylity_page": {
+    "pokazy": 2,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 5.0,
+    "zapros": "balance карта лояльности нальчик"
+   },
+   "/abricosovo/spa/price": {
+    "pokazy": 1,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 3.0,
+    "zapros": "спа комплекс фитнес клуб баланса абрикосово"
+   },
+   "/blog/spa-krasnodar": {
+    "pokazy": 1,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 13.0,
+    "zapros": "массаж в фитнес клубе"
+   },
+   "/borodinskaya": {
+    "pokazy": 1,
+    "kliki": 1,
+    "ctr": 100.0,
+    "pos": 1.0,
+    "zapros": "спортзал марата 26 мурманск"
+   },
+   "/cafe_abricosovo": {
+    "pokazy": 1,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 3.0,
+    "zapros": "баланс кафе меню"
+   },
+   "/imperial/account": {
+    "pokazy": 1,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 10.0,
+    "zapros": "balancefit software"
+   },
+   "/lk_admiral": {
+    "pokazy": 1,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 9.0,
+    "zapros": "адмирал личный кабинет"
+   },
+   "/page293612409.html": {
+    "pokazy": 1,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 9.0,
+    "zapros": "велнес клуб баланс"
+   },
+   "/pravila_bezopasnosty": {
+    "pokazy": 1,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 4.0,
+    "zapros": "баланс фит пришло смс что это значит"
+   },
+   "/services_admiral": {
+    "pokazy": 1,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 10.0,
+    "zapros": "спортивный тренажёр адмирал"
+   },
+   "/spa/price_abricosovo": {
+    "pokazy": 1,
+    "kliki": 0,
+    "ctr": 0.0,
+    "pos": 3.0,
+    "zapros": "баланс спа абрикосово"
+   }
+  },
+  "vypali": [
+   {
+    "put": "/trainers",
+    "data": "2026-11-22",
+    "sobytie": "REMOVED_FROM_SEARCH",
+    "prichina": "HTTP_ERROR"
+   },
+   {
+    "put": "/trainers_abricosovo",
+    "data": "2026-11-22",
+    "sobytie": "REMOVED_FROM_SEARCH",
+    "prichina": "HTTP_ERROR"
+   },
+   {
+    "put": "/trainers_admiral",
+    "data": "2026-11-22",
+    "sobytie": "REMOVED_FROM_SEARCH",
+    "prichina": "HTTP_ERROR"
+   }
+  ],
+  "svodka": {
+   "sqi": 170,
+   "excluded_pages_count": 8948,
+   "searchable_pages_count": 68,
+   "site_problems": {
+    "RECOMMENDATION": 1
+   }
+  },
+  "period": [
+   "2026-11-28",
+   "2026-12-11"
+  ],
+  "svezhest_dney": 3
+ },
+ "google": {
+  "status": "unavailable",
+  "prichina": "Search Console 403: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"User does not have sufficient permission for site 'https://balance-fit.ru/'. See also: https://support"
+ },
+ "metrika": {
+  "status": "measured",
+  "period": [
+   "2026-11-16",
+   "2026-12-13"
+  ],
+  "stranicy": {
+   "/": {
+    "vizity": 904,
+    "celi": 189,
+    "otkazy": 9.5
+   },
+   "/admiral": {
+    "vizity": 451,
+    "celi": 49,
+    "otkazy": 8.0
+   },
+   "/abricosovo": {
+    "vizity": 319,
+    "celi": 56,
+    "otkazy": 5.3
+   },
+   "/imperial": {
+    "vizity": 187,
+    "celi": 38,
+    "otkazy": 7.0
+   },
+   "/imperial/cards": {
+    "vizity": 86,
+    "celi": 25,
+    "otkazy": 10.5
+   },
+   "/imperial/spa": {
+    "vizity": 74,
+    "celi": 2,
+    "otkazy": 32.4
+   },
+   "/imperial/schedule": {
+    "vizity": 49,
+    "celi": 0,
+    "otkazy": 10.2
+   },
+   "/imperial/cafe": {
+    "vizity": 42,
+    "celi": 0,
+    "otkazy": 19.0
+   },
+   "/imperial/job": {
+    "vizity": 29,
+    "celi": 13,
+    "otkazy": 3.4
+   },
+   "/imperial/contacts": {
+    "vizity": 21,
+    "celi": 1,
+    "otkazy": 42.9
+   },
+   "/abricosovo/schedule": {
+    "vizity": 17,
+    "celi": 0,
+    "otkazy": 11.8
+   },
+   "/imperial/kids": {
+    "vizity": 14,
+    "celi": 0,
+    "otkazy": 28.6
+   },
+   "/admiral/contacts": {
+    "vizity": 13,
+    "celi": 0,
+    "otkazy": 7.7
+   },
+   "/admiral/schedule": {
+    "vizity": 12,
+    "celi": 0,
+    "otkazy": 16.7
+   },
+   "/imperial/news": {
+    "vizity": 12,
+    "celi": 0,
+    "otkazy": 8.3
+   },
+   "/imperial/spa/price": {
+    "vizity": 12,
+    "celi": 0,
+    "otkazy": 8.3
+   },
+   "/admiral/cards": {
+    "vizity": 11,
+    "celi": 1,
+    "otkazy": 9.1
+   },
+   "/borodinskaya/blog/mozhno-li-v-bassejn-pri-prostude-krasnodar": {
+    "vizity": 11,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/imperial/kids/services": {
+    "vizity": 11,
+    "celi": 0,
+    "otkazy": 9.1
+   },
+   "/abricosovo/blog/myshtsy-kora-uprazhneniya-krasnodar": {
+    "vizity": 10,
+    "celi": 0,
+    "otkazy": 10.0
+   },
+   "/admiral/kids": {
+    "vizity": 8,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/imperial/promotions": {
+    "vizity": 8,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/admiral/promotions": {
+    "vizity": 7,
+    "celi": 0,
+    "otkazy": 14.3
+   },
+   "/admiral/blog/bassejn-tuapse": {
+    "vizity": 6,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/abricosovo/services": {
+    "vizity": 5,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/admiral/blog/shkola-plavaniya-tuapse": {
+    "vizity": 5,
+    "celi": 0,
+    "otkazy": 20.0
+   },
+   "/admiral/jobs": {
+    "vizity": 5,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/abricosovo/blog/inbody-krasnodar": {
+    "vizity": 4,
+    "celi": 0,
+    "otkazy": 25.0
+   },
+   "/abricosovo/promotions": {
+    "vizity": 4,
+    "celi": 1,
+    "otkazy": 0.0
+   },
+   "/abricosovo/spa": {
+    "vizity": 4,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/imperial/pravila": {
+    "vizity": 4,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/abricosovo/blog/personalnyj-trener-krasnodar": {
+    "vizity": 3,
+    "celi": 0,
+    "otkazy": 33.3
+   },
+   "/abricosovo/contacts": {
+    "vizity": 3,
+    "celi": 0,
+    "otkazy": 33.3
+   },
+   "/day": {
+    "vizity": 3,
+    "celi": 0,
+    "otkazy": 33.3
+   },
+   "/imperial/services": {
+    "vizity": 3,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/abricosovo/account": {
+    "vizity": 2,
+    "celi": 1,
+    "otkazy": 0.0
+   },
+   "/abricosovo/blog/fitnes-dlya-nachinayushchih-krasnodar": {
+    "vizity": 2,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/abricosovo/blog/fitnes-sekcii-dlya-detej-krasnodar": {
+    "vizity": 2,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/abricosovo/cards": {
+    "vizity": 2,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/abricosovo/kids": {
+    "vizity": 2,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/abricosovo/rekvizity": {
+    "vizity": 2,
+    "celi": 0,
+    "otkazy": 100.0
+   },
+   "/admiral/blog/edinoborstva-tuapse": {
+    "vizity": 2,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/admiral/blog/pilates-tuapse": {
+    "vizity": 2,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/admiral/blog/uprazhneniya-dlya-shei-tuapse": {
+    "vizity": 2,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/trainers_abricosovo": {
+    "vizity": 2,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/abricosovo/blog/grudnichkovoe-plavanie-krasnodar": {
+    "vizity": 1,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/abricosovo/blog/obuchenie-plavaniyu-vzroslyh-krasnodar": {
+    "vizity": 1,
+    "celi": 0,
+    "otkazy": 100.0
+   },
+   "/abricosovo/blog/sportivnyj-massazh-krasnodar": {
+    "vizity": 1,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/abricosovo/blog/step-aerobika-krasnodar": {
+    "vizity": 1,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/abricosovo/blog/stretcing-krasnodar": {
+    "vizity": 1,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/abricosovo/jobs": {
+    "vizity": 1,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/abricosovo/spa/price": {
+    "vizity": 1,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/admiral/blog/giperekstenziya-tuapse": {
+    "vizity": 1,
+    "celi": 0,
+    "otkazy": 100.0
+   },
+   "/admiral/blog/kak-nauchitsya-podtyagivatsya-tuapse": {
+    "vizity": 1,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/admiral/blog/krugovaya-trenirovka-tuapse": {
+    "vizity": 1,
+    "celi": 0,
+    "otkazy": 100.0
+   },
+   "/admiral/blog/sajkl-tuapse": {
+    "vizity": 1,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/admiral/blog/tancy-tuapse": {
+    "vizity": 1,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/admiral/kids/services": {
+    "vizity": 1,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/borodinskaya/blog/fitnes-klub-s-bassejnom-krasnodar": {
+    "vizity": 1,
+    "celi": 0,
+    "otkazy": 100.0
+   },
+   "/borodinskaya/blog/kak-nachat-hodit-v-trenazhernyj-zal-krasnodar": {
+    "vizity": 1,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/borodinskaya/blog/mini-sad-krasnodar": {
+    "vizity": 1,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/borodinskaya/blog/pedikyur-krasnodar": {
+    "vizity": 1,
+    "celi": 0,
+    "otkazy": 100.0
+   },
+   "/borodinskaya/blog/plavanie-dla-detej-krasnodar": {
+    "vizity": 1,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/borodinskaya/blog/rasslablyayushchij-massazh-krasnodar": {
+    "vizity": 1,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/borodinskaya/blog/solyarij-krasnodar": {
+    "vizity": 1,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/borodinskaya/blog/spa-programmy-krasnodar": {
+    "vizity": 1,
+    "celi": 0,
+    "otkazy": 100.0
+   },
+   "/borodinskaya/blog/trener-po-plavaniyu-krasnodar": {
+    "vizity": 1,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/main": {
+    "vizity": 1,
+    "celi": 0,
+    "otkazy": 0.0
+   },
+   "/oferta_case_adm": {
+    "vizity": 1,
+    "celi": 0,
+    "otkazy": 0.0
+   }
+  },
+  "celi": [
+   153512305,
+   504462922,
+   680610326
+  ]
+ },
+ "signaly": [
+  {
+   "put": "/trainers",
+   "signal": "Выпала из Яндекса",
+   "cifry": "2026-11-22, причина HTTP_ERROR",
+   "deystvie": "Причина: техника → чинить; дубль → склеить; малоценная → дописать под запросы или закрыть",
+   "ves": 0
+  },
+  {
+   "put": "/trainers_abricosovo",
+   "signal": "Выпала из Яндекса",
+   "cifry": "2026-11-22, причина HTTP_ERROR",
+   "deystvie": "Причина: техника → чинить; дубль → склеить; малоценная → дописать под запросы или закрыть",
+   "ves": 0
+  },
+  {
+   "put": "/trainers_admiral",
+   "signal": "Выпала из Яндекса",
+   "cifry": "2026-11-22, причина HTTP_ERROR",
+   "deystvie": "Причина: техника → чинить; дубль → склеить; малоценная → дописать под запросы или закрыть",
+   "ves": 0
+  },
+  {
+   "put": "/admiral",
+   "signal": "Близко к топу (Яндекс)",
+   "cifry": "поз. 4.9, показов 889",
+   "deystvie": "Дописать раздел или FAQ под запросы, по которым уже показывают; перелинковать с сильных",
+   "ves": 889
+  },
+  {
+   "put": "/imperial/spa",
+   "signal": "Близко к топу (Яндекс)",
+   "cifry": "поз. 12.2, показов 620",
+   "deystvie": "Дописать раздел или FAQ под запросы, по которым уже показывают; перелинковать с сильных",
+   "ves": 620
+  },
+  {
+   "put": "/imperial",
+   "signal": "Близко к топу (Яндекс)",
+   "cifry": "поз. 8.7, показов 520",
+   "deystvie": "Дописать раздел или FAQ под запросы, по которым уже показывают; перелинковать с сильных",
+   "ves": 520
+  },
+  {
+   "put": "/imperial/schedule",
+   "signal": "Близко к топу (Яндекс)",
+   "cifry": "поз. 9.2, показов 377",
+   "deystvie": "Дописать раздел или FAQ под запросы, по которым уже показывают; перелинковать с сильных",
+   "ves": 377
+  },
+  {
+   "put": "/imperial/cards",
+   "signal": "Близко к топу (Яндекс)",
+   "cifry": "поз. 9.0, показов 332",
+   "deystvie": "Дописать раздел или FAQ под запросы, по которым уже показывают; перелинковать с сильных",
+   "ves": 332
+  },
+  {
+   "put": "/abricosovo/schedule",
+   "signal": "Близко к топу (Яндекс)",
+   "cifry": "поз. 7.4, показов 205",
+   "deystvie": "Дописать раздел или FAQ под запросы, по которым уже показывают; перелинковать с сильных",
+   "ves": 205
+  },
+  {
+   "put": "/abricosovo/schedule",
+   "signal": "Мало кликов (Яндекс)",
+   "cifry": "CTR 0.5 % при медиане 3.9 % на поз. 4–10",
+   "deystvie": "Переписать title и description",
+   "ves": 205
+  },
+  {
+   "put": "/imperial/spa/price",
+   "signal": "Близко к топу (Яндекс)",
+   "cifry": "поз. 11.3, показов 177",
+   "deystvie": "Дописать раздел или FAQ под запросы, по которым уже показывают; перелинковать с сильных",
+   "ves": 177
+  },
+  {
+   "put": "/borodinskaya/blog/mozhno-li-v-bassejn-pri-prostude-krasnodar",
+   "signal": "Близко к топу (Яндекс)",
+   "cifry": "поз. 6.8, показов 114",
+   "deystvie": "Дописать раздел или FAQ под запросы, по которым уже показывают; перелинковать с сильных",
+   "ves": 114
+  },
+  {
+   "put": "/imperial/cafe",
+   "signal": "Близко к топу (Яндекс)",
+   "cifry": "поз. 8.7, показов 100",
+   "deystvie": "Дописать раздел или FAQ под запросы, по которым уже показывают; перелинковать с сильных",
+   "ves": 100
+  },
+  {
+   "put": "/abricosovo/kids",
+   "signal": "Близко к топу (Яндекс)",
+   "cifry": "поз. 8.2, показов 95",
+   "deystvie": "Дописать раздел или FAQ под запросы, по которым уже показывают; перелинковать с сильных",
+   "ves": 95
+  },
+  {
+   "put": "/imperial/kids/services",
+   "signal": "Близко к топу (Яндекс)",
+   "cifry": "поз. 7.2, показов 67",
+   "deystvie": "Дописать раздел или FAQ под запросы, по которым уже показывают; перелинковать с сильных",
+   "ves": 67
+  },
+  {
+   "put": "/borodinskaya/table",
+   "signal": "Близко к топу (Яндекс)",
+   "cifry": "поз. 4.9, показов 66",
+   "deystvie": "Дописать раздел или FAQ под запросы, по которым уже показывают; перелинковать с сильных",
+   "ves": 66
+  },
+  {
+   "put": "/abricosovo/contacts",
+   "signal": "Мало кликов (Яндекс)",
+   "cifry": "CTR 1.7 % при медиане 3.9 % на поз. 4–10",
+   "deystvie": "Переписать title и description",
+   "ves": 60
+  },
+  {
+   "put": "/pravila",
+   "signal": "Близко к топу (Яндекс)",
+   "cifry": "поз. 5.9, показов 56",
+   "deystvie": "Дописать раздел или FAQ под запросы, по которым уже показывают; перелинковать с сильных",
+   "ves": 56
+  },
+  {
+   "put": "/contacts",
+   "signal": "Мало кликов (Яндекс)",
+   "cifry": "CTR 0.0 % при медиане 3.9 % на поз. 4–10",
+   "deystvie": "Переписать title и description",
+   "ves": 54
+  },
+  {
+   "put": "/kids_abricosovo",
+   "signal": "Близко к топу (Яндекс)",
+   "cifry": "поз. 5.6, показов 53",
+   "deystvie": "Дописать раздел или FAQ под запросы, по которым уже показывают; перелинковать с сильных",
+   "ves": 53
+  },
+  {
+   "put": "/imperial/kids",
+   "signal": "Близко к топу (Яндекс)",
+   "cifry": "поз. 10.2, показов 49",
+   "deystvie": "Дописать раздел или FAQ под запросы, по которым уже показывают; перелинковать с сильных",
+   "ves": 49
+  },
+  {
+   "put": "/admiral/kids",
+   "signal": "Близко к топу (Яндекс)",
+   "cifry": "поз. 7.3, показов 48",
+   "deystvie": "Дописать раздел или FAQ под запросы, по которым уже показывают; перелинковать с сильных",
+   "ves": 48
+  },
+  {
+   "put": "/imperial/job",
+   "signal": "Близко к топу (Яндекс)",
+   "cifry": "поз. 6.6, показов 47",
+   "deystvie": "Дописать раздел или FAQ под запросы, по которым уже показывают; перелинковать с сильных",
+   "ves": 47
+  },
+  {
+   "put": "/abricosovo/promotions",
+   "signal": "Близко к топу (Яндекс)",
+   "cifry": "поз. 6.8, показов 46",
+   "deystvie": "Дописать раздел или FAQ под запросы, по которым уже показывают; перелинковать с сильных",
+   "ves": 46
+  },
+  {
+   "put": "/admiral/schedule",
+   "signal": "Близко к топу (Яндекс)",
+   "cifry": "поз. 4.6, показов 39",
+   "deystvie": "Дописать раздел или FAQ под запросы, по которым уже показывают; перелинковать с сильных",
+   "ves": 39
+  },
+  {
+   "put": "/imperial/services",
+   "signal": "Близко к топу (Яндекс)",
+   "cifry": "поз. 8.7, показов 39",
+   "deystvie": "Дописать раздел или FAQ под запросы, по которым уже показывают; перелинковать с сильных",
+   "ves": 39
+  },
+  {
+   "put": "/imperial/promotions",
+   "signal": "Близко к топу (Яндекс)",
+   "cifry": "поз. 8.1, показов 37",
+   "deystvie": "Дописать раздел или FAQ под запросы, по которым уже показывают; перелинковать с сильных",
+   "ves": 37
+  },
+  {
+   "put": "/sale_abricosovo",
+   "signal": "Близко к топу (Яндекс)",
+   "cifry": "поз. 7.9, показов 37",
+   "deystvie": "Дописать раздел или FAQ под запросы, по которым уже показывают; перелинковать с сильных",
+   "ves": 37
+  },
+  {
+   "put": "/admiral/services",
+   "signal": "Близко к топу (Яндекс)",
+   "cifry": "поз. 8.3, показов 30",
+   "deystvie": "Дописать раздел или FAQ под запросы, по которым уже показывают; перелинковать с сильных",
+   "ves": 30
+  },
+  {
+   "put": "/imperial/schedule",
+   "signal": "Трафик без заявок",
+   "cifry": "49 визитов из поиска, целей 0",
+   "deystvie": "Блок призыва, ссылка на денежную страницу, проверить форму",
+   "ves": 49
+  },
+  {
+   "put": "/imperial/cafe",
+   "signal": "Трафик без заявок",
+   "cifry": "42 визитов из поиска, целей 0",
+   "deystvie": "Блок призыва, ссылка на денежную страницу, проверить форму",
+   "ves": 42
+  }
+ ]
+}
