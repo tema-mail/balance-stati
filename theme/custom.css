@@ -669,3 +669,5 @@ body:has(.bal-page) .t-cms__page__molecule.t-cms__page__molecule_media,
   display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;
   overflow:hidden;min-height:calc(3 * 1.35em)}
 #allrecords .t-cms__card{align-content:start}
+/* ── призывы к заявке в статьях, 14.12.2026 ── */
+.bal-page .lead-box{margin:36px 0;padding:28px 32px;border-radius:var(--r-md,20px);background:#15170f;border:1px solid rgba(196,232,5,.45)}.bal-page .lead-box__t{font-size:24px;line-height:1.25;color:#fff;margin:0 0 10px}.bal-page .lead-box p{margin:0 0 18px;color:rgba(255,255,255,.85)}.bal-page .lead-box__btns{display:flex;flex-wrap:wrap;gap:12px}.bal-page .lead-box .btn--action{background:#ff3f49;color:#fff;font-weight:600}.bal-page .lead-box .btn--ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35)}.bal-page .lead-box--final{background:#1b1f0c;border-color:#c4e805}.bal-page .lead-box--final h2{margin-top:0}.bal-page .side__tel{display:block;margin-top:12px;color:#fff;text-align:center;text-decoration:none;font-weight:600}@media (max-width:640px){.bal-page .lead-box{padding:22px 18px}.bal-page .lead-box__btns .btn{width:100%}}

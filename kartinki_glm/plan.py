@@ -199,3 +199,7 @@ def shablon(scena: str, nomer: int) -> str:
 # серия «Ответы на вопросы», 96–126 (08.12.2026)
 from plan_otvety import PLAN_OTVETY  # noqa: E402
 PLAN.update(PLAN_OTVETY)
+
+# январь 2027, статьи 127+ (14.12.2026): сцены – из шапок статей
+from plan_yanvar import PLAN_YANVAR  # noqa: E402
+PLAN.update(PLAN_YANVAR)

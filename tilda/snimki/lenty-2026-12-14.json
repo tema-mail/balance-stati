@@ -1,0 +1,26 @@
+{
+ "snyato": "2026-12-14",
+ "zachem": "снимок настроек лент блога до подключения подвала с формами (откат: postsfooterpageid=0, postscustomhtml='')",
+ "573779099091": {
+  "title": "Блог Абрикосово",
+  "postsheaderpageid": 0,
+  "postsfooterpageid": 0,
+  "postscustomhtml": "",
+  "pageid": 270035609
+ },
+ "954359792021": {
+  "title": "Блог Адмирал",
+  "postsheaderpageid": 0,
+  "postsfooterpageid": 0,
+  "postscustomhtml": "",
+  "pageid": 270009509
+ },
+ "961482311971": {
+  "title": "Блог Бородинская",
+  "postsheaderpageid": 0,
+  "postsfooterpageid": 0,
+  "postscustomhtml": "",
+  "pageid": 270029609
+ },
+ "sdelano": "14.12: всем трём лентам postsfooterpageid=24944877 (подвал сайта с формами), postscustomhtml – стиль, скрывающий видимые блоки подвала (396,1370,3,450); после правки нужен feeds_update_feed_footer"
+}

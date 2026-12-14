@@ -17,6 +17,7 @@ LENTA = {"abricosovo": "573779099091", "imperial": "961482311971", "admiral": "9
 CHAS = {"abricosovo": "14:40", "imperial": "16:40", "admiral": "19:40"}
 BLOG = {"abricosovo": 270035609, "imperial": 270029609, "admiral": 270009509}   # страницы блогов клубов
 CDN_F, UIDS_F, RASP_F = ROOT / "tilda/cdn.json", ROOT / "tilda/uids.tsv", ROOT / "tilda/raspisanie.tsv"
+CTA_CSS = '.bal-page .lead-box{margin:36px 0;padding:28px 32px;border-radius:var(--r-md,20px);background:#15170f;border:1px solid rgba(196,232,5,.45)}.bal-page .lead-box__t{font-size:24px;line-height:1.25;color:#fff;margin:0 0 10px}.bal-page .lead-box p{margin:0 0 18px;color:rgba(255,255,255,.85)}.bal-page .lead-box__btns{display:flex;flex-wrap:wrap;gap:12px}.bal-page .lead-box .btn--action{background:#ff3f49;color:#fff;font-weight:600}.bal-page .lead-box .btn--ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35)}.bal-page .lead-box--final{background:#1b1f0c;border-color:#c4e805}.bal-page .lead-box--final h2{margin-top:0}.bal-page .side__tel{display:block;margin-top:12px;color:#fff;text-align:center;text-decoration:none;font-weight:600}@media (max-width:640px){.bal-page .lead-box{padding:22px 18px}.bal-page .lead-box__btns .btn{width:100%}}'   # призывы к заявке, 14.12.2026
 ART_IMG_CSS = ".bal-page .art-img{width:100%;height:100%;object-fit:cover;display:block}"
 ARTICLE_RULE_CSS = (
     ".bal-page .facts,.bal-page .hero__actions{display:none!important}"
@@ -53,7 +54,7 @@ def css(slugi, cdn):
     except (ValueError, AttributeError):
         pass
     stroki = []
-    for rule in (ART_IMG_CSS, ARTICLE_RULE_CSS):
+    for rule in (ART_IMG_CSS, ARTICLE_RULE_CSS, CTA_CSS):
         if rule not in staryy:
             stroki.append(rule)
     for slug in slugi:
