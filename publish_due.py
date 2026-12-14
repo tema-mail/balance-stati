@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Открывает на Тильде статьи, чей час настал (tilda/raspisanie.tsv). Будущую дату Тильда показывает сразу,
-поэтому статьи лежат черновиками, а этот скрипт раз в час (launchd ru.deford.balance-stati) публикует их в срок.
+поэтому статьи лежат черновиками, а этот скрипт раз в день (claude-vps, zavod-balance-tilda.timer, 09:45 МСК) открывает те, чей день настал.
 Вышедшие пишет в tilda/opublikovano.log. Ключ – ~/.config/tilda/mcp_token_balance.
   python3 publish_due.py          – опубликовать то, чей срок прошёл
   python3 publish_due.py --dry    – только показать
@@ -155,7 +155,7 @@ def main():
             date = den + date[10:]
         if mode == "--drafts":
             print(date, slug, "черновик", call("feeds_update_post", args(slug, uid, date)))
-        elif date <= now:
+        elif date[:10] <= now[:10]:   # выкладка раз в день (Артём 14.12): открываем всё, чей ДЕНЬ настал, час не ждём
             if mode == "--dry":
                 print("пора:", date, slug)
                 continue

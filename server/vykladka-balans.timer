@@ -1,8 +1,8 @@
 [Unit]
-Description=Автовыкладка Баланса 10, 13, 17, 21 по Москве
+Description=Автовыкладка Баланса раз в день, 10:00 по Москве (Артём 14.12: чаще не надо)
 
 [Timer]
-OnCalendar=*-*-* 10,13,17,21:00:00 Europe/Moscow
+OnCalendar=*-*-* 10:00:00 Europe/Moscow
 Persistent=true
 
 [Install]

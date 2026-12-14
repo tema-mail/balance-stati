@@ -61,3 +61,24 @@ def test_bez_zavoda_den_iz_raspisaniya(tmp_path, monkeypatch):
     p = zagruzit(tmp_path, monkeypatch)
     monkeypatch.delenv("ZAVOD_DB", raising=False)
     assert p.den_v_zavode("lyubaya") is None
+
+
+def test_den_nastal_chas_ne_zhdem(tmp_path, monkeypatch):
+    """Артём 14.12: выкладка раз в день – открываем всё, чей день настал, даже если час из расписания ещё впереди."""
+    p = zagruzit(tmp_path, monkeypatch)
+    (tmp_path / "tilda").mkdir()
+    segodnya = p.datetime.now(p.TZ).strftime("%Y-%m-%d")
+    (tmp_path / "tilda/raspisanie.tsv").write_text(f"segodnya\tuid-1\t{segodnya} 23:59\nzavtra\tuid-2\t2999-01-01 00:01\n")
+    p.ROOT = tmp_path
+    p.LOG = tmp_path / "tilda/opublikovano.log"
+    monkeypatch.setattr(p, "uids", lambda: {"segodnya": "uid-1", "zavtra": "uid-2"})
+    monkeypatch.setattr(p, "den_v_zavode", lambda slug: None)
+    monkeypatch.setattr(p, "uzhe_vylozhena_v_zavode", lambda slug, uid: False)
+    monkeypatch.setattr(p, "proverit_live", lambda slug: f"https://balance-fit.ru/blog/{slug}")
+    monkeypatch.setattr(p, "otmetit_v_zavode", lambda *a: None)
+    vyzovy = []
+    monkeypatch.setattr(p, "call", lambda tool, a: vyzovy.append(a) or "OK")
+    monkeypatch.setattr(p, "args", lambda slug, uid, date, pub="": {"slug": slug, "pub": pub})
+    monkeypatch.setattr(sys, "argv", ["publish_due.py"])
+    p.main()
+    assert vyzovy == [{"slug": "segodnya", "pub": "y"}]

@@ -28,7 +28,7 @@ import threading
 import time
 import urllib.parse
 import urllib.request
-from datetime import datetime
+from datetime import datetime, timedelta
 from html import escape
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -354,7 +354,7 @@ def yandex(zv: Zavod, br: Brauzer | None, den: str) -> list[str]:
             avariya(f"Яндекс, пост {p['id']} ({p['data']}): {r}")
             break
         kod, otvet = zv.post(f"/v1/yandex-karty/publikaciya/{p['id']}/vylozheno",
-                             {"status": "na_moderacii", "kto": KTO, "snimok": f"лента кабинета {r.get('vremya') or ''}"})
+                             {"status": "vyshla", "kto": KTO, "snimok": f"лента кабинета {r.get('vremya') or ''}"})   # отметка сразу; ссылку ставит сверка через сутки
         itog.append(f"Яндекс {p['id']} {p['data']}: {'уже был в ленте' if r.get('uzhe') else 'опубликован'}, завод {kod}")
         if kod != 200:
             avariya(f"Яндекс {p['id']} выложен, но завод не принял отметку: {kod} {otvet[:200]}")
@@ -509,6 +509,30 @@ def vk(zv: Zavod, den: str, proba: bool) -> list[str]:
     return itog
 
 
+def kontrol(zv, den: str, dney_bez_ssylki: int = 2) -> list[str]:
+    """Раз в день после выкладки: что должно было выйти и не вышло, что вышло и осталось без ссылки. ВК не смотрим."""
+    g, m = int(den[:4]), int(den[5:7])
+    granica = (datetime.strptime(den, "%Y-%m-%d") - timedelta(days=dney_bez_ssylki)).strftime("%Y-%m-%d")
+    ne_vyshlo, bez_ssylki = [], []
+    for gg, mm in [(g - 1, 12) if m == 1 else (g, m - 1), (g, m)]:
+        for e in zv.get(f"/v1/kalendar/{zv.sid}?god={gg}&mes={mm}").get("elementy", []):
+            if e.get("kanal") == "vk" or not nastupil(e.get("data"), den) or e.get("sostoyanie") == "otkloneno":
+                continue
+            imya = f"{e.get('kanal') or e.get('vid')} {str(e.get('data'))[5:10]} «{(e.get('zagolovok') or '')[:40]}»"
+            if e.get("sostoyanie") != "vyshlo":
+                ne_vyshlo.append(imya)
+            elif e.get("kanal") == "yandex_biznes" and not e.get("url") and str(e.get("data"))[:10] <= granica:   # только Яндекс: там отметка раньше ссылки
+                bez_ssylki.append(imya)
+    itog = []
+    if ne_vyshlo:
+        itog.append(f"не вышло в свой день ({len(ne_vyshlo)}): " + "; ".join(ne_vyshlo[:8]))
+    if bez_ssylki:
+        itog.append(f"отмечено «вышла», но ссылки нет больше {dney_bez_ssylki} суток ({len(bez_ssylki)}): " + "; ".join(bez_ssylki[:8]))
+    for s in itog:
+        avariya("контроль Баланса: " + s)
+    return itog or ["всё, что должно было выйти, вышло"]
+
+
 def sverka(br: Brauzer | None) -> list[str]:
     """Ссылки на вышедшие новости Яндекса: задание и разбор – модулем завода, страницы – серверным Chrome."""
     run = ["sudo", "-n", "-u", "zavod", "env", "PYTHONPATH=/opt/zavod/app", "/opt/zavod/venv/bin/python", "-m",
@@ -531,7 +555,7 @@ def sverka(br: Brauzer | None) -> list[str]:
 def main(argv: list[str]) -> int:
     rezhim = argv[1] if len(argv) > 1 else ""
     proba = "--proba" in argv
-    if rezhim not in ("yandex", "dzen", "sverka", "vk"):
+    if rezhim not in ("yandex", "dzen", "sverka", "vk", "kontrol"):
         print(__doc__)
         return 2
     den = segodnya()
@@ -539,7 +563,7 @@ def main(argv: list[str]) -> int:
     br = None
     try:
         zv = Zavod() if rezhim != "sverka" else None
-        if not proba and rezhim != "vk":
+        if not proba and rezhim not in ("vk", "kontrol"):
             br = Brauzer()
         if rezhim == "yandex":
             if (pr := preduprezhdenie_vhoda()):
@@ -549,6 +573,8 @@ def main(argv: list[str]) -> int:
             itog = dzen(zv, br, den)
         elif rezhim == "vk":
             itog = vk(zv, den, proba)
+        elif rezhim == "kontrol":
+            itog = kontrol(zv, den)
         else:
             itog = sverka(br)
         if br:

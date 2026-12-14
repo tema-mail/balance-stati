@@ -1,0 +1,9 @@
+[Unit]
+Description=Статьи Баланса на Тильду раз в день, 09:45 по Москве (до общей выкладки и контроля в 10:00)
+
+[Timer]
+OnCalendar=*-*-* 09:45:00 Europe/Moscow
+Persistent=true
+
+[Install]
+WantedBy=timers.target

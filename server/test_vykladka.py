@@ -105,3 +105,39 @@ def test_proba_dzena_ne_pishet_v_zavod(tmp_path, monkeypatch):
             return 200, ""
     itog = v.dzen(Zv(), None, "2026-12-10")
     assert zapisi == [] and "отметил бы" in itog[0]
+
+
+class _Zavod:
+    sid = 2
+
+    def __init__(self, elementy):
+        self.e = elementy
+
+    def get(self, put):
+        return {"elementy": self.e if "mes=12" in put else []}
+
+
+def test_kontrol_lovit_nevyshedshee_i_bez_ssylki(monkeypatch):
+    avarii = []
+    monkeypatch.setattr(v, "avariya", avarii.append)
+    e = [
+        {"vid": "statya", "kanal": "sayt", "data": "2026-12-13", "sostoyanie": "gotovo", "zagolovok": "Диастаз"},      # не вышла
+        {"vid": "statya", "kanal": "sayt", "data": "2026-12-15", "sostoyanie": "gotovo", "zagolovok": "Завтра"},       # день не настал
+        {"vid": "post", "kanal": "yandex_biznes", "data": "2026-12-10", "sostoyanie": "vyshlo", "url": None},          # без ссылки 4 дня
+        {"vid": "post", "kanal": "yandex_biznes", "data": "2026-12-14", "sostoyanie": "vyshlo", "url": None},          # сегодня – ждём сутки
+        {"vid": "post", "kanal": "vk", "data": "2026-12-13", "sostoyanie": "vyshlo", "url": None},                     # ВК не смотрим
+        {"vid": "post", "kanal": "dzen", "data": "2026-12-01", "sostoyanie": "otkloneno"},
+        {"vid": "post", "kanal": "dzen", "data": "2026-11-23", "sostoyanie": "vyshlo", "url": None},                   # старый Дзен руками – не шумим
+        {"vid": "post", "kanal": "dzen", "data": "2026-12-11", "sostoyanie": "vyshlo", "url": "https://dzen.ru/a/x"},
+    ]
+    itog = v.kontrol(_Zavod(e), "2026-12-14")
+    assert len(itog) == 2 and len(avarii) == 2
+    assert "не вышло в свой день (1)" in itog[0] and "Диастаз" in itog[0] and "Завтра" not in itog[0]
+    assert "ссылки нет больше 2 суток (1)" in itog[1] and "12-10" in itog[1]
+
+
+def test_kontrol_molchit_kogda_vsyo_vyshlo(monkeypatch):
+    avarii = []
+    monkeypatch.setattr(v, "avariya", avarii.append)
+    e = [{"vid": "post", "kanal": "dzen", "data": "2026-12-11", "sostoyanie": "vyshlo", "url": "https://dzen.ru/a/x"}]
+    assert v.kontrol(_Zavod(e), "2026-12-14") == ["всё, что должно было выйти, вышло"] and not avarii

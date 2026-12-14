@@ -15,6 +15,7 @@ from publish_due import call, ROOT
 PROEKT = 4906566
 LENTA = {"abricosovo": "573779099091", "imperial": "961482311971", "admiral": "954359792021"}
 CHAS = {"abricosovo": "14:40", "imperial": "16:40", "admiral": "19:40"}
+BLOG = {"abricosovo": 270035609, "imperial": 270029609, "admiral": 270009509}   # страницы блогов клубов
 CDN_F, UIDS_F, RASP_F = ROOT / "tilda/cdn.json", ROOT / "tilda/uids.tsv", ROOT / "tilda/raspisanie.tsv"
 ART_IMG_CSS = ".bal-page .art-img{width:100%;height:100%;object-fit:cover;display:block}"
 ARTICLE_RULE_CSS = (
@@ -74,10 +75,12 @@ def main(slugi):
     cdn = tilda_post.CDN   # тот же словарь: новые картинки сразу видны args()
     uids = dict(l.split("\t") for l in UIDS_F.read_text(encoding="utf8").split("\n") if "\t" in l)
     rasp = RASP_F.read_text(encoding="utf8")
+    kluby = set()
     for slug in slugi:
         m, _ = parse(next((ROOT / "stati").glob(f"*-{slug}.md")))
         d = datetime.strptime(m["date"][:10], "%d.%m.%Y").strftime("%Y-%m-%d") + " " + CHAS[m["club"]]
         kartinki(slug, cdn)
+        kluby.add(m["club"])
         if slug not in uids:
             otvet = json.loads(call("feeds_add_post", {"projectid": PROEKT, "feeduid": LENTA[m["club"]], "title": m["card"]}))
             uid = otvet.get("postuid") or otvet.get("uid") or (otvet.get("post") or {}).get("uid")
@@ -90,7 +93,11 @@ def main(slugi):
         if f"\n{slug}\t" not in "\n" + rasp:
             rasp = rasp.rstrip("\n") + f"\n{slug}\t{uids[slug]}\t{d}\n"
             RASP_F.write_text(rasp, encoding="utf8")
-    print("строк CSS:", css(slugi, cdn))
+    n = css(slugi, cdn)
+    print("строк CSS:", n)
+    if n:   # урок 13.12: после правки CSS статья не видит новые картинки, пока страница блога клуба не переопубликована
+        for k in sorted(kluby):
+            print("блог", k, call("publish_page", {"projectid": PROEKT, "pageid": BLOG[k]})[:200], flush=True)
 
 
 if __name__ == "__main__":
