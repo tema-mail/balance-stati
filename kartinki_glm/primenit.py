@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Ставит нарисованные картинки в статьи 66–95: png → site/img/<slug>-<i>.jpg (ширина 1600),
 старые кадры – в kartinki_glm/staroe/, в шапке статьи – img/alt/cap по сценам из plan.py.
-Запуск: python3 kartinki_glm/primenit.py. Статью без всех 4 готовых кадров не трогает."""
+Запуск: python3 kartinki_glm/primenit.py [номера] – без номеров только 127+ (старые опубликованы, не трогаем). Статью без всех 4 готовых кадров не трогает."""
 import re, shutil, subprocess, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
@@ -21,7 +21,10 @@ def podpis(scena: str) -> str:
 def main():
     (D / "staroe").mkdir(exist_ok=True)
     gotovo = 0
+    nomera = {int(x) for x in sys.argv[1:]} or {n for n in PLAN if n >= 127}
     for n, (slug, kadry) in sorted(PLAN.items()):
+        if n not in nomera:
+            continue
         png = [D / "out" / f"{slug}-{i}.png" for i in range(4)]
         if not all(p.exists() for p in png):
             print("ждёт кадров:", n, slug)
