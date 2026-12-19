@@ -46,6 +46,8 @@ def main():
         md.write_text(t)
         gotovo += 1
     print("статей с новыми картинками:", gotovo)
+    if gotovo:  # генерации сразу на Google Диск по направлениям (Артём 19.12.2026)
+        subprocess.run([sys.executable, str(ROOT / "na_disk.py")])
 
 
 if __name__ == "__main__":
