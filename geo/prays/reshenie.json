@@ -323,6 +323,23 @@
   "prichina": ""
  },
  {
+  "klub": "imp",
+  "razdel": "Клубные карты",
+  "nazvanie": "Корпоративный фитнес",
+  "opisanie": "",
+  "edinica": "1 сотрудник",
+  "cena": null,
+  "istochnik": "Артём 19.12",
+  "status": "нужна цена",
+  "chto": "нужна цена",
+  "zapros": "корпоративный фитнес",
+  "region": "35",
+  "chastota": null,
+  "klass": "оставить",
+  "ostavit": true,
+  "prichina": "Артём 19.12: добавить в каждый клуб"
+ },
+ {
   "klub": "abr",
   "razdel": "Клубные карты",
   "nazvanie": "Абонемент в детский клуб на 12 месяцев",
@@ -340,6 +357,23 @@
   "prichina": ""
  },
  {
+  "klub": "abr",
+  "razdel": "Клубные карты",
+  "nazvanie": "Корпоративный фитнес",
+  "opisanie": "",
+  "edinica": "1 сотрудник",
+  "cena": null,
+  "istochnik": "Артём 19.12",
+  "status": "нужна цена",
+  "chto": "нужна цена",
+  "zapros": "корпоративный фитнес",
+  "region": "35",
+  "chastota": null,
+  "klass": "оставить",
+  "ostavit": true,
+  "prichina": "Артём 19.12: добавить в каждый клуб"
+ },
+ {
   "klub": "adm",
   "razdel": "Клубные карты",
   "nazvanie": "Абонемент в детский клуб на 12 месяцев",
@@ -355,6 +389,23 @@
   "klass": "оставить",
   "ostavit": true,
   "prichina": ""
+ },
+ {
+  "klub": "adm",
+  "razdel": "Клубные карты",
+  "nazvanie": "Корпоративный фитнес",
+  "opisanie": "",
+  "edinica": "1 сотрудник",
+  "cena": null,
+  "istochnik": "Артём 19.12",
+  "status": "нужна цена",
+  "chto": "нужна цена",
+  "zapros": "корпоративный фитнес",
+  "region": "1058",
+  "chastota": null,
+  "klass": "оставить",
+  "ostavit": true,
+  "prichina": "Артём 19.12: добавить в каждый клуб"
  },
  {
   "klub": "imp",
