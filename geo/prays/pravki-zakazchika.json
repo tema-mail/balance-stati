@@ -1,0 +1,1015 @@
+[
+ {
+  "klub": "imp",
+  "nazvanie": "Дневной абонемент в фитнес-клуб на 12 месяцев",
+  "ubrat": false,
+  "cena": 46000
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Безлимитный абонемент в фитнес-клуб на 12 месяцев",
+  "ubrat": false,
+  "cena": 56500
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Абонемент в фитнес-клуб на 6 месяцев",
+  "ubrat": false,
+  "cena": 38500
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Абонемент в фитнес-клуб на 3 месяца",
+  "ubrat": false,
+  "cena": 23000
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Абонемент в фитнес-клуб на 1 месяц",
+  "ubrat": false,
+  "cena": 12000
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Гостевой визит в фитнес-клуб на 1 день",
+  "ubrat": false,
+  "cena": 2500
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Абонемент в детский клуб на 12 месяцев",
+  "ubrat": false,
+  "cena": 36000
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Персональная тренировка с тренером в тренажёрном зале",
+  "ubrat": false,
+  "cena": 1200
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Персональная тренировка в бассейне с тренером по плаванию",
+  "ubrat": false,
+  "cena": 2000
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Персональная тренировка для беременных",
+  "ubrat": false,
+  "cena": 2000
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Персональные тренировки для подростков",
+  "ubrat": false,
+  "cena": 2000
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Персональная тренировка для снижения веса",
+  "ubrat": false,
+  "cena": 2000
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Персональная тренировка для набора мышечной массы",
+  "ubrat": false,
+  "cena": 2000
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "ЛФК и восстановление после травм с тренером",
+  "ubrat": false,
+  "cena": 2000
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Коррекция осанки с тренером",
+  "ubrat": false,
+  "cena": 2000
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Персональная тренировка пилатесом на реформере",
+  "ubrat": false,
+  "cena": 2000
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Пилатес на реформере в группе",
+  "ubrat": false,
+  "cena": 2315
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Йога в группе для начинающих",
+  "ubrat": false,
+  "cena": 4700,
+  "kommentariy": "убрать \"продолжающих\""
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Пилатес в группе",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Стретчинг и растяжка в группе",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Функциональный тренинг с петлями в группе",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Круговая тренировка в группе",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Степ-аэробика в группе",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Силовая тренировка в группе",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Кроссфит-тренировка в группе",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Бокс для взрослых в группе",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Абонемент в бассейн на 1 месяц",
+  "ubrat": false,
+  "cena": 12000
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Аквааэробика в бассейне",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Аквааэробика с нудлами",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Силовая аквааэробика",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Аквааэробика на плоту",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Обучение плаванию детей с тренером",
+  "ubrat": false,
+  "cena": 2000
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Секция плавания для детей",
+  "ubrat": false,
+  "cena": 1200
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Грудничковое плавание",
+  "ubrat": false,
+  "cena": 1200
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Мини-сад для детей с питанием",
+  "ubrat": false,
+  "cena": 9000,
+  "kommentariy": "поменяла цену"
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Подготовка к школе для детей 3–7 лет",
+  "ubrat": false,
+  "cena": 650
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Секция самбо для детей 5–14 лет",
+  "ubrat": false,
+  "cena": 1000
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Секция бокса для детей 5–14 лет",
+  "ubrat": false,
+  "cena": 1000
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Каратэ для детей 5–14 лет",
+  "ubrat": false,
+  "cena": 1000
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Танцы для детей 5–14 лет",
+  "ubrat": false,
+  "cena": 1000
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Детский день рождения в бассейне – 2 часа, 8 детей",
+  "ubrat": false,
+  "cena": 9830
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Детский лагерь на каникулах в фитнес-клубе – неделя",
+  "ubrat": false,
+  "cena": 10565
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Маникюр с покрытием лаком",
+  "ubrat": false,
+  "cena": 1800
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Маникюр с покрытием гель-лаком",
+  "ubrat": false,
+  "cena": 2300
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Педикюр женский: пальцы и стопы",
+  "ubrat": false,
+  "cena": 2000
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Педикюр смарт без покрытия",
+  "ubrat": false,
+  "cena": 2500
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Педикюр смарт с покрытием гель-лаком",
+  "ubrat": false,
+  "cena": 3200
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Наращивание ногтей",
+  "ubrat": false,
+  "cena": 3200
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Коррекция наращенных ногтей",
+  "ubrat": false,
+  "cena": 2600
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Дизайн ногтей – 1 ноготь",
+  "ubrat": false,
+  "cena": 100
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Френч маникюр",
+  "ubrat": false,
+  "cena": 400
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Чистка лица у косметолога – повышенной сложности",
+  "ubrat": false,
+  "cena": 3900
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Ультразвуковая чистка лица",
+  "ubrat": false,
+  "cena": 2100
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Альгинатная маска для лица",
+  "ubrat": false,
+  "cena": 1500
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Лифтинг лица – уход у косметолога",
+  "ubrat": true,
+  "cena": 3700
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Прокол ушей с серьгами",
+  "ubrat": true,
+  "cena": 1700
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Пирсинг с украшением",
+  "ubrat": true,
+  "cena": 1800
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Микротоки для лица 30 минут",
+  "ubrat": true,
+  "cena": 1500
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Карбоновый пилинг для лица 60 минут",
+  "ubrat": true,
+  "cena": 3000
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Буккальный массаж лица 60 минут",
+  "ubrat": false,
+  "cena": 3000
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Массаж лица 30 минут",
+  "ubrat": false,
+  "cena": 1700
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Пилинг лица 60 минут: молочный, миндальный, фруктовый",
+  "ubrat": false,
+  "cena": 2700
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Душ Шарко 10 минут",
+  "ubrat": false,
+  "cena": 1300
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Миостимуляция рук и ног 30 минут",
+  "ubrat": true,
+  "cena": 1400
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Солярий",
+  "ubrat": false,
+  "cena": 60
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Спа-программа «Ароматное удовольствие» 120 минут",
+  "ubrat": false,
+  "cena": 5800
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Спа-программа «Детокс» 120 минут",
+  "ubrat": true,
+  "cena": 6300
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Массаж спины 30 минут",
+  "ubrat": false,
+  "cena": 2000
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Детский массаж 30 минут",
+  "ubrat": false,
+  "cena": 1600
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Спортивный массаж 60 минут",
+  "ubrat": false,
+  "cena": 4200
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Миофасциальный массаж тела 60 минут",
+  "ubrat": false,
+  "cena": 4100
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Антицеллюлитный массаж 45 минут",
+  "ubrat": false,
+  "cena": 3000
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Лимфодренажный массаж тела 60 минут",
+  "ubrat": false,
+  "cena": 3100
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Расслабляющий массаж всего тела 60 минут",
+  "ubrat": false,
+  "cena": 3300
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Кедровая бочка 10 минут",
+  "ubrat": false,
+  "cena": 1200
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Ароматное обёртывание 40 минут",
+  "ubrat": false,
+  "cena": 2500
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Лазерная эпиляция малых зон: губа, подбородок, бакенбарды, кисти, пальцы ног, белая линия живота",
+  "ubrat": false,
+  "cena": 500
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Лазерная эпиляция: лицо, предплечья, плечи, декольте, классическое бикини, голени",
+  "ubrat": false,
+  "cena": 1000
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Лазерная эпиляция: живот, бёдра, спина, руки полностью, мужские плечи",
+  "ubrat": false,
+  "cena": 1500
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Лазерная эпиляция: ноги полностью, спина полностью, глубокое бикини",
+  "ubrat": false,
+  "cena": 1800
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Шугаринг бикини – классическое",
+  "ubrat": true,
+  "cena": 1100
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Женская стрижка с мытьём и укладкой",
+  "ubrat": true,
+  "cena": 1700
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Детская стрижка",
+  "ubrat": true,
+  "cena": 1000
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Подстричь кончики волос",
+  "ubrat": true,
+  "cena": 600
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Стрижка чёлки",
+  "ubrat": true,
+  "cena": 300
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Окрашивание волос в один тон",
+  "ubrat": true,
+  "cena": 2800
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Тонирование волос",
+  "ubrat": true,
+  "cena": 1800
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Окрашивание корней волос",
+  "ubrat": true,
+  "cena": 2800
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Укладка волос с мытьём",
+  "ubrat": true,
+  "cena": 1200
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Счастье для волос – восстановление волос",
+  "ubrat": true,
+  "cena": 4000
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Вечерний макияж",
+  "ubrat": true,
+  "cena": 3000
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Коррекция бровей",
+  "ubrat": true,
+  "cena": 800
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Ламинирование бровей",
+  "ubrat": true,
+  "cena": 2000
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Ламинирование ресниц",
+  "ubrat": true,
+  "cena": 2500
+ },
+ {
+  "klub": "imp",
+  "nazvanie": "Мужская стрижка",
+  "ubrat": true,
+  "cena": 1400
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Дневной абонемент в фитнес-клуб на 12 месяцев",
+  "ubrat": false,
+  "cena": 46000
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Безлимитный абонемент в фитнес-клуб на 12 месяцев",
+  "ubrat": false,
+  "cena": 56500
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Абонемент в фитнес-клуб на 6 месяцев",
+  "ubrat": false,
+  "cena": 38500
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Абонемент в фитнес-клуб на 3 месяца",
+  "ubrat": false,
+  "cena": 23000
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Абонемент в фитнес-клуб на 1 месяц",
+  "ubrat": false,
+  "cena": 12000
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Гостевой визит в фитнес-клуб на 1 день",
+  "ubrat": false,
+  "cena": 2500
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Абонемент в детский клуб на 12 месяцев",
+  "ubrat": false,
+  "cena": 36000
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Персональная тренировка с тренером в тренажёрном зале",
+  "ubrat": false,
+  "cena": 1200
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Персональная тренировка в бассейне с тренером по плаванию",
+  "ubrat": false,
+  "cena": 2000
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Персональная тренировка для беременных",
+  "ubrat": false,
+  "cena": 2000
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Персональные тренировки для подростков",
+  "ubrat": false,
+  "cena": 2000
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Персональная тренировка для снижения веса",
+  "ubrat": false,
+  "cena": 2000
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Персональная тренировка для набора мышечной массы",
+  "ubrat": false,
+  "cena": 2000
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "ЛФК и восстановление после травм с тренером",
+  "ubrat": false,
+  "cena": 2000
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Коррекция осанки с тренером",
+  "ubrat": false,
+  "cena": 2000
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Персональная тренировка пилатесом на реформере",
+  "ubrat": false,
+  "cena": 2000
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Пилатес на реформере в группе",
+  "ubrat": false,
+  "cena": 2315
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Йога в группе для начинающих",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Пилатес в группе",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Стретчинг и растяжка в группе",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Функциональный тренинг с петлями в группе",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Круговая тренировка в группе",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Степ-аэробика в группе",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Силовая тренировка в группе",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Кроссфит-тренировка в группе",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Бокс для взрослых в группе",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Абонемент в бассейн на 1 месяц",
+  "ubrat": false,
+  "cena": 12000
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Аквааэробика в бассейне",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Аквааэробика с нудлами",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Силовая аквааэробика",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Аквааэробика на плоту",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Обучение плаванию детей с тренером",
+  "ubrat": false,
+  "cena": 2000
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Секция плавания для детей",
+  "ubrat": false,
+  "cena": 1200
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Грудничковое плавание",
+  "ubrat": false,
+  "cena": 1200
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Мини-сад для детей с питанием",
+  "ubrat": true,
+  "cena": 7385
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Подготовка к школе для детей 3–7 лет",
+  "ubrat": false,
+  "cena": 650
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Секция самбо для детей 5–14 лет",
+  "ubrat": false,
+  "cena": 1000
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Секция бокса для детей 5–14 лет",
+  "ubrat": false,
+  "cena": 1000
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Каратэ для детей 5–14 лет",
+  "ubrat": false,
+  "cena": 1000
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Танцы для детей 5–14 лет",
+  "ubrat": false,
+  "cena": 1000
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Детский день рождения в бассейне – 2 часа, 8 детей",
+  "ubrat": false,
+  "cena": 8840
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Детский лагерь на каникулах в фитнес-клубе – неделя",
+  "ubrat": false,
+  "cena": 7865
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Массаж спины 30 минут",
+  "ubrat": false,
+  "cena": 2000
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Спортивный массаж 60 минут",
+  "ubrat": false,
+  "cena": 4200
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Антицеллюлитный массаж 60 минут",
+  "ubrat": false,
+  "cena": 3000,
+  "tekst_kak": "Антицеллюлитный классический массаж 45 минут – 1 сеанс",
+  "kommentariy": "время массажа поменяла"
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Лимфодренажный массаж тела 60 минут",
+  "ubrat": false,
+  "cena": 3100
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Расслабляющий массаж всего тела 60 минут",
+  "ubrat": false,
+  "cena": 3300
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Спа-программа «Шёлковая кожа» 60 минут",
+  "ubrat": true,
+  "cena": 3000,
+  "kommentariy": "по спа программам хз, позже добавим если что"
+ },
+ {
+  "klub": "abr",
+  "nazvanie": "Спа-программа «Ароматное удовольствие» 120 минут",
+  "ubrat": true,
+  "cena": 4000
+ },
+ {
+  "klub": "adm",
+  "nazvanie": "Дневной абонемент в фитнес-клуб на 12 месяцев",
+  "ubrat": false,
+  "cena": 50000
+ },
+ {
+  "klub": "adm",
+  "nazvanie": "Безлимитный абонемент в фитнес-клуб на 12 месяцев",
+  "ubrat": false,
+  "cena": 56500
+ },
+ {
+  "klub": "adm",
+  "nazvanie": "Абонемент в фитнес-клуб на 6 месяцев",
+  "ubrat": false,
+  "cena": 38500
+ },
+ {
+  "klub": "adm",
+  "nazvanie": "Абонемент в фитнес-клуб на 3 месяца",
+  "ubrat": false,
+  "cena": 23000
+ },
+ {
+  "klub": "adm",
+  "nazvanie": "Абонемент в фитнес-клуб на 1 месяц",
+  "ubrat": false,
+  "cena": 12000
+ },
+ {
+  "klub": "adm",
+  "nazvanie": "Абонемент в детский клуб на 12 месяцев",
+  "ubrat": false,
+  "cena": 36000
+ },
+ {
+  "klub": "adm",
+  "nazvanie": "Персональная тренировка с тренером в тренажёрном зале",
+  "ubrat": false,
+  "cena": 1200
+ },
+ {
+  "klub": "adm",
+  "nazvanie": "Персональная тренировка для снижения веса",
+  "ubrat": false,
+  "cena": 1200
+ },
+ {
+  "klub": "adm",
+  "nazvanie": "ЛФК и восстановление после травм с тренером",
+  "ubrat": false,
+  "cena": 1200
+ },
+ {
+  "klub": "adm",
+  "nazvanie": "Йога в группе для начинающих",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "adm",
+  "nazvanie": "Пилатес в группе",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "adm",
+  "nazvanie": "Стретчинг и растяжка в группе",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "adm",
+  "nazvanie": "Степ-аэробика в группе",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "adm",
+  "nazvanie": "Силовая тренировка в группе",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "adm",
+  "nazvanie": "Кроссфит-тренировка в группе",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "adm",
+  "nazvanie": "Аквааэробика в бассейне",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "adm",
+  "nazvanie": "Аквааэробика с нудлами",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "adm",
+  "nazvanie": "Силовая аквааэробика",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "adm",
+  "nazvanie": "Аквааэробика на плоту",
+  "ubrat": false,
+  "cena": 4700
+ },
+ {
+  "klub": "adm",
+  "nazvanie": "Подготовка к школе для детей 3–7 лет",
+  "ubrat": false,
+  "cena": 520
+ },
+ {
+  "klub": "adm",
+  "nazvanie": "Каратэ для детей 5–14 лет",
+  "ubrat": false,
+  "cena": 1000
+ },
+ {
+  "klub": "adm",
+  "nazvanie": "Танцы для детей 5–14 лет",
+  "ubrat": false,
+  "cena": 1000
+ },
+ {
+  "klub": "adm",
+  "nazvanie": "Детский день рождения в бассейне – 2 часа, 8 детей",
+  "ubrat": false,
+  "cena": 6750
+ },
+ {
+  "klub": "adm",
+  "nazvanie": "Детский лагерь на каникулах в фитнес-клубе – неделя",
+  "ubrat": false,
+  "cena": 7875
+ }
+]

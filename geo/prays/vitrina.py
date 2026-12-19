@@ -34,7 +34,7 @@ def imya_fajla(s):
 def main(stranica, vygruzka):
     stranica, vygruzka = Path(stranica), Path(vygruzka)
     pr = json.loads((TUT / "prays-karty-balance.json").read_text()); k = kartinki()
-    (stranica / "img").mkdir(parents=True, exist_ok=True)
+    shutil.rmtree(stranica / "img", ignore_errors=True); (stranica / "img").mkdir(parents=True)  # старые webp от прошлого состава не оставляем
     nav, telo, seryh = [], [], 0
     bez = {kod: sum(1 for x in pr if x["klub"] == kod and not x["cena"]) for kod in KLUBY}
     for kod, (imya, papka, adr) in KLUBY.items():
@@ -59,11 +59,13 @@ def main(stranica, vygruzka):
     from tablica_klientu import sobrat as tablica  # таблица заказчику: без нашей кухни, с колонками для правок
     tablica(stranica / "balance-uslugi-i-ceny.xlsx"); shutil.copy(stranica / "balance-uslugi-i-ceny.xlsx", vygruzka / "Balance – услуги и цены для Яндекс Карт.xlsx")
     (vygruzka / "Прайс Balance – тексты для Яндекс Карт.xlsx").unlink(missing_ok=True)  # внутренняя таблица заказчику не уходит
-    (stranica / "index.html").write_text(SHABLON.replace("%NAV%", "".join(nav)).replace("%TELO%", "\n".join(telo))
+    (stranica / "index.html").write_text(SHABLON.replace("%NAV%", "".join(nav)).replace("%TELO%", "\n".join(telo)).replace("%NUZHNO%", NUZHNO if sum(bez.values()) else "")
                                          .replace("%SERYE%", " Серая картинка – фото появится позже." if seryh else "").replace("%VSEGO%", str(len(pr))).replace("%BEZ%", str(sum(bez.values())))
                                          .replace("%BEZKL%", ", ".join(f"{KLUBY[k][0]} – {v}" for k, v in bez.items() if v)))
     print(f"позиций: {len(pr)}, серых карточек: {seryh}, выгрузка: {vygruzka}")
 
+
+NUZHNO = '''<div class="nuzhno"><p><b>Нужны цены на %BEZ% позиций.</b> Без цены Яндекс не показывает позицию в карточке клуба.</p><p>Такие позиции обведены красным и подписаны «Пришлите нам цену». Пришлите, пожалуйста, цены по ним: %BEZKL%.</p></div>'''  # только пока есть позиции без цены
 
 SHABLON = """<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>Balance – прайс для Яндекс Карт</title>
@@ -94,7 +96,7 @@ details{margin-top:6px;font-size:14.5px}summary{cursor:pointer;color:var(--ac)}d
 </style></head><body>
 <header><div class="logo">Balance<b>✦</b></div><h1>Товары и услуги для карточек клубов на Яндекс Картах</h1>
 <p class="lead">%VSEGO% позиций по трём клубам. Так они будут выглядеть в карточках клубов: картинка, название, цена и описание. Пожалуйста, проверьте названия, цены и описания.%SERYE%</p>
-<div class="nuzhno"><p><b>Нужны цены на %BEZ% позиций.</b> Без цены Яндекс не показывает позицию в карточке клуба.</p><p>Такие позиции обведены красным и подписаны «Пришлите нам цену». Пришлите, пожалуйста, цены по ним: %BEZKL%.</p></div>
+%NUZHNO%
 <div class="tab"><a class="knopka" href="balance-uslugi-i-ceny.xlsx" download="Balance – услуги и цены для Яндекс Карт.xlsx">Скачать таблицу Excel</a>
 <p>Правки удобнее вносить в таблицу: по листу на клуб, впишите цены, поправьте названия и описания, уберите лишнее, а новые услуги добавьте на отдельный лист. Готовую таблицу пришлите нам.</p></div></header>
 <nav><div>%NAV%</div></nav><main>%TELO%</main>

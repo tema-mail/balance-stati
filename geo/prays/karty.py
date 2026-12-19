@@ -1,5 +1,5 @@
 """Итоговый прайс Balance для Яндекс Карт (10.12.2026): поля Яндекс Бизнеса по каждой оставленной позиции.
-Вход: reshenie.json (ostavit=True), teksty_karty.T. Выход: prays-karty-balance.xlsx (лист на клуб + «что нужно»),
+Вход: reshenie.json (ostavit=True), teksty_karty.T, pravki-zakazchika.json (цены и «убрать» заказчика, 16.12). Выход: prays-karty-balance.xlsx (лист на клуб + «что нужно»),
 prays-karty-balance.json. Красным – чего нет: цены, подтверждения услуги в клубе, фото."""
 import json, re
 from collections import Counter
@@ -71,9 +71,15 @@ def proverit(z):
 
 def sobrat():
     d = [x for x in json.loads((TUT / "reshenie.json").read_text()) if x["ostavit"]]
+    pr = {(x["klub"], x["nazvanie"]): x for x in json.loads((TUT / "pravki-zakazchika.json").read_text())}
     vyhod = []
     for p in d:
         nov, kratk, prod = T[p["nazvanie"]]
+        pz = pr.get((p["klub"], nov or p["nazvanie"]))  # правки заказчика 16.12 (pravki_zakazchika.py)
+        if pz:
+            if pz["ubrat"]: continue
+            if pz.get("tekst_kak"): nov, kratk, prod = T[pz["tekst_kak"]]
+            if pz["cena"]: p = {**p, "cena": pz["cena"], "status": "цена от заказчика", "chto": ""}
         papka, fp = foto(p["klub"], nov or p["nazvanie"])
         z = {"klub": p["klub"], "kategoriya": p["razdel"], "nazvanie": nov or p["nazvanie"],
              "staroe": p["nazvanie"] if nov else "", "cena": p["cena"], "edinica": p["edinica"],
