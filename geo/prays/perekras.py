@@ -13,6 +13,18 @@ from gen_prays_gpt import J, FB
 
 TUT = Path(__file__).parent
 KLUB = {"imp": ("Империал", "imperial"), "abr": ("Абрикосово", "abricosovo"), "adm": ("Адмирал", "admiral")}
+IMPA = "FB:05_Империал/Бассейн/Групповые/"
+# Готовые кадры другого клуба вместо новой генерации (Артём 19.12: «где подходит – бери, не рисуй новое»)
+POVTOR = {("abr", "Йога в группе для начинающих"): "kartinki/gen2/imp-yoga.png",
+          ("abr", "Стретчинг и растяжка в группе"): "kartinki/gen2/imp-stretching.png",
+          ("abr", "Секция бокса для детей 5–14 лет"): "kartinki/gen2/imp-boks-deti.png",
+          ("abr", "Каратэ для детей 5–14 лет"): "kartinki/gen/karate.jpg",
+          ("abr", "Секция самбо для детей 5–14 лет"): "kartinki/gen/sambo.jpg",
+          ("abr", "Аквааэробика в бассейне"): IMPA + "ALX03749.jpg",
+          ("abr", "Аквааэробика с нудлами"): IMPA + "ALX03721.jpg",
+          ("abr", "Силовая аквааэробика"): IMPA + "ALX03759.jpg",
+          ("adm", "Пилатес в группе"): "kartinki/gen2/abr-pilates.png",
+          ("adm", "Корпоративный фитнес в Туапсе"): "kartinki/gen2/abr-korporativ.png"}  # пока свой кадр не сгенерирован
 NOVYE_ID = {"Корпоративный фитнес": "200"}  # позиции, добавленные 19.12: id <клуб>-200…
 
 
@@ -35,14 +47,19 @@ def podgotovit(kl, papka):
     for z in pr:
         naz = z["nazvanie"]; staroe = z.get("staroe") or naz
         if (kl, naz) in sp: id_, kadr = sp[(kl, naz)]
-        else: id_, kadr = f"{kl}-{NOVYE_ID[naz]}", ""
+        else: id_, kadr = f"{kl}-{next(v for k, v in NOVYE_ID.items() if naz.startswith(k))}", ""
         if (kl, naz) in gen2: src, kadr, fokus = TUT / "kartinki/gen2" / f"{gen2[(kl, naz)]}.png", f"ЗАМЕНА:{gen2[(kl, naz)]}", "center 45%"
+        elif (kl, naz) in POVTOR:
+            pv = POVTOR[(kl, naz)]
+            src = FB / pv[3:] if pv.startswith("FB:") else TUT / pv
+            kadr, fokus = f"ЗАМЕНА:повтор {Path(pv).stem}", "center 45%"
+            if not src.exists(): print("нет кадра для повтора (ждёт генерации):", naz, pv); continue
         elif kadr.startswith("СГЕНЕРИРОВАНО:"): src, fokus = TUT / "kartinki/gen" / f"{kadr.split(':')[1]}.jpg", "center 45%"
         elif kadr: src, fokus = FB / kadr, fk.get((kl, naz)) or fk.get((kl, staroe)) or "center 40%"
         else: print("нет кадра (ждёт генерации):", naz); continue
         fn = f"{id_}-z.jpg" if kadr.startswith("ЗАМЕНА") else f"{id_}.jpg"  # новый кадр – своё имя, иначе возьмётся старый из кэша
         out = papka / "img" / fn
-        if not out.exists():
+        if not out.exists() or out.stat().st_mtime < src.stat().st_mtime:  # перерисованный кадр новее кэша – берём новый
             subprocess.run(["cat", str(src)], stdout=subprocess.DEVNULL, timeout=90, check=True)  # Диск: не ждём вечно
             im = ImageOps.exif_transpose(Image.open(src)).convert("RGB"); im.thumbnail((1600, 1600)); im.save(out, quality=90)
         zg, tk = P.get(naz) or P[staroe]
@@ -63,6 +80,18 @@ def sobrat(kl, papka):
         stroki.append("\t".join([s["id"], kl, s["_naz"], s["_kadr"]]))
     (TUT / "kartinki/v2" / f"{kl}.tsv").write_text("\n".join(stroki) + "\n")
     print("карточек:", len(stroki), "→", dv)
+
+
+def prinyat(kl, _=None):
+    """Карточки kartinki/v2/<клуб> → kartinki/<клуб> (старые – в истории git), строки клуба в kartinki/spisok.tsv – из v2/<клуб>.tsv."""
+    st = [r.split("\t") for r in (TUT / "kartinki/v2" / f"{kl}.tsv").read_text().splitlines() if r]
+    for id_, *_ in st: shutil.copy(TUT / "kartinki/v2" / KLUB[kl][1] / f"{id_}.jpg", TUT / "kartinki" / KLUB[kl][1] / f"{id_}.jpg")
+    f = TUT / "kartinki/spisok.tsv"
+    novye = {(r[1], r[2]): r for r in st}
+    vse = [r.split("\t") for r in f.read_text().splitlines() if r]
+    vse = [novye.pop((r[1], r[2]), r) for r in vse] + list(novye.values())
+    f.write_text("\n".join("\t".join(r) for r in vse) + "\n")
+    print("принято:", len(st), "карточек клуба", kl)
 
 
 def stranica(kl, papka):
@@ -94,4 +123,4 @@ figcaption b.nov{{background:#c3e900;color:#000}}</style></head><body>
 
 
 if __name__ == "__main__":
-    {"podgotovit": podgotovit, "sobrat": sobrat, "stranica": stranica}[sys.argv[1]](sys.argv[2], sys.argv[3])
+    {"podgotovit": podgotovit, "sobrat": sobrat, "stranica": stranica, "prinyat": prinyat}[sys.argv[1]](*sys.argv[2:4])
