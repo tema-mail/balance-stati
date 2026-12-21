@@ -33,14 +33,24 @@ GOTOVO = {
 # yak-foto/ – фото из карточек клубов на Яндекс Картах (разделы «Снаружи»), FB: – фотобанк клиента.
 YF = "YF:"
 DOP = {
-    "imp": {"kak-projti-1": YF + "imp-fasad-1-bez.jpg", "kak-projti-2": YF + "imp-fasad-2-bez.jpg"},
-    "adm": {"kak-projti-1": YF + "adm-3.jpg", "kak-projti-2": YF + "adm-5.jpg"},
+    "imp": {"kak-projti-1": YF + "imp-fasad-1-bez.jpg", "kak-projti-2": YF + "imp-fasad-2-bez.jpg",
+            # Артём 21.12 (3): в бассейне не тренируются, массаж – только в кабинете
+            "svo-1": "FB:05_Империал/Тренажерка/Тренажерный  зал/DSC08518.JPG",
+            "spa-2": "FB:05_Империал/SPA/Массаж/ALX05025.jpg"},
+    "adm": {"kak-projti-1": YF + "adm-3.jpg", "kak-projti-2": YF + "adm-5.jpg",
+            "svo-1": "FB:06_Адмирал/Фото с открытия мини/photo-0311.jpg",
+            "svo-3": "FB:06_Адмирал/Фото с открытия мини/photo-0319.jpg",
+            "zal-2": "FB:06_Адмирал/Фото с открытия мини/photo-0308.jpg"},
     "abr": {"massazh-1": "FB:02_СПА/Balance/_HOY5326.jpg", "massazh-2": "FB:02_СПА/Balance/_HOY5362.jpg",
-            "massazh-3": "FB:02_СПА/Balance/_HOY5334.jpg"},
+            "massazh-3": "FB:02_СПА/Balance/_HOY5334.jpg",
+            "svo-1": "FB:07_Абрикосово/Фотосессия 26.07.26 Balance_Абрикосово/Web/_HOY6716.jpg",
+            "gruppovye-2": "FB:07_Абрикосово/Фотосессия 26.07.26 Balance_Абрикосово/Web/_HOY7147.jpg"},
 }
 # Артём 21.12 (2): у каждого слайда – подпись-выгода. Факты – из прайса клиента (prays-karty-balance.json):
 # сауны, йога, пилатес в группе, кроссфит входят в карту; реформер и массаж – отдельно.
-FOKUS = {"adm": {"kak-projti-2": "center 90%"}, "imp": {"kak-projti-2": "center 95%"}}  # парковка – разметка внизу кадра
+FOKUS = {"adm": {"kak-projti-2": "center 90%", "zal-2": "69% center", "svo-3": "42% center"},
+         "imp": {"kak-projti-2": "center 95%", "svo-1": "41% center"},
+         "abr": {"svo-1": "34% center", "gruppovye-2": "42% center"}}  # парковка – разметка внизу кадра
 KARTA = "Входит в клубную карту"
 TEKST = {
     "imp": {"kak-projti-2": "Удобно приехать на машине", "kak-projti-3": "Проход по клубной карте",
@@ -91,13 +101,16 @@ def nabor(klub):
     if not (d / "brend").exists(): shutil.copytree(TUT / klub / "brend", d / "brend")
     n["brend"]["cvet"].update(CVETA); n["bez_zvezdy"] = True
     mt = meta(klub); stroki = []
+    zh = d / "img" / "istochniki.json"  # из какого файла сделан каждый кадр: сменили источник – пересобрать
+    byl = json.loads(zh.read_text()) if zh.exists() else {}; stal = {}
     for s in n["storis"]:
         s["cvet"] = CVET[s["id"]]; s.update(mt.get(s["id"], {}))
         for i, sl in enumerate(s["slajdy"], 1):
             src, chto = istochnik(klub, s["id"], i, sl)
             if src:
                 out = d / "img" / f"{s['id']}-{i}.jpg"
-                if not out.exists() or out.stat().st_mtime < src.stat().st_mtime:
+                stal[out.name] = str(src)
+                if not out.exists() or out.stat().st_mtime < src.stat().st_mtime or byl.get(out.name) != str(src):
                     im = ImageOps.exif_transpose(Image.open(src)).convert("RGB"); im.thumbnail((1700, 1700)); im.save(out, quality=90)
                 sl["foto"] = f"img/{s['id']}-{i}.jpg"
                 if sl.get("shablon") == "cvet": sl["shablon"] = "foto-plashka"
@@ -108,6 +121,7 @@ def nabor(klub):
             if t and not sl.get("tekst"): sl["tekst"] = t
             stroki.append(f"{s['id']}-{i}\t{chto}\t{sl.get('zagolovok','')}")
     (d / "nabor.json").write_text(json.dumps(n, ensure_ascii=False, indent=1))
+    zh.write_text(json.dumps(stal, ensure_ascii=False, indent=1))
     return stroki
 
 

@@ -18,7 +18,11 @@ ADMZ = "06_Адмирал/Интерьер от ЗУН Мини/"
 IMPZ = "05_Империал/Зун Фитнес-клуб BALANCE Fitness Family & SPA на Бородинской улице (1)/"
 OBSHCHEE = ("Edit this photo. Keep the room exactly as it is: the same interior, equipment, walls, floor, ceiling, lights and camera angle. "
             "Realistic photo like a professional fitness club photoshoot, natural skin, correct hands and anatomy, no text, no logos, no watermarks. Square 1:1. "
-            "People look like ordinary Russian club members: European appearance, normal healthy builds, no bodybuilders, no exaggerated muscles. ")
+            "People look like ordinary Russian club members: European appearance, normal healthy builds, no bodybuilders, no exaggerated muscles. "
+            "Club rules (always): nobody trains in the pool area – in the pool people only swim or relax, dumbbells and fitness exercises only in the gym. "
+            "Only staff stand behind the reception counter; clients always stand in front of it on the visitor side. "
+            "No massage tables, massage chairs or treatment furniture in the reception or entrance area – only inside treatment rooms. "
+            "Do not add, remove or change any equipment; people use machines correctly, as designed. Mirrors show correct reflections of the people and the room. ")
 # slug: (клуб, позиция в prays-karty-balance.json, основа из фотобанка, сцена)
 J = {
 "imp-dnevnaya": ("imp", "Дневной абонемент в фитнес-клуб на 12 месяцев", IMP + "_HOY6260.JPG",

@@ -16,7 +16,11 @@ OBSHCHEE = ("Edit this photo. Keep the room exactly as it is: the same interior,
             "Make it a sharp, high-quality realistic photo like a professional fitness club photoshoot, natural skin, correct hands and anatomy, "
             "no text, no logos, no watermarks. Vertical portrait 9:16. Keep the upper and lower parts of the frame calm, people in the middle. "
             "People look like ordinary Russian club members: European appearance, normal healthy builds, no bodybuilders, no exaggerated muscles, "
-            "modest sportswear. ")
+            "modest sportswear. "
+            "Club rules (always): nobody trains in the pool area – in the pool people only swim or relax, dumbbells and fitness exercises only in the gym. "
+            "Only staff stand behind the reception counter; clients always stand in front of it on the visitor side. "
+            "No massage tables, massage chairs or treatment furniture in the reception or entrance area – only inside treatment rooms. "
+            "Do not add, remove or change any equipment; people use machines correctly, as designed. Mirrors show correct reflections of the people and the room. ")
 J = {
 "imp-zal-1": ("imperial/img/zal-1.jpg", "Add a few ordinary club members training on the machines across the gym: a woman on a leg press, a man on a cable machine, a woman walking between the machines."),
 "imp-zal-2": ("imperial/img/zal-2.jpg", "Add several ordinary club members in different zones of the gym: one with dumbbells, one on a machine, one stretching on a mat."),
@@ -41,11 +45,11 @@ PEOPLE = {
 "imp-deti-3": _j("imperial","deti",3,"Add three children aged 7–9 doing homework at the table with a female teacher helping them."),
 "imp-deti-5": _j("imperial","deti",5,"Add a male swimming coach standing at the edge of the pool and three children in swim caps learning to swim with kickboards."),
 "imp-spa-1": _j("imperial","spa",1,"Add a smiling female spa administrator and a woman client in a bathrobe in the spa area."),
-"imp-spa-2": _j("imperial","spa",2,"Add a massage therapist doing a back massage for a woman lying on the massage table covered with a towel, calm atmosphere."),
+# "imp-spa-2" – живое фото (DOP в sobrat_storis.py), Артём 21.12: не генерировать
 "imp-spa-3": _j("imperial","spa",3,"Add a beautician doing a face care procedure for a relaxed woman lying in the spa room."),
 "imp-kafe-1": _j("imperial","kafe",1,"Add a few club members in sportswear sitting at the cafe tables with drinks and food, chatting."),
 "imp-karty-4": _j("imperial","karty",4,"Add four ordinary club members stretching on mats after a class, relaxed and smiling, a female coach nearby."),
-"imp-svo-1": _j("imperial","svo",1,"Add a man of about 35 in plain sportswear training on a machine with a male trainer next to him, both focused."),
+# "imp-svo-1" – живое фото (DOP в sobrat_storis.py), Артём 21.12: не генерировать
 "imp-svo-3": _j("imperial","svo",3,"Add a friendly female manager at the desk talking to a man client, showing him a document."),
 "imp-karty-1": _j("imperial","karty",1,"Add a few ordinary members training in the gym, one woman in the foreground smiling."),
 # Абрикосово
@@ -64,7 +68,7 @@ PEOPLE = {
 "abr-deti-3": _j("abricosovo","deti",3,"Add a mother holding a baby in the warm children's pool with a female instructor next to them."),
 "abr-kafe-1": _j("abricosovo","kafe",1,"Add a few club members in sportswear sitting at the cafe tables with drinks and food, chatting."),
 "abr-karty-1": _j("abricosovo","karty",1,"Add a few ordinary members training in the gym, one woman in the foreground smiling."),
-"abr-svo-1": _j("abricosovo","svo",1,"Add a man of about 35 in plain sportswear training with a male trainer next to him, both focused."),
+# "abr-svo-1" – живое фото (DOP в sobrat_storis.py), Артём 21.12: не генерировать
 "abr-svo-3": _j("abricosovo","svo",3,"Add a friendly female manager talking to a man client, showing him a document."),
 # Адмирал
 "adm-kak-projti-3": _j("admiral","kak-projti",3,"Add two ordinary club members with sports bags walking in through the entrance, smiling."),
@@ -72,16 +76,16 @@ PEOPLE = {
 "adm-bassejn-1": _j("admiral","bassejn",1,"Add a few swimmers in swim caps and modest swimwear swimming in different lanes of the pool."),
 "adm-bassejn-2": _j("admiral","bassejn",2,"Add a woman and a man in bathrobes resting on the loungers, relaxed, chatting."),
 "adm-zal-1": _j("admiral","zal",1,"Add a few ordinary club members training on the machines across the gym."),
-"adm-zal-2": _j("admiral","zal",2,"Add a man and a woman training with dumbbells in the free weights zone, plain sportswear."),
+# "adm-zal-2" – живое фото (DOP в sobrat_storis.py), Артём 21.12: не генерировать
 "adm-sajkl-1": _j("admiral","sajkl",1,"Add a cycling class: several ordinary members riding the bikes and an instructor in front of them."),
 "adm-sajkl-3": _j("admiral","sajkl",3,"Add a few ordinary members riding the bikes, smiling, after the class start."),
 "adm-gruppovye-1": _j("admiral","gruppovye",1,"Add a group fitness class of about eight ordinary members following a female instructor in the hall."),
-"adm-gruppovye-2": _j("admiral","gruppovye",2,"Add two women doing pilates exercises on the reformers with a female instructor helping."),
+"adm-gruppovye-2": _j("admiral","gruppovye",2,"Add one woman in a plain T-shirt and leggings lying on her back on the nearest reformer doing a simple leg press, feet on the footbar, and a female instructor standing beside the reformer and watching. Nobody on the far reformer. Keep both reformers, the wooden chair and the wall mirror exactly as they are; the mirror shows the correct reflection of the two women and the room."),
 "adm-deti-1": _j("admiral","deti",1,"Add several children aged 4–10 in casual clothes playing in the playroom with a female teacher."),
 "adm-deti-3": _j("admiral","deti",3,"Add a male swimming coach at the edge of the pool and three children in swim caps learning to swim with kickboards."),
 "adm-karty-1": _j("admiral","karty",1,"Add a few ordinary members training in the gym, one woman in the foreground smiling."),
-"adm-svo-1": _j("admiral","svo",1,"Add a man of about 35 in plain sportswear training with a male trainer next to him, both focused."),
-"adm-svo-3": _j("admiral","svo",3,"Add a friendly female manager talking to a man client, showing him a document."),
+# "adm-svo-1" – живое фото (DOP в sobrat_storis.py), Артём 21.12: не генерировать
+# "adm-svo-3" – живое фото (DOP в sobrat_storis.py), Артём 21.12: не генерировать
 }
 J.update(PEOPLE)
 
