@@ -29,6 +29,40 @@ GOTOVO = {
             "karty-3": "adm-3mes", "svo-2": "adm-korporativ"},
 }
 
+# Артём 21.12 (2): в «Как пройти» и массаже не ставить пустой цвет – здание, парковка, кабинет живым фото.
+# yak-foto/ – фото из карточек клубов на Яндекс Картах (разделы «Снаружи»), FB: – фотобанк клиента.
+YF = "YF:"
+DOP = {
+    "imp": {"kak-projti-1": YF + "imp-fasad-1.jpg", "kak-projti-2": YF + "imp-fasad-2.jpg"},
+    "adm": {"kak-projti-1": YF + "adm-3.jpg", "kak-projti-2": YF + "adm-5.jpg"},
+    "abr": {"massazh-1": "FB:02_СПА/Balance/_HOY5326.jpg", "massazh-2": "FB:02_СПА/Balance/_HOY5362.jpg",
+            "massazh-3": "FB:02_СПА/Balance/_HOY5334.jpg"},
+}
+# Артём 21.12 (2): у каждого слайда – подпись-выгода. Факты – из прайса клиента (prays-karty-balance.json):
+# сауны, йога, пилатес в группе, кроссфит входят в карту; реформер и массаж – отдельно.
+FOKUS = {"adm": {"kak-projti-2": "center 90%"}}  # парковка – разметка внизу кадра
+KARTA = "Входит в клубную карту"
+TEKST = {
+    "imp": {"kak-projti-2": "Удобно приехать на машине", "kak-projti-3": "Проход по клубной карте",
+            "bassejn-3": "Входят в клубную карту", "bassejn-4": "Входят в клубную карту",
+            "zal-1": "Профессиональные тренажёры для любого уровня",
+            "gruppovye-2": "Йога и пилатес в группе входят в клубную карту", "gruppovye-3": "Тренировка на велотренажёрах в группе",
+            "gruppovye-4": "Бокс для взрослых с нуля и детские секции",
+            "spa-2": "Спортивный, расслабляющий, лимфодренажный", "spa-3": "Фитобочка, скраб, обёртывание и массаж",
+            "spa-4": "Водные процедуры в Balance спа", "kafe-3": "Блюда и торты к вашему празднику"},
+    "abr": {"bassejn-4": KARTA, "zal-1": "Профессиональные тренажёры для любого уровня",
+            "zal-3": "Беговые дорожки и кардиотренажёры", "zal-4": "Кроссфит в группе входит в клубную карту",
+            "gruppovye-2": "Реформер – в малой группе или один на один", "gruppovye-3": "Бокс для взрослых с нуля и детские секции",
+            "gruppovye-5": "Выберите занятие и время на сайте",
+            "massazh-2": "Восстановление после тренировок", "massazh-3": "Сеанс 60 минут – снимает стресс и отёки",
+            "kafe-2": "Легко держать свой план питания", "kafe-3": "Перекус до и после тренировки"},
+    "adm": {"kak-projti-2": "Удобно приехать на машине", "kak-projti-3": "Ресепшен сразу за входом",
+            "bassejn-2": "Входят в клубную карту", "bassejn-3": KARTA, "bassejn-4": KARTA,
+            "zal-1": "Профессиональные тренажёры для любого уровня", "zal-3": "Беговые дорожки и кардиотренажёры",
+            "zal-4": "Кроссфит в группе входит в клубную карту", "sajkl-3": "Выберите занятие и время на сайте",
+            "gruppovye-2": "Пилатес на специальном тренажёре", "gruppovye-3": "Йога и пилатес в группе входят в клубную карту"},
+}
+
 
 def meta(klub):
     """Название кружка, кнопка и ссылка – из vylozhit.md первой отрисовки."""
@@ -43,6 +77,8 @@ def istochnik(klub, sid, n, sl):
     k = KL[klub]; key = f"{sid}-{n}"
     g = TUT / "gen" / f"{k}-{key}.png"
     if g.exists(): return g, "новый кадр"
+    v = DOP[k].get(key)
+    if v: return (TUT / "yak-foto" / v[3:] if v.startswith(YF) else FB / v[3:]), "живое фото"
     v = GOTOVO[k].get(key)
     if v: return (FB / v[3:] if v.startswith("FB:") else GEN2 / f"{v}.png"), f"кадр прайса {Path(v).stem}"
     if sl.get("foto"): return TUT / klub / sl["foto"], "настоящий"
@@ -64,7 +100,12 @@ def nabor(klub):
                 if not out.exists() or out.stat().st_mtime < src.stat().st_mtime:
                     im = ImageOps.exif_transpose(Image.open(src)).convert("RGB"); im.thumbnail((1700, 1700)); im.save(out, quality=90)
                 sl["foto"] = f"img/{s['id']}-{i}.jpg"
-                sl["fokus"] = "center 40%" if chto != "настоящий" else sl.get("fokus", "center")
+                if sl.get("shablon") == "cvet": sl["shablon"] = "foto-plashka"
+                f = FOKUS.get(KL[klub], {}).get(f"{s['id']}-{i}")
+                if f: sl["fokus"] = f
+                sl["fokus"] = "center 40%" if chto not in ("настоящий", "живое фото") else sl.get("fokus", "center")
+            t = TEKST[KL[klub]].get(f"{s['id']}-{i}")
+            if t and not sl.get("tekst"): sl["tekst"] = t
             stroki.append(f"{s['id']}-{i}\t{chto}\t{sl.get('zagolovok','')}")
     (d / "nabor.json").write_text(json.dumps(n, ensure_ascii=False, indent=1))
     return stroki

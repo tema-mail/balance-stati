@@ -24,10 +24,14 @@ def webp(src, dst, w):
     im.save(dst, "WEBP", quality=80, method=6)
 
 
+FAV = Path.home() / "Sites/balance-fit/public/_t/static/tild3539-3835-4330-a130-613337626539/favicon.ico"
+
+
 def sobrat(out):
     out = Path(out).expanduser(); img = out / "img"
     if img.exists(): shutil.rmtree(img)
     img.mkdir(parents=True)
+    shutil.copy(FAV, out / "favicon.ico")  # значок как у сайта balance-fit.ru (Артём 21.12)
     dannye = []
     for k in KLUBY:
         d = TUT / "v2" / k["kod"]; n = json.loads((d / "nabor.json").read_text())
@@ -55,7 +59,7 @@ def sobrat(out):
 SHABLON = r"""<!doctype html><html lang="ru"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
-<title>Balance – истории в Яндекс Картах</title>
+<link rel="icon" href="favicon.ico"><title>Balance – истории в Яндекс Картах</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 body{font:15px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:#e9ecef;color:#111;min-height:100vh}
@@ -80,9 +84,9 @@ body{font:15px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,san
 .kn{display:flex;gap:8px;margin:14px 0 6px}
 .kn span{flex:1;text-align:center;background:#f2f3f5;border-radius:12px;padding:10px 0;font-weight:600;font-size:14px}
 .kn span.gl{background:#ffdb4d}
-.krugi{display:flex;gap:12px;overflow-x:auto;padding:12px 16px 18px;scrollbar-width:none}
+.krugi{display:flex;align-items:flex-start;gap:12px;overflow-x:auto;padding:12px 16px 18px;scrollbar-width:none}
 .krugi::-webkit-scrollbar{display:none}
-.krug{flex:0 0 76px;text-align:center;cursor:pointer;background:none;border:0;font:inherit}
+.krug{flex:0 0 76px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:0;text-align:center;cursor:pointer;background:none;border:0;font:inherit}
 .krug i{display:block;width:72px;height:72px;margin:0 auto;border-radius:50%;padding:3px;background:linear-gradient(135deg,#ff3f49,#ffb400)}
 .krug img{width:100%;height:100%;border-radius:50%;border:2px solid #fff;object-fit:cover;display:block}
 .krug.vid i{background:#d0d3d8}

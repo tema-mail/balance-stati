@@ -34,7 +34,8 @@ def imya_fajla(s):
 def main(stranica, vygruzka):
     stranica, vygruzka = Path(stranica), Path(vygruzka)
     pr = json.loads((TUT / "prays-karty-balance.json").read_text()); k = kartinki()
-    shutil.rmtree(stranica / "img", ignore_errors=True); (stranica / "img").mkdir(parents=True)  # старые webp от прошлого состава не оставляем
+    shutil.rmtree(stranica / "img", ignore_errors=True); (stranica / "img").mkdir(parents=True)
+    shutil.copy(Path.home() / "Sites/balance-fit/public/_t/static/tild3539-3835-4330-a130-613337626539/favicon.ico", stranica / "favicon.ico")  # значок как у balance-fit.ru; старые webp от прошлого состава не оставляем (строка выше)
     nav, telo, seryh = [], [], 0
     bez = {kod: sum(1 for x in pr if x["klub"] == kod and not x["cena"]) for kod in KLUBY}
     for kod, (imya, papka, adr) in KLUBY.items():
@@ -68,7 +69,7 @@ def main(stranica, vygruzka):
 NUZHNO = '''<div class="nuzhno"><p><b>Нужны цены на %BEZ% позиций.</b> Без цены Яндекс не показывает позицию в карточке клуба.</p><p>Такие позиции обведены красным и подписаны «Пришлите нам цену». Пришлите, пожалуйста, цены по ним: %BEZKL%.</p></div>'''  # только пока есть позиции без цены
 
 SHABLON = """<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><title>Balance – прайс для Яндекс Карт</title>
+<meta name="robots" content="noindex,nofollow"><link rel="icon" href="favicon.ico"><title>Balance – прайс для Яндекс Карт</title>
 <style>
 :root{--kr:#ff3f4a;--bg:#0b0b0b;--card:#171717;--tx:#f2f2f2;--mut:#9a9a9a;--ln:#2a2a2a;--ac:#c3e900}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.55 -apple-system,system-ui,"Segoe UI",sans-serif}
