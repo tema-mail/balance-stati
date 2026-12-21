@@ -17,6 +17,31 @@ SHAPKA = ["Категория", "Название", "Идентификатор"
           "Популярный товар", "В наличии", "Количество", "Единицы измерения", "Ссылка"]
 
 
+# Старые позиции карточки, которых нет в нашем прайсе: оставляем со старой ценой, фото и текстом,
+# чтобы клиент не потерял услуги при замене прайса (21.12.2026). Фото – ссылка Яндекса из бэкапа.
+DOBAVIT = {
+    "imp": [("Дети", "Продлёнка", "Продлёнка для детей 6–10 лет с питанием, с 13:00 до 17:00", "Дети 6–10 лет, с питанием"),
+            ("Дети", "Фитнес-няня", "Фитнес-няня для малышей от 6 месяцев", "Дети от 6 месяцев"),
+            ("BalanceVIP", "фитнес-карта", "BalanceVIP – безлимитная карта на 12 месяцев", "12 месяцев, привилегии")],
+    "abr": [("Детский фитнес 0,3+", "ПРОДЛЁНКА", "Продлёнка для детей 6–10 лет с питанием", "Дети 6–10 лет, с питанием"),
+            ("Детский фитнес 0,3+", "МИНИ САД", "Мини-сад для детей 2–5 лет с питанием", "Дети 2–5 лет, с питанием"),
+            ("Детский фитнес 0,3+", "ФИТНЕС-НЯНЯ", "Фитнес-няня для малышей от 6 месяцев", "Дети от 6 месяцев")],
+}
+KAT_DOB = {"BalanceVIP": "Клубные карты"}
+
+
+def starye(kod):
+    """Строки старых позиций из бэкапа: [(категория, название, описание, кратко, цена, фото)]."""
+    ws = openpyxl.load_workbook(OUT / "bekap-2112" / f"bekap-{kod}.xlsx").active
+    rows = [r for r in ws.iter_rows(min_row=2, values_only=True) if r[2]]
+    out = []
+    for kat, nach, imya, kr in DOBAVIT.get(kod, []):
+        r = next(r for r in rows if r[1] == kat and str(r[2]).startswith(nach))
+        assert r[7] and r[5], r
+        out.append((KAT_DOB.get(kat, "Детский клуб Balance"), imya, (r[3] or "").strip()[:3000], kr, int(r[7]), r[5]))
+    return out
+
+
 def edinica(s):
     m = re.match(r"\s*(\d+)\s+(.+)", s or "")
     return (int(m.group(1)), m.group(2).strip()) if m else ("", (s or "").strip())
@@ -39,7 +64,9 @@ def main():
             kol, ed = "", ""  # Яндекс берёт единицы только из своего списка («месяц», «занятие» – предупреждение, 21.12); «1 занятие» и так в описании
             ws.append([x["kategoriya"], x["nazvanie"], f"{kod}-{n:03d}", x["opisanie"], x["kratkoe"], int(x["cena"]),
                        URL + jpg.name, "Да" if x.get("populyarnyy") else "Нет", "Да", kol, ed, ""])
-        wb.save(OUT / f"{kod}.xlsx"); print(kod, len(poz), "позиций →", OUT / f"{kod}.xlsx")
+        for m, (kat, imya, op, kr, cena, foto) in enumerate(starye(kod), 1):
+            ws.append([kat, imya, f"{kod}-st{m}", op, kr, cena, foto, "Нет", "Да", "", "", ""])
+        wb.save(OUT / f"{kod}.xlsx"); print(kod, ws.max_row - 1, "позиций →", OUT / f"{kod}.xlsx")
 
 
 if __name__ == "__main__":
