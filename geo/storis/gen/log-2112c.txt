@@ -1,0 +1,9 @@
+OK   abr-gruppovye-1
+OK   abr-gruppovye-3
+OK   abr-deti-3
+OK   abr-kafe-1
+OK   abr-karty-1
+OK   adm-zal-1
+OK   adm-deti-1
+OK   imp-karty-4
+КОНЕЦ

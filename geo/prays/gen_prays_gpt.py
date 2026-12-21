@@ -22,7 +22,9 @@ OBSHCHEE = ("Edit this photo. Keep the room exactly as it is: the same interior,
             "Club rules (always): nobody trains in the pool area – in the pool people only swim or relax, dumbbells and fitness exercises only in the gym. "
             "Only staff stand behind the reception counter; clients always stand in front of it on the visitor side. "
             "No massage tables, massage chairs or treatment furniture in the reception or entrance area – only inside treatment rooms. "
-            "Do not add, remove or change any equipment; people use machines correctly, as designed. Mirrors show correct reflections of the people and the room. ")
+            "Do not add, remove or change any equipment; people use machines correctly, as designed. Mirrors show correct reflections of the people and the room. "
+            "People never walk through glass walls, glass partitions or closed doors: they enter only through an open doorway or the open turnstile passage. "
+            "On a treadmill a person stands facing the console, body straight along the belt, eyes looking straight ahead in the running direction – never running or walking sideways, never turned toward the camera; if the console faces away from the camera, the runner is seen from behind at a three-quarter angle, like a real photo of a running club member. ")
 # slug: (клуб, позиция в prays-karty-balance.json, основа из фотобанка, сцена)
 J = {
 "imp-dnevnaya": ("imp", "Дневной абонемент в фитнес-клуб на 12 месяцев", IMP + "_HOY6260.JPG",
@@ -76,13 +78,13 @@ J = {
   "Replace the people: a team of colleagues, men and women aged 25 to 40, ordinary builds, in T-shirts and sports pants, do a light group workout together, smiling, a trainer leads them."),
 # Адмирал
 "adm-dnevnaya": ("adm", "Дневной абонемент в фитнес-клуб на 12 месяцев", ADMO + "photo-0311.jpg",
-  "Replace the person with a beautiful slim young woman with a dark ponytail in a pink sports top and black leggings, walking on the treadmill and smiling."),
+  "Replace the man with a slim young woman with a dark ponytail in a T-shirt and black leggings running on the same treadmill in exactly the same pose and direction as the man: facing the console, seen from behind at a three-quarter angle, looking straight ahead."),
 "adm-bezlimit": ("adm", "Безлимитный абонемент в фитнес-клуб на 12 месяцев", ADMO + "photo-0314.jpg",
   "Replace the people with two beautiful slim young women in stylish sportswear running on the treadmills by the window, one of them smiling at the other."),
 "adm-6mes": ("adm", "Абонемент в фитнес-клуб на 6 месяцев", "06_Адмирал/EZ4A2737.jpg",
-  "Add a beautiful slim young blonde woman in a white sports top and grey leggings in the foreground, close to the camera, walking on the nearest treadmill and smiling; she fills a large part of the frame."),
+  "Add a beautiful slim young blonde woman in a white T-shirt and grey leggings in the foreground, walking on the nearest treadmill facing its console and the window, body straight along the belt, seen from behind at a three-quarter angle, looking straight ahead."),
 "adm-3mes": ("adm", "Абонемент в фитнес-клуб на 3 месяца", ADMZ + "Balance Адмирал18.jpg",
-  "Add a beautiful slim young woman with curly hair in a lilac sports set running on the nearest treadmill."),
+  "Add a beautiful slim young woman with curly hair in a lilac T-shirt and leggings running on the nearest treadmill facing its console and the window, seen from behind at a three-quarter angle, looking straight ahead."),
 "adm-1mes": ("adm", "Абонемент в фитнес-клуб на 1 месяц", ADMZ + "Balance Адмирал21.jpg",
   "Add two beautiful slim young women in bright sportswear riding the exercise bikes in the front, smiling."),
 "adm-lfk": ("adm", "ЛФК и восстановление после травм с тренером", ADMO + "photo-0309.jpg",

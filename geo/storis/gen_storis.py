@@ -20,11 +20,13 @@ OBSHCHEE = ("Edit this photo. Keep the room exactly as it is: the same interior,
             "Club rules (always): nobody trains in the pool area – in the pool people only swim or relax, dumbbells and fitness exercises only in the gym. "
             "Only staff stand behind the reception counter; clients always stand in front of it on the visitor side. "
             "No massage tables, massage chairs or treatment furniture in the reception or entrance area – only inside treatment rooms. "
-            "Do not add, remove or change any equipment; people use machines correctly, as designed. Mirrors show correct reflections of the people and the room. ")
+            "Do not add, remove or change any equipment; people use machines correctly, as designed. Mirrors show correct reflections of the people and the room. "
+            "People never walk through glass walls, glass partitions or closed doors: they enter only through an open doorway or the open turnstile passage. "
+            "On a treadmill a person stands facing the console, body straight along the belt, eyes looking straight ahead in the running direction – never running or walking sideways, never turned toward the camera; if the console faces away from the camera, the runner is seen from behind at a three-quarter angle, like a real photo of a running club member. ")
 J = {
 "imp-zal-1": ("imperial/img/zal-1.jpg", "Add a few ordinary club members training on the machines across the gym: a woman on a leg press, a man on a cable machine, a woman walking between the machines."),
 "imp-zal-2": ("imperial/img/zal-2.jpg", "Add several ordinary club members in different zones of the gym: one with dumbbells, one on a machine, one stretching on a mat."),
-"imp-zal-3": ("imperial/img/zal-3.jpg", "Add a young woman in a T-shirt and leggings running on the nearest treadmill, smiling, and a man walking on the treadmill behind her."),
+"imp-zal-3": ("imperial/img/zal-3.jpg", "Add a young woman in a T-shirt and leggings running on the nearest treadmill and a man walking on the next treadmill; both face their consoles (away from the camera) and look straight ahead at the consoles, bodies straight along the belts, seen from behind at a three-quarter angle."),
 "imp-zal-4": ("imperial/img/zal-4.jpg", "Add an ordinary young man doing battle ropes and a woman doing a box jump nearby, both in plain sportswear."),
 "imp-zal-5": ("imperial/img/zal-5.jpg", "Add a friendly male trainer in a dark club T-shirt showing a woman in a T-shirt and leggings how to use the machine, she sits on it and listens."),
 }
@@ -33,7 +35,7 @@ J = {
 def _j(kl, sid, n, scena): return (f"{kl}/img/{sid}-{n}.jpg", scena)
 PEOPLE = {
 # Империал
-"imp-kak-projti-3": _j("imperial","kak-projti",3,"Add two ordinary club members with sports bags walking in through the entrance, smiling."),
+"imp-kak-projti-3": _j("imperial","kak-projti",3,"Add a woman with a sports bag who has just walked through the open turnstile passage along the blue floor line and comes toward the camera, and a man with a sports bag walking behind her in the same open passage. Nobody stands in or walks through the glass partition or the glass door of the spa shop on the right – it stays closed and empty."),
 "imp-kak-projti-4": _j("imperial","kak-projti",4,"Add a friendly female administrator behind the reception desk handing two towels to a smiling woman with a sports bag."),
 "imp-bassejn-1": _j("imperial","bassejn",1,"Add a few swimmers in swim caps and modest swimwear swimming in different lanes of the pool."),
 "imp-bassejn-2": _j("imperial","bassejn",2,"Add a young mother in a modest one-piece swimsuit holding her toddler in the water, both happy."),
