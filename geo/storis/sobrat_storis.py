@@ -33,14 +33,14 @@ GOTOVO = {
 # yak-foto/ – фото из карточек клубов на Яндекс Картах (разделы «Снаружи»), FB: – фотобанк клиента.
 YF = "YF:"
 DOP = {
-    "imp": {"kak-projti-1": YF + "imp-fasad-1.jpg", "kak-projti-2": YF + "imp-fasad-2.jpg"},
+    "imp": {"kak-projti-1": YF + "imp-fasad-1-bez.jpg", "kak-projti-2": YF + "imp-fasad-2-bez.jpg"},
     "adm": {"kak-projti-1": YF + "adm-3.jpg", "kak-projti-2": YF + "adm-5.jpg"},
     "abr": {"massazh-1": "FB:02_СПА/Balance/_HOY5326.jpg", "massazh-2": "FB:02_СПА/Balance/_HOY5362.jpg",
             "massazh-3": "FB:02_СПА/Balance/_HOY5334.jpg"},
 }
 # Артём 21.12 (2): у каждого слайда – подпись-выгода. Факты – из прайса клиента (prays-karty-balance.json):
 # сауны, йога, пилатес в группе, кроссфит входят в карту; реформер и массаж – отдельно.
-FOKUS = {"adm": {"kak-projti-2": "center 90%"}}  # парковка – разметка внизу кадра
+FOKUS = {"adm": {"kak-projti-2": "center 90%"}, "imp": {"kak-projti-2": "center 95%"}}  # парковка – разметка внизу кадра
 KARTA = "Входит в клубную карту"
 TEKST = {
     "imp": {"kak-projti-2": "Удобно приехать на машине", "kak-projti-3": "Проход по клубной карте",
