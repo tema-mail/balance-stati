@@ -1,0 +1,41 @@
+есть imp-zal-1
+есть imp-zal-2
+есть imp-zal-3
+есть imp-zal-4
+есть imp-zal-5
+есть imp-kak-projti-3
+есть imp-kak-projti-4
+есть imp-bassejn-1
+есть imp-bassejn-2
+есть imp-bassejn-5
+есть imp-gruppovye-1
+есть imp-gruppovye-3
+есть imp-deti-1
+есть imp-deti-2
+есть imp-deti-3
+есть imp-deti-5
+есть imp-spa-1
+есть imp-spa-2
+есть imp-spa-3
+есть imp-kafe-1
+есть imp-karty-4
+есть imp-svo-1
+есть imp-svo-3
+есть imp-karty-1
+OK   abr-kak-projti-2
+есть abr-kak-projti-3
+есть abr-bassejn-1
+OK   abr-bassejn-2
+есть abr-bassejn-5
+есть abr-zal-1
+OK   abr-zal-2
+есть abr-zal-3
+есть abr-zal-5
+isit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at 12:14 PM.
+ERROR: You've hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/codex/settings/usage to purchase more credits or try again at 12:14 PM.
+tokens used
+15 554
+
+FAIL код 5 abr-gruppovye-1
+СТОП: лимит
+КОНЕЦ

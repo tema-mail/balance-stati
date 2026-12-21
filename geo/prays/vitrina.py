@@ -97,7 +97,7 @@ details{margin-top:6px;font-size:14.5px}summary{cursor:pointer;color:var(--ac)}d
 <header><div class="logo">Balance<b>✦</b></div><h1>Товары и услуги для карточек клубов на Яндекс Картах</h1>
 <p class="lead">%VSEGO% позиций по трём клубам. Так они будут выглядеть в карточках клубов: картинка, название, цена и описание. Пожалуйста, проверьте названия, цены и описания.%SERYE%</p>
 %NUZHNO%
-<div class="tab"><a class="knopka" href="balance-uslugi-i-ceny.xlsx" download="Balance – услуги и цены для Яндекс Карт.xlsx">Скачать таблицу Excel</a>
+<div class="tab"><a class="knopka" href="storis/" style="margin-right:10px">Истории в Яндекс Картах →</a><a class="knopka" href="balance-uslugi-i-ceny.xlsx" download="Balance – услуги и цены для Яндекс Карт.xlsx">Скачать таблицу Excel</a>
 <p>Правки удобнее вносить в таблицу: по листу на клуб, впишите цены, поправьте названия и описания, уберите лишнее, а новые услуги добавьте на отдельный лист. Готовую таблицу пришлите нам.</p></div></header>
 <nav><div>%NAV%</div></nav><main>%TELO%</main>
 <div id="lb" onclick="this.style.display='none'"><button aria-label="Закрыть">×</button><img alt=""></div>

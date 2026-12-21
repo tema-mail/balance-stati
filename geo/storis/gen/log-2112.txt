@@ -1,0 +1,108 @@
+есть imp-zal-1
+есть imp-zal-2
+есть imp-zal-3
+есть imp-zal-4
+есть imp-zal-5
+OK   imp-kak-projti-3
+OK   imp-kak-projti-4
+OK   imp-bassejn-1
+OK   imp-bassejn-2
+OK   imp-bassejn-5
+OK   imp-gruppovye-1
+OK   imp-gruppovye-3
+OK   imp-deti-1
+OK   imp-deti-2
+OK   imp-deti-3
+OK   imp-deti-5
+OK   imp-spa-1
+OK   imp-spa-2
+OK   imp-spa-3
+OK   imp-kafe-1
+OK   imp-karty-4
+OK   imp-svo-1
+OK   imp-svo-3
+OK   imp-karty-1
+
+codex
+Редактирование ещё обрабатывается. Как только результат вернётся, сохраню его под точным именем `abr-kak-projti-2.png` и проверю размеры.
+ERROR: Selected model is at capacity. Please try a different model.
+ERROR: Selected model is at capacity. Please try a different model.
+tokens used
+16 198
+
+FAIL код 1 abr-kak-projti-2
+OK   abr-kak-projti-3
+OK   abr-bassejn-1
+it the skills context budget. Codex can still see every skill, but some descriptions are shorter. Disable unused skills or plugins to leave more room for the rest.
+ERROR: Selected model is at capacity. Please try a different model.
+ERROR: Selected model is at capacity. Please try a different model.
+
+FAIL код 1 abr-bassejn-2
+OK   abr-bassejn-5
+OK   abr-zal-1
+lpha.
+
+More principles shared by both modes: `references/prompting.md`.
+Copy/paste specs shared by both modes: `references/sample-prompts.md`.
+
+
+ERROR: Selected model is at capacity. Please try a different model.
+ERROR: Selected model is at capacity. Please try a different model.
+tokens used
+19 288
+
+FAIL код 1 abr-zal-2
+OK   abr-zal-3
+OK   abr-zal-5
+it the skills context budget. Codex can still see every skill, but some descriptions are shorter. Disable unused skills or plugins to leave more room for the rest.
+ERROR: Selected model is at capacity. Please try a different model.
+ERROR: Selected model is at capacity. Please try a different model.
+
+FAIL код 1 abr-gruppovye-1
+it the skills context budget. Codex can still see every skill, but some descriptions are shorter. Disable unused skills or plugins to leave more room for the rest.
+ERROR: Selected model is at capacity. Please try a different model.
+ERROR: Selected model is at capacity. Please try a different model.
+
+FAIL код 1 abr-gruppovye-3
+OK   abr-deti-1
+it the skills context budget. Codex can still see every skill, but some descriptions are shorter. Disable unused skills or plugins to leave more room for the rest.
+ERROR: Selected model is at capacity. Please try a different model.
+ERROR: Selected model is at capacity. Please try a different model.
+
+FAIL код 1 abr-deti-3
+it the skills context budget. Codex can still see every skill, but some descriptions are shorter. Disable unused skills or plugins to leave more room for the rest.
+ERROR: Selected model is at capacity. Please try a different model.
+ERROR: Selected model is at capacity. Please try a different model.
+
+FAIL код 1 abr-kafe-1
+it the skills context budget. Codex can still see every skill, but some descriptions are shorter. Disable unused skills or plugins to leave more room for the rest.
+ERROR: Selected model is at capacity. Please try a different model.
+ERROR: Selected model is at capacity. Please try a different model.
+
+FAIL код 1 abr-karty-1
+OK   abr-svo-1
+OK   abr-svo-3
+OK   adm-kak-projti-3
+OK   adm-kak-projti-4
+OK   adm-bassejn-1
+OK   adm-bassejn-2
+it the skills context budget. Codex can still see every skill, but some descriptions are shorter. Disable unused skills or plugins to leave more room for the rest.
+ERROR: Selected model is at capacity. Please try a different model.
+ERROR: Selected model is at capacity. Please try a different model.
+
+FAIL код 1 adm-zal-1
+OK   adm-zal-2
+OK   adm-sajkl-1
+OK   adm-sajkl-3
+OK   adm-gruppovye-1
+OK   adm-gruppovye-2
+it the skills context budget. Codex can still see every skill, but some descriptions are shorter. Disable unused skills or plugins to leave more room for the rest.
+ERROR: Selected model is at capacity. Please try a different model.
+ERROR: Selected model is at capacity. Please try a different model.
+
+FAIL код 1 adm-deti-1
+OK   adm-deti-3
+OK   adm-karty-1
+OK   adm-svo-1
+OK   adm-svo-3
+КОНЕЦ
