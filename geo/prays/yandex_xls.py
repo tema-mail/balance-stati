@@ -4,7 +4,7 @@
 (Яндекс берёт только JPG/PNG): кладём в витрину tema-mail.github.io/balans-prays-vitrina/ya/<клуб>-NNN.jpg.
   python3 yandex_xls.py            → yandex-zagruzka/<клуб>.xlsx + ~/Sites/balans-prays-vitrina/ya/*.jpg
 Загрузка файла СТИРАЕТ прежний прайс карточки – копия старого: yandex-zagruzka/bekap-<дата>/."""
-import json, re
+import hashlib, io, json, re
 from pathlib import Path
 from PIL import Image, ImageOps
 import openpyxl
@@ -57,10 +57,14 @@ def main():
             src, seraya = k[(kod, x["nazvanie"])]
             assert not seraya, f"серая картинка: {kod} {x['nazvanie']}"
             assert x["cena"] and len(x["nazvanie"]) <= 250 and len(x["opisanie"]) <= 3000, x["nazvanie"]
-            jpg = FOTO / f"{kod}-{n:03d}.jpg"
             im = ImageOps.exif_transpose(Image.open(src)).convert("RGB")
             if im.size != (1000, 1000): im = ImageOps.fit(im, (1000, 1000))
-            im.save(jpg, "JPEG", quality=88)
+            buf = io.BytesIO(); im.save(buf, "JPEG", quality=88)
+            # отпечаток в имени: перерисовали картинку – новый адрес, иначе Яндекс берёт старую по тому же URL (21.12)
+            jpg = FOTO / f"{kod}-{n:03d}-{hashlib.md5(buf.getvalue()).hexdigest()[:8]}.jpg"
+            for st in FOTO.glob(f"{kod}-{n:03d}-*.jpg"):  # старые имена без отпечатка не трогаем: на них уже ссылается загруженный прайс
+                if st != jpg: st.unlink()
+            jpg.write_bytes(buf.getvalue())
             kol, ed = "", ""  # Яндекс берёт единицы только из своего списка («месяц», «занятие» – предупреждение, 21.12); «1 занятие» и так в описании
             ws.append([x["kategoriya"], x["nazvanie"], f"{kod}-{n:03d}", x["opisanie"], x["kratkoe"], int(x["cena"]),
                        URL + jpg.name, "Да" if x.get("populyarnyy") else "Нет", "Да", kol, ed, ""])
